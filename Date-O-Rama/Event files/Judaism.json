@@ -685,6 +685,13 @@
             {ty:"nM",st:{mon:6,yLens:[383,384,385]},end:{mon:7},inh:"Psc"},
         ]},
 
+        // Shir shel Yom (Massekheth Soferim)
+        {ty:"Y",st:{},subEvts:[
+            // Ro’sh hashShanah
+            {ty:"D",st:{mon:1,d:1,thruD:2},ttls:{"he":"שיר של יום לפי מסכת סופרים:  מ״ז","en":"Shir shel Yom (Massekheth Soferim):  47"},inh:"*LN*"},
+        ]},
+
+
         // Shir shel Yom (Vilna Ga’on)
         {ty:"Y",st:{},subEvts:[
             // Ro’sh hashShanah
@@ -756,6 +763,39 @@
             {ty:"D",st:{mon:7,d:15,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (בירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (in Yerushalayim)"},inh:"*LN*"},
         ]},
 
+        // Shir shel Yom (‘Edhuth hamMizraḥ)
+        {ty:"Y",st:{},subEvts:[
+            // Ro’sh hashShanah
+            {ty:"D",st:{mon:1,d:1,thruD:2},ttls:{"he":"שיר של יום לפי עדות המזרח:  פ״א","en":"Shir shel Yom (‘Edhuth hamMizraḥ):  81"},inh:"*LN*"},
+
+            // Ro’sh Ḥodhesh
+            {ty:"D",st:{d:30},inh:"SSYEM104"},
+            {ty:"D",st:{d:1},inh:"SSYEM104"},
+        ]},
+
+
+        // Shir shel Yom (Teman)
+        {ty:"Y",st:{},subEvts:[
+            // Ro’sh Ḥodhesh
+            {ty:"D",st:{d:30},inh:"SSYT98-99"},
+            {ty:"D",st:{d:1},inh:"SSYT98-99"},
+        ]},
+
+        // Shir shel Yom (Siddur ‘Avodath Yisra’el)
+        {ty:"Y",st:{},subEvts:[
+            // Ro’sh hashShanah
+            {ty:"D",st:{mon:13,d:29},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  98"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:1},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  פ״א","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  81"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:2},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  מ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  47"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:3,thruD:9,wkd:[7]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל״ב","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  32"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:3,thruD:9,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  י׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  10"},inh:"*LN*"},
+
+            // Ro’sh Ḥodhesh
+            {ty:"D",st:{d:30},inh:"SSYSAY104"},
+            {ty:"D",st:{d:1},inh:"SSYSAY104"},
+        ]},
+
+
         {ty:"pt",st:{ptTy:"twiR",deg:0.833,offset:0.0},inh:"Sunrise"},
         {ty:"pt",st:{ptTy:"twiS",deg:0.833,offset:0.0},inh:"Sunset"},
         {ty:"pt",st:{ptTy:"twiR",deg:11.0,offset:0},ttls:{"en":"Mishsheyyakir (11°)","he":"משיכיר (11°)"}},
@@ -821,6 +861,11 @@
         "SSYG104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי הגר״א:  ק״ד","en":"Shir shel Yom (Vilna Ga’on):  104"},inh:"*LN*"},
         "SSY92":{ty:"D",st:{wkd:[7]},ttls:{"he":"שיר של יום:  צ״ב","en":"Shir shel Yom:  92"},inh:"*LN*"},
         "SSYG30":{ty:"D",st:{wkd:[7]},ttls:{"he":"שיר של יום:  ל׳","en":"Shir shel Yom:  30"},inh:"*LN*"},
+        "SSYEM104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי עדות המזרח:  ק״ד","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  104"},inh:"*LN*"},
+        "SSYSAY104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ד","en":"Shir shel Yom (Siddur ‘Avodhath Yisra’el):  104"},inh:"*LN*"},
+        "SSYT98-99":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי תימן:  צ״ח וצ״ט","en":"Shir shel Yom (Teman):  98 and 99"},inh:"*LN*"},
+
+
         "*ספירת העומר*":{ty:"D",st:{mon:8,d:16},urls:{"en":"https://www.ou.org/holidays/category/sefirat-haomer/"}},
         "*חנוכה*":{ty:"D",st:{mon:3,d:25},urls:{"en":"https://www.ou.org/holidays/category/chanukah/"},mog:"🕎"},
         "*סוכות*":{ty:"D",st:{mon:1,d:15},urls:{"en":"https://www.ou.org/holidays/category/sukkot/"},mog:"🍋🌴"},
