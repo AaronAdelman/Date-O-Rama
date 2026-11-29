@@ -80,7 +80,7 @@
         {ty:"D",st:{mon:11,d:14},inh:"WDiabetesD",fst:{era:1,y:2007}},
         {ty:"D",st:{mon:11,d:15},ttls:{"en":"Marine Corps Day","id":"Hari Juang Korps Marinir"},fst:{era:1,y:1951}},
         {ty:"D",st:{mon:11,d:22},ttls:{"en":"National Fishery Day","id":"Hari Ikan Nasional"},mog:"🎣",fst:{era:1,y:2014}},
-        {ty:"D",st:{mon:11,d:25},inh:"Teacher’sD",nts:{"en":"Anniversary of the Teachers’ Union of the Republic of Indonesia","id":"Hari Ulang Tahun Persatuan Guru Republik Indonesia"},fst:{era:1,y:1945}},
+        {ty:"D",st:{mon:11,d:25},inh:"TeachersD",nts:{"en":"Anniversary of the Teachers’ Union of the Republic of Indonesia","id":"Hari Ulang Tahun Persatuan Guru Republik Indonesia"},fst:{era:1,y:1945}},
         {ty:"D",st:{mon:11,d:29},ttls:{"en":"Anniversary of the Employees’ Corps of the Republic of Indonesia","id":"Hari Ulang Tahun Korps Pegawai Republik Indonesia "},fst:{era:1,y:1971}},
         {ty:"D",st:{mon:12,d:13},ttls:{"en":"Nusantara Day","id":"Hari Nusantara"},fst:{era:1,y:2001}},
         {ty:"D",st:{mon:12,d:15},inh:"ArmyD",fst:{era:1,y:1945}},

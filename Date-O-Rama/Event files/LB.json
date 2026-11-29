@@ -24,7 +24,7 @@
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
         
         {ty:"D",st:{misc:"E",oD:-52},inh:"StVardanian"},
-        {inh:"Teacher’sD", ty:"D",st:{mon:3,d:9}},
+        {inh:"TeachersD", ty:"D",st:{mon:3,d:9}},
         {ty:"D",st:{mon:3,d:21},inh:"MothersD"},
         {ty:"D",st:{mon:11,d:1},inh:"AllStsD"},
         {ty:"D",st:{misc:"E",oD:39},inh:"Ascension"},

@@ -53,7 +53,7 @@
         {ty:"D",st:{mon:1,wkd:[7],nth:2},inh:"NChildrenD",fst:{era:1,y:1966}},
         {ty:"D",st:{mon:1,d:13},inh:"NAviationD",fst:{era:1,y:1995}},
         {ty:"D",st:{mon:1,d:14},ttls:{"en":"National Forest Conservation Day","th":"วันอนุรักษ์ทรัพยากรป่าไม้ของชาติ","he":"יום שימור היער הלאומי"},mog:"🌲🌳🌴",fst:{era:1,y:1990}},
-        {ty:"D",st:{mon:1,d:16},inh:"Teacher’sD",fst:{era:1,y:1957}},
+        {ty:"D",st:{mon:1,d:16},inh:"TeachersD",fst:{era:1,y:1957}},
         {ty:"D",st:{mon:1,d:17},ttls:{"en":"Ram Khamhaeng Day","th":"วันพ่อขุนรามคำแหงมหาราช"},fst:{era:1,y:1989}},
         {ty:"D",st:{mon:1,d:18},inh:"ArmedForcesD",ttls:{"en":"Thai Armed Forces Day","th":"วันกองทัพไทย","he":"יום הכוחות המזוינים המלכותיים של תאילנד"},fst:{era:1,y:1960}},
         {ty:"D",st:{mon:2,d:2},ttls:{"en":"Inventor’s Day","th":"วันนักประดิษฐ์","he":"יום הממציא"},fst:{era:1,y:1995}},

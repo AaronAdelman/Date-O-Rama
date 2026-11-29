@@ -53,7 +53,7 @@
         {ty:"D",st:{mon:9,d:1},inh:"VeteransD",fst:{era:1,y:1997}},
         {ty:"D",st:{mon:9,d:21},ttls:{"en":"Customs Service Day","pl":"Dzień Służby Celnej"},fst:{era:1,y:1999}},
         {ty:"D",st:{mon:10,d:13},ttls:{"en":"Paramedics’ Day","pl":"Dzień Ratownictwa Medycznego"},fst:{era:1,y:2006}},
-        {ty:"D",st:{mon:10,d:14},inh:"Teacher’sD",fst:{era:1,y:1972}},
+        {ty:"D",st:{mon:10,d:14},inh:"TeachersD",fst:{era:1,y:1972}},
         {ty:"D",st:{mon:10,d:16},ttls:{"en":"Saint Pope John Paul II Day","pl":"Dzień Papieża Jana Pawła II"},fst:{era:1,y:2005}},
         {ty:"D",st:{mon:11,d:21},ttls:{"en":"Social Workers’ Day","pl":"Dzień Pracownika Socjalnego"},fst:{era:1,y:1990}},
 

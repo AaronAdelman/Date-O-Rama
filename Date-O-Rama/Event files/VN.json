@@ -39,7 +39,7 @@
         {ty:"D",st:{mon:10,d:10},ttls:{"en":"Capital Liberation Day","vi":"Ngày Giải phóng Thủ đô"}},
         {ty:"D",st:{mon:10,d:13},ttls:{"en":"Vietnamese Entrepreneur’s Day","vi":"Ngày Doanh nhân Việt Nam"}},
         {ty:"D",st:{mon:10,d:20},ttls:{"en":"Vietnamese Women’s Day","vi":"Ngày Phụ nữ Việt Nam"},fst:{era:1,y:1930},inh:"WomensD"},
-        {ty:"D",st:{mon:11,d:20},ttls:{"en":"Vietnamese Teacher’s Day","vi":"Ngày Nhà giáo Việt Nam"},inh:"Teacher’sD"},
+        {ty:"D",st:{mon:11,d:20},ttls:{"en":"Vietnamese Teacher’s Day","vi":"Ngày Nhà giáo Việt Nam"},inh:"TeachersD"},
         {ty:"D",st:{mon:12,d:22},ttls:{"en":"National Defence Day","vi":"Ngày hội quốc phòng toàn dân (ngày thành lập Quân đội nhân dân Việt Nam)"},fst:{era:1,y:1944}},
         
         {ty:"D",st:{mon:6,wkd:[1],nth:3},inh:"FathersD"},

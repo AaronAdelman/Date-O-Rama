@@ -793,7 +793,7 @@
         
     ],
     tpls:{
-        "NTeacherD":{ty:"D",st:{mon:5,d:3,thruD:9,wkd:[3]},ttls:{"en":"National Teacher Day"},nts:{"en":"National Teacher Appreciation Day\nNational Teachers’ Day"},urls:{"en":"https://www.daysoftheyear.com/days/teacher-appreciation-day/"},inh:"Teacher’sD",mog:"👨‍🏫👩‍🏫",nts:{"en":"Created by Eleanor Roosevelt"}},
+        "NTeacherD":{ty:"D",st:{mon:5,d:3,thruD:9,wkd:[3]},ttls:{"en":"National Teacher Day"},nts:{"en":"National Teacher Appreciation Day\nNational Teachers’ Day"},urls:{"en":"https://www.daysoftheyear.com/days/teacher-appreciation-day/"},inh:"TeachersD",mog:"👨‍🏫👩‍🏫",nts:{"en":"Created by Eleanor Roosevelt"}},
         "ConfederateMemorialD":{ttls:{"br":"Confederate Memorial Day","en":"Confederate Memorial Day","fr":"Fête du mémorial des confédérés"}, ty:"D",st:{mon:4,wkd:[2],nth:4},urls:{"en":"https://en.wikipedia.org/wiki/Confederate_Memorial_Day"}},
         "IDadaismM":{ty:"D",st:{mon:2,d:4},urls:{"en":"https://www.npr.org/templates/story/story.php?storyId=5077635"},ttls:{"en":"International Dadaism Month","eo":"Internacia Dadaisma Monato","he":"חודש הדאדאיזם הבינלאומי"}},
         "Jefferson Davis’s Birthday":{ty:"D",st:{mon:6,d:3},ttls:{"en":"Jefferson Davis’s Birthday","he":"יום הולדת של ג׳פרסון דייוויס","fr":"Anniversaire de Jefferson Davis"},urls:{"en":"https://en.wikipedia.org/wiki/Jefferson_Davis"},inh:"*BD*"},
