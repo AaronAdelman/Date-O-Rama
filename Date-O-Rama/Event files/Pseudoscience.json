@@ -5,6 +5,31 @@
     color:{name:"gray"},
     urls:{"en":"https://www.skepdic.com/"},
     evts:[
+        {ty:"Y",st:{},subEvts:[
+            {ty:"nD",st:{mon:3,d:21},end:{mon:4,d:19},inh:"Ari"},
+            {ty:"nD",st:{mon:4,d:20},end:{mon:5,d:20},inh:"Tau"},
+            {ty:"nD",st:{mon:5,d:21},end:{mon:6,d:20},inh:"Gem"},
+            {ty:"nD",st:{mon:6,d:21},end:{mon:7,d:22},inh:"Cnc"},
+            {ty:"nD",st:{mon:7,d:23},end:{mon:8,d:22},inh:"Leo"},
+            {ty:"nD",st:{mon:8,d:23},end:{mon:9,d:22},inh:"Vir"},
+            {ty:"nD",st:{mon:9,d:23},end:{mon:10,d:22},inh:"Lib"},
+            {ty:"nD",st:{mon:10,d:23},end:{mon:11,d:22},inh:"Sco"},
+            {ty:"nD",st:{mon:11,d:23},end:{mon:12,d:21},inh:"Sgr"},
+            {ty:"nD",st:{mon:12,d:22},end:{mon:1,d:19},inh:"Cap"},
+            {ty:"nD",st:{mon:1,d:20},end:{mon:2,d:18},inh:"Aqr"},
+            {ty:"nD",st:{mon:2,d:19},end:{mon:3,d:20},inh:"Psc"},
+        ]},
+
+        {ty:"Y",st:{},subEvts:[
+            {ttls:{"en":"Day of the Sun","he":"יום השמש"}, ty:"D",st:{wkd:[1]},inh:"*zsu*",inh:"*Astrol*"},
+            {ttls:{"en":"Day of the Moon","he":"יום הירח"}, ty:"D",st:{wkd:[2]},inh:"*zmo*",inh:"*Astrol*"},
+            {ttls:{"en":"Day of Mars","he":"יום מאדין"}, ty:"D",st:{wkd:[3]},inh:"*zma*",inh:"*Astrol*"},
+            {ttls:{"en":"Day of Mercury","he":"יום כוכב"}, ty:"D",st:{wkd:[4]},inh:"*zme*",inh:"*Astrol*"},
+            {ttls:{"en":"Day of Jupiter","he":"יום צדק"}, ty:"D",st:{wkd:[5]},inh:"*zju*",inh:"*Astrol*"},
+            {ttls:{"en":"Day of Venus","he":"יום נוגה"}, ty:"D",st:{wkd:[6]},inh:"*zve*",inh:"*Astrol*"},
+            {ttls:{"en":"Day of Saturn","he":"יום שבתי"}, ty:"D",st:{wkd:[7]},inh:"*zsa*",inh:"*Astrol*"},
+        ]},
+
         {ty:"D",st:{misc:"Mar"},ttls:{"en":"International Astrology Day","eo":"Internacia Tago de Astrologio","et":"Rahvusvaheline astroloogiapäev","pl":"Międzynarodowy Dzień Astrologii"},nts:{"en":"Astrology Day"},fst:{era:1,y:1993},nts:{"en":"This observance promotes pseudoscience.\nCreated by the Association for Astrological Networking (AFAN)"},inh:"*Astrol*"},
         {ty:"D",st:{mon:3,d:21},ttls:{"en":"National Aries Day"},fst:{era:1,y:1993},nts:{"en":"This observance promotes pseudoscience.\nCreated by the Association for Astrological Networking (AFAN)"},inh:"*Astrol*"},
         {ty:"D",st:{mon:1,d:19},ttls:{"en":"Brew a Potion Day"},nts:{"en":"This event is meant to promote magic (in the sense of what the fictional Harry Potter and company are able to do), which has not been demonstrated to be real and which there is no reason to believe is real."},urls:{"en":"https://skepdic.com/magick.html"}},
