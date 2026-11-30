@@ -689,6 +689,42 @@
         {ty:"Y",st:{},subEvts:[
             // Ro’sh hashShanah
             {ty:"D",st:{mon:1,d:1,thruD:2},ttls:{"he":"שיר של יום לפי מסכת סופרים:  מ״ז","en":"Shir shel Yom (Massekheth Soferim):  47"},inh:"*LN*"},
+
+            // Yom Kippur
+            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ק״ל","en":"Shir shel Yom (Massekheth Soferim):  130"},inh:"*LN*"},
+
+            // Sukkoth
+            {ty:"D",st:{mon:1,d:15,thruD:21},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ע״ו","en":"Shir shel Yom (Massekheth Soferim):  76"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:22},inh:"SSYMS12"},
+            {ty:"D",st:{mon:1,d:23},inh:"SSYMS12",excludeRgns:["IL","PS"]},
+
+            // Ḥanukkah
+            {ty:"D",st:{mon:3,d:25},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:26},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:27},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:28},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:29},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYMS30"},
+
+            // Purim
+            {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ז׳","en":"Shir shel Yom (Massekheth Soferim):  7"},inh:"*LN*"},
+
+            // Pesaḥ
+            {ty:"D",st:{mon:8,d:15},inh:"SSYM135"},
+            {ty:"D",st:{mon:8,d:16},inh:"SSYM135",excludeRgns:["IL","PS"]},
+            {ty:"D",st:{mon:8,d:16},inh:"SSYMS104",rgns:["IL","PS"]},
+            {ty:"D",st:{mon:8,d:17,thruD:20},inh:"SSYMS104"},
+            {ty:"D",st:{mon:8,d:21},inh:"SSYMS136"},
+            {ty:"D",st:{mon:8,d:22},inh:"SSYMS136",excludeRgns:["IL","PS"]},
+
+            // Shavu‘oth
+            {ty:"D",st:{mon:10,d:6},inh:"SSYMS29"},
+            {ty:"D",st:{mon:10,d:7},inh:"SSYMS29",excludeRgns:["IL","PS"]},
+
+            // Tisha‘ be’Av
+            {ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ירמיהו י״ד, י״ט–כ״ב; ע״ט וקל״ז","en":"Shir shel Yom (Massekheth Soferim):  Jeremiah 14:19–22; 79 and 137"},inh:"*LN*"},
         ]},
 
 
@@ -864,6 +900,13 @@
         "SSYEM104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי עדות המזרח:  ק״ד","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  104"},inh:"*LN*"},
         "SSYSAY104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ד","en":"Shir shel Yom (Siddur ‘Avodhath Yisra’el):  104"},inh:"*LN*"},
         "SSYT98-99":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי תימן:  צ״ח וצ״ט","en":"Shir shel Yom (Teman):  98 and 99"},inh:"*LN*"},
+        "SSYMS12":{ty:"D",st:{mon:1,d:22},ttls:{"he":"שיר של יום לפי מסכת סופרים:  י״ב","en":"Shir shel Yom (Massekheth Soferim):  12"},inh:"*LN*"},
+        "SSYMS30":{ty:"D",st:{mon:3,d:25,thruD:29},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ל׳","en":"Shir shel Yom (Massekheth Soferim):  30"},inh:"*LN*"},
+        "SSYMS136":{ty:"D",st:{mon:8,d:21},ttls:{"he":"שיר של יום לפי מסכת סופרים:  קל״ו","en":"Shir shel Yom (Massekheth Soferim):  136"},inh:"*LN*"},
+        "SSYMS29":{ty:"D",st:{mon:10,d:6},ttls:{"he":"שיר של יום לפי מסכת סופרים:  כ״ט","en":"Shir shel Yom (Massekheth Soferim):  29"},inh:"*LN*"},
+        "SSYM135":{ty:"D",st:{mon:8,d:15},ttls:{"he":"שיר של יום לפי מסכת סופרים:  קל״ה","en":"Shir shel Yom (Massekheth Soferim):  135"},inh:"*LN*"},
+        "SSYMS104":{ty:"D",st:{mon:8,d:16,thruD:20},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ק״ד ול״א","en":"Shir shel Yom (Massekheth Soferim):  104 and 31"},inh:"*LN*"},
+
 
 
         "*ספירת העומר*":{ty:"D",st:{mon:8,d:16},urls:{"en":"https://www.ou.org/holidays/category/sefirat-haomer/"}},

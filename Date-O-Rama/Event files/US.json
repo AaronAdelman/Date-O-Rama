@@ -102,7 +102,7 @@
         {ty:"D",st:{mon:2,d:5,thruD:11,wkd:[3]},inh:"Safer InternetD",fst:{era:1,y:2012},urls:{"en":"https://safer.connectsafely.org/aboutsidusa/"}},
         {ty:"D",st:{misc:"E",oD:-47},inh:"ShroveTue",urls:{"en":"https://www.daysoftheyear.com/days/mardi-gras/"}},
         {ty:"D",st:{mon:3,d:17},inh:"StPatrick"},
-        {inh:"StatehoodD", ty:"D",st:{mon:8,wkd:[6],nth:3},urls:{"en":"https://en.wikipedia.org/wiki/Statehood_Day_(Hawaii)"},locs:{"en":"Hawaii","he":"הוואי"},fst:{era:1,y:1969}},
+        {ty:"D",st:{mon:8,wkd:[6],nth:3},inh:"StatehoodD",urls:{"en":"https://en.wikipedia.org/wiki/Statehood_Day_(Hawaii)"},locs:{"en":"Hawaii","he":"הוואי"},fst:{era:1,y:1969}},
         {ty:"D",st:{mon:4,d:6},inh:"TartanD",fst:{era:1, year:1998}},
         {ty:"D",st:{mon:11,wkd:[5],nth:4},inh:"Tg",fst:{era:1,y:1942},urls:{"en":"https://www.daysoftheyear.com/days/thanksgiving/"},nts:{"en":"Featuring the Macy’s Thanksgiving Day Parade."},overlappingSubEvts:[
             {ty:"D",st:{mon:11,wkd:[5],nth:4},inh:"NMourningD",fst:{era:1,y:1970},urls:{"en":"https://www.daysoftheyear.com/days/day-of-mourning/"},nts:{"en":"Created by the United American Indians of New England (UAINE)"}},
