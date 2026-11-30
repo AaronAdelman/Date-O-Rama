@@ -215,7 +215,7 @@
             {ttls:{"he":"ט׳ ימים","en":"Nine Days"}, ty:"nD",st:{mon:12,d:1},end:{mon:12,d:9}},
             {ttls:{"he":"ראש חודש אב","en":"Ro’sh Ḥodhesh ’Av"}, ty:"D",st:{mon:12,d:1},inh:"*NuMonth*"},
         ]},
-        
+
         {ttls:{"he":"יום הריקודים בכרם","en":"Vineyard Dancing Day (Ṭu be’Av)"}, ty:"D",st:{mon:12,d:15},urls:{"en":"https://www.ou.org/holidays/category/tu-bav/"},nts:{"he":"בבא בתרא קכ״א ע״א־ע״ב"}},
         {ty:"D",st:{mon:12,d:30,yDiv:7,yRem:6},ttls:{"he":"עשר נטיעות","en":"‘Eser Neṭi‘oth"},nts:{"he":"סוכה ל״ד ע״א, סוכה מ״ד ע״א, תענית ג׳ ע״א, מועד קטן ג׳ ע״ב"}},
         {ttls:{"he":"ראש חודש אלול","en":"Ro’sh Ḥodhesh ’Elul"}, ty:"nD",st:{mon:12,d:30},end:{mon:13,d:1},urls:{"en":"https://www.ou.org/holidays/category/months/elul/"},inh:"*NuMonth*"},
@@ -799,6 +799,8 @@
             {ty:"D",st:{mon:7,d:15,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (בירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (in Yerushalayim)"},inh:"*LN*"},
         ]},
 
+        {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי איטליה:  ז׳","en":"Shir shel Yom (Italy):  7"},inh:"*LN*"},
+
         // Shir shel Yom (‘Edhuth hamMizraḥ)
         {ty:"Y",st:{},subEvts:[
             // Ro’sh hashShanah
@@ -807,8 +809,48 @@
             // Ro’sh Ḥodhesh
             {ty:"D",st:{d:30},inh:"SSYEM104"},
             {ty:"D",st:{d:1},inh:"SSYEM104"},
-        ]},
 
+            // Ṣom Gedhalyah
+            {ty:"D",st:{mon:1,d:3},ttls:{"he":"שיר של יום לפי עדות המזרח:  פ״ג","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  83"},inh:"*LN*"},
+
+            // Yom Kippur
+            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי עדות המזרח:  י״ז, כ״ה, ל״ב, נ״א, ס״ה, פ״ה, פ״ו, ק״ב, ק״ג וק״ד","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  17, 25, 32, 51, 65, 85, 86, 102, 103 and 104"},inh:"*LN*"},
+
+            // Sukkoth
+            {ty:"D",st:{mon:1,d:15,thruD:21},ttls:{"he":"שיר של יום לפי עדות המזרח:  מ״ב ומ״ג","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  42 and 43"},inh:"*LN*"},
+
+            // Shemini ‘Aṣereth
+            {ty:"D",st:{mon:1,d:22},inh:"SSYEM12"},
+            {ty:"D",st:{mon:1,d:23,excludeRgns:["IL","PS"]},inh:"SSYEM12"},
+
+
+            // Ḥanukkah
+            {ty:"D",st:{mon:3,d:25},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:26},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:27},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:28},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:29},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYEM30"},
+
+            // Ṣom Ṭeveth
+            {ty:"D",st:{mon:4,d:10},ttls:{"he":"שיר של יום לפי עדות המזרח:  פ״ג","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  83"},inh:"*LN*"},
+
+            // Ta‘anith ’Ester and Purim
+            {ty:"D",st:{mon:7,d:13,thruD:14},ttls:{"he":"שיר של יום לפי עדות המזרח:  כ״ב","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  22"},inh:"*LN*"},
+
+            // Pesaḥ
+            {ty:"D",st:{mon:8,d:15,thruD:21},inh:"SSYEM107"},
+            {ty:"D",st:{mon:8,d:22,excludeRgns:["IL","PS"]},inh:"SSYEM107"},
+
+            // Shavu‘oth
+            {ty:"D",st:{mon:10,d:6},inh:"SSYEM68"},
+            {ty:"D",st:{mon:10,d:7,excludeRgns:["IL","PS"]},inh:"SSYEM68"},
+
+            // Ṣom Tammuz
+            {ty:"D",st:{mon:11,d:17},ttls:{"he":"שיר של יום לפי עדות המזרח:  ע״ט","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  79"},inh:"*LN*"},
+        ]},
 
         // Shir shel Yom (Teman)
         {ty:"Y",st:{},subEvts:[
@@ -906,6 +948,10 @@
         "SSYMS29":{ty:"D",st:{mon:10,d:6},ttls:{"he":"שיר של יום לפי מסכת סופרים:  כ״ט","en":"Shir shel Yom (Massekheth Soferim):  29"},inh:"*LN*"},
         "SSYM135":{ty:"D",st:{mon:8,d:15},ttls:{"he":"שיר של יום לפי מסכת סופרים:  קל״ה","en":"Shir shel Yom (Massekheth Soferim):  135"},inh:"*LN*"},
         "SSYMS104":{ty:"D",st:{mon:8,d:16,thruD:20},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ק״ד ול״א","en":"Shir shel Yom (Massekheth Soferim):  104 and 31"},inh:"*LN*"},
+        "SSYEM12":{ty:"D",st:{mon:1,d:22},ttls:{"he":"שיר של יום לפי עדות המזרח:  י״ב","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  12"},inh:"*LN*"},
+        "SSYEM30":{ty:"D",st:{mon:3,d:25,thruD:29},ttls:{"he":"שיר של יום לפי עדות המזרח:  ל׳","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  30"},inh:"*LN*"},
+        "SSYEM107":{ty:"D",st:{mon:8,d:15,thruD:21},ttls:{"he":"שיר של יום לפי עדות המזרח:  ק״ז","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  107"},inh:"*LN*"},
+        "SSYEM68":{ty:"D",st:{mon:10,d:6},ttls:{"he":"שיר של יום לפי עדות המזרח:  ס״ח","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  68"},inh:"*LN*"},
 
 
 
