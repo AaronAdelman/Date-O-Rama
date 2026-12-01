@@ -303,11 +303,15 @@ extension ASACalendarCode {
     } // var isFrenchRepublicanCalendar: Bool
 
     var isSouthAsianSolarCalendar: Bool {
-        switch self {
-        case .vikramSolarTime, .banglaSolarTime, .gujaratiSolarTime, .kannadaSolarTime, .marathiSolarTime, .teluguSolarTime:
-            return true
+        if #available(iOS 26.0, watchOS 26.0, macOS 26.0, macCatalyst 26.0, tvOS 26.0, *) {
+            switch self {
+            case .vikramSolarTime, .banglaSolarTime, .gujaratiSolarTime, .kannadaSolarTime, .marathiSolarTime, .teluguSolarTime:
+                return true
 
-        default:
+            default:
+                return false
+            }
+        } else {
             return false
         }
     }
