@@ -1,0 +1,49 @@
+{
+    ttls:{"ar":"حجر البخت","arz":"حجر الميلاد","bcl":"Gapo nin kamundagan","de":"Geburtsstein","en":"Birthstone","fa":"سنگ ماه تولد","he":"אבן הולדת","id":"Batu lahir","ja":"誕生石","ko":"탄생석","nl":"Geboortesteen","pt":"Pedras zodiacais","sv":"Zodiaksten","zh":"誕生石"},
+    defLocale:"en",
+    cal:"gre",
+    color:{name:"pink"},
+    mog:"💎",
+    fst:{era:1,y:1870},
+    evts:[
+        {ty:"Y",st:{},subEvts:[
+            {ty:"M",st:{mon:1}, ttls:{"en":"January:  garnet"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:2}, ttls:{"en":"February:  Amethyst, hyacinth, pearl"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:3}, ttls:{"en":"March:  Aquamarine, bloodstone, jasper"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:4}, ttls:{"en":"April:  Diamond, rock crystal, sapphire"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:5}, ttls:{"en":"May:  Emerald, chrysoprase, agate"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:6}, ttls:{"en":"June:  Pearl, moostone, alexandrite, cat’s eye, turquoise, agate"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:7}, ttls:{"en":"July:  Ruby, carnelian, turquoise, onyx"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:8}, ttls:{"en":"August:  Peridot, spinel, sardonyx, carnelian, moonstone, topaz"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:9}, ttls:{"en":"September:  Sapphire, lapis lazuli, chrysolite"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:10},ttls:{"en":"October:  Opal, tourmaline, aquamarine"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:11},ttls:{"en":"November:  Topaz, cytrine, pearl"},inh:"*Birthstone"},
+            {ty:"M",st:{mon:12},ttls:{"en":"December:  Turquoise, zircon, tanzanite, lapis lazuli, bloodstone, ruby"},inh:"*Birthstone"},
+        ]},
+
+        {ty:"Y",st:{},subEvts:[
+            {ty:"D",st:{wkd:[1]},ttls:{"en":"Sunday:  Topaz, diamond"},inh:"*Birthstone"},
+            {ty:"D",st:{wkd:[2]},ttls:{"en":"Monday:  Pearl, crystal"},inh:"*Birthstone"},
+            {ty:"D",st:{wkd:[3]},ttls:{"en":"Tuesday:  Ruby, emerald"},inh:"*Birthstone"},
+            {ty:"D",st:{wkd:[4]},ttls:{"en":"Wednesday:  Amethyst, lodestone"},inh:"*Birthstone"},
+            {ty:"D",st:{wkd:[5]},ttls:{"en":"Thursday:  Sapphire, carnelian"},inh:"*Birthstone"},
+            {ty:"D",st:{wkd:[6]},ttls:{"en":"Friday:  Emerald, cat’s eye"},inh:"*Birthstone"},
+            {ty:"D",st:{wkd:[7]},ttls:{"en":"Saturday:  Turquose, diamond"},inh:"*Birthstone"},
+        ]},
+
+        {ty:"Y",st:{},subEvts:[
+            {ty:"nD",st:{mon:3,d:21},end:{mon:4,d:19},ttls:{"en":"Aries:  Bloodstone"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:4,d:20},end:{mon:5,d:20},ttls:{"en":"Taurus:  Sapphire"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:5,d:21},end:{mon:6,d:20},ttls:{"en":"Gemini:  Agate"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:6,d:21},end:{mon:7,d:22},ttls:{"en":"Cancer:  Emerald"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:7,d:23},end:{mon:8,d:22},ttls:{"en":"Leo:  Onyx"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:8,d:23},end:{mon:9,d:22},ttls:{"en":"Virgo:  Carnelian"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:9,d:23},end:{mon:10,d:22},ttls:{"en":"Libra:  Chrysolite"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:10,d:23},end:{mon:11,d:22},ttls:{"en":"Scorpio:  Beryl"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:11,d:23},end:{mon:12,d:21},ttls:{"en":"Sagittarius:  Topaz"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:12,d:22},end:{mon:1,d:19},ttls:{"en":"Capricorn:  Ruby"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:1,d:20},end:{mon:2,d:18},ttls:{"en":"Aquarius:  Garnet"},inh:"*Birthstone"},
+            {ty:"nD",st:{mon:2,d:19},end:{mon:3,d:20},ttls:{"en":"Pisces:  Amethyst"},inh:"*Birthstone"},
+        ]},
+    ]
+}

@@ -27,31 +27,6 @@
         ]},
 
         {ty:"Y",st:{},subEvts:[
-            {ty:"M",st:{mon:1}, ttls:{"en":"Birthstone for January:  garnet"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:2}, ttls:{"en":"Birthstone for February:  Amethyst, hyacinth, pearl"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:3}, ttls:{"en":"Birthstone for March:  aquamarine, bloodstone, jasper"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:4}, ttls:{"en":"Birthstone for April:  Diamond, rock crystal, sapphire"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:5}, ttls:{"en":"Birthstone for May:  Emerald, chrysoprase, agate"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:6}, ttls:{"en":"Birthstone for June:  Pearl, moostone, alexandrite, cat’s eye, turquoise, agate"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:7}, ttls:{"en":"Birthstone for July:  Ruby, carnelian, turquoise, onyx"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:8}, ttls:{"en":"Birthstone for August:  Peridot, spinel, sardonyx, carnelian, moonstone, topaz"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:9}, ttls:{"en":"Birthstone for September:  Sapphire, lapis lazuli, chrysolite"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:10},ttls:{"en":"Birthstone for October:  Opal, tourmaline, aquamarine"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:11},ttls:{"en":"Birthstone for November:  Topaz, cytrine, pearl"},inh:"*Birthstone"},
-            {ty:"M",st:{mon:12},ttls:{"en":"Birthstone for December:  Turquoise, zircon, tanzanite, lapis lazuli, bloodstone, ruby"},inh:"*Birthstone"},
-        ]},
-
-        {ty:"Y",st:{},subEvts:[
-            {ty:"D",st:{wkd:[1]},ttls:{"en":"Birthstone for Sunday:  Topaz, diamond"},inh:"*Birthstone"},
-            {ty:"D",st:{wkd:[2]},ttls:{"en":"Birthstone for Monday:  Pearl, crystal"},inh:"*Birthstone"},
-            {ty:"D",st:{wkd:[3]},ttls:{"en":"Birthstone for Tuesday:  Ruby, emerald"},inh:"*Birthstone"},
-            {ty:"D",st:{wkd:[4]},ttls:{"en":"Birthstone for Wednesday:  Amethyst, lodestone"},inh:"*Birthstone"},
-            {ty:"D",st:{wkd:[5]},ttls:{"en":"Birthstone for Thursday:  Sapphire, carnelian"},inh:"*Birthstone"},
-            {ty:"D",st:{wkd:[6]},ttls:{"en":"Birthstone for Friday:  Emerald, cat’s eye"},inh:"*Birthstone"},
-            {ty:"D",st:{wkd:[7]},ttls:{"en":"Birthstone for Saturday:  Turquose, diamond"},inh:"*Birthstone"},
-        ]},
-
-        {ty:"Y",st:{},subEvts:[
             {ty:"D",st:{era:1,y:1998,mon:10,d:25},inh:"LuvYourBodyD"},
             {ty:"D",st:{era:1,y:2002,mon:1,d:5},inh:"NoPantsSubwayRide"},
             {ty:"D",st:{era:1,y:2003,mon:1,d:25},inh:"NoPantsSubwayRide"},

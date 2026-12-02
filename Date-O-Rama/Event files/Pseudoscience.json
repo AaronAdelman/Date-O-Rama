@@ -21,21 +21,6 @@
         ]},
 
         {ty:"Y",st:{},subEvts:[
-            {ty:"nD",st:{mon:3,d:21},end:{mon:4,d:19},ttls:{"en":"Birthstone for Aries:  Bloodstone"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:4,d:20},end:{mon:5,d:20},ttls:{"en":"Birthstone for Taurus:  Sapphire"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:5,d:21},end:{mon:6,d:20},ttls:{"en":"Birthstone for Gemini:  Agate"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:6,d:21},end:{mon:7,d:22},ttls:{"en":"Birthstone for Cancer:  Emerald"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:7,d:23},end:{mon:8,d:22},ttls:{"en":"Birthstone for Leo:  Onyx"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:8,d:23},end:{mon:9,d:22},ttls:{"en":"Birthstone for Virgo:  Carnelian"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:9,d:23},end:{mon:10,d:22},ttls:{"en":"Birthstone for Libra:  Chrysolite"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:10,d:23},end:{mon:11,d:22},ttls:{"en":"Birthstone for Scorpio:  Beryl"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:11,d:23},end:{mon:12,d:21},ttls:{"en":"Birthstone for Sagittarius:  Topaz"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:12,d:22},end:{mon:1,d:19},ttls:{"en":"Birthstone for Capricorn:  Ruby"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:1,d:20},end:{mon:2,d:18},ttls:{"en":"Birthstone for Aquarius:  Garnet"},inh:"*Birthstone"},
-            {ty:"nD",st:{mon:2,d:19},end:{mon:3,d:20},ttls:{"en":"Birthstone for Pisces:  Amethyst"},inh:"*Birthstone"},
-        ]},
-
-        {ty:"Y",st:{},subEvts:[
             {ttls:{"en":"Day of the Sun","he":"יום השמש"}, ty:"D",st:{wkd:[1]},inh:"*zsu*"},
             {ttls:{"en":"Day of the Moon","he":"יום הירח"}, ty:"D",st:{wkd:[2]},inh:"*zmo*"},
             {ttls:{"en":"Day of Mars","he":"יום מאדין"}, ty:"D",st:{wkd:[3]},inh:"*zma*"},
