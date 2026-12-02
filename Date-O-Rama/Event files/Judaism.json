@@ -624,11 +624,51 @@
         {ty:"D",st:{mon:5,d:18},ttls:{"he":"סעודת יתרו"},nts:{"he":"חג הבנים"},urls:{"he":"https://haluzhaivri.org.il/page/32659"}},
         {ty:"D",st:{mon:10,d:1},ttls:{"he":"חג החינוך"},urls:{"he":"https://haluzhaivri.org.il/page/30481"}},
 
+        // Goren Ma‘aser Behemah
         {ty:"D",st:{mon:7,d:29},inh:"GMB"},
         {ty:"D",st:{mon:9,d:20},inh:"GMB"},
         {ty:"D",st:{mon:13,d:29},inh:"GMB"},
 
-        {ty:"c",st:{era:0,y:5780,mon:4,d:8,recurD: 2711},ttls:{"he":"דף יומי:  {{subtitle}} {{subindex}}","en":"Daf Yomi:  {{subtitle}} {{subindex}}"},cRs:[
+        {ty:"Y",st:{},subEvts:[
+            // Behab
+            {ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},inh:"Behab"},
+            {ty:"D",st:{mon:2,d:6,thruD:11,wkd:[5]},inh:"Behab"},
+            {ty:"D",st:{mon:2,d:10,thruD:15,wkd:[2]},inh:"Behab"},
+            {ty:"D",st:{mon:9,d:5,thruD:10,wkd:[2]},inh:"Behab"},
+            {ty:"D",st:{mon:9,d:8,thruD:13,wkd:[5]},inh:"Behab"},
+            {ty:"D",st:{mon:9,d:12,thruD:17,wkd:[2]},inh:"Behab"},
+
+            // Yom Kippur Qaṭan
+            {ty:"D",st:{mon:2,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:2,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:2,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:4,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:4,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:4,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:5,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:5,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:5,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:6,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:6,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:6,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:7,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:7,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:7,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:9,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:9,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:9,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:10,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:10,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:10,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:11,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:11,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:11,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:12,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
+            {ty:"D",st:{mon:12,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
+            {ty:"D",st:{mon:12,d:28,wkd:[5]},inh:"YKQ (brought forward)"},
+        ]},
+
+        {ty:"c",st:{era:0,y:5780,mon:4,d:8,recurD:2711},ttls:{"he":"דף יומי:  {{subtitle}} {{subindex}}","en":"Daf Yomi:  {{subtitle}} {{subindex}}"},cRs:[
             {subttls:{"he":"ברכות","en":"Berakhoth"},st:1,end:63},
             {subttls:{"he":"שבת","en":"Shabbath"},st:64,end:219},
             {subttls:{"he":"עירובין","en":"Eruvin"},st:220,end:323},
@@ -726,7 +766,6 @@
             // Tisha‘ be’Av
             {ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ירמיהו י״ד, י״ט–כ״ב; ע״ט וקל״ז","en":"Shir shel Yom (Massekheth Soferim):  Jeremiah 14:19–22; 79 and 137"},inh:"*LN*"},
         ]},
-
 
         // Shir shel Yom (Vilna Ga’on)
         {ty:"Y",st:{},subEvts:[
@@ -915,24 +954,63 @@
             // Sukkoth
             {ty:"D",st:{mon:1,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  76"},inh:"*LN*"},
             {ty:"D",st:{mon:1,d:16},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  66"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:17,thruD:20},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  97"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:16},rgns:["IL","PS"],inh:"SSYSAY97"},
+            {ty:"D",st:{mon:1,d:17,thruD:20},inh:"SSYSAY97"},
             {ty:"D",st:{mon:1,d:21},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  פ״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  88"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:23},rgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קי״ח (אסרו חג)","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  118 (Asru Chag)"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:24},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קי״ח (אסרו חג)","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  118 (Asru Chag)"},inh:"*LN*"},
-            {ty:"D",st:{mon:3,d:25,thruD:29},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  30"},inh:"*LN*"},
-            {ty:"D",st:{mon:3,d:29,oD:1,thruD:3},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  30"},inh:"*LN*"},
+
+            // Shemini ‘Aṣereth
+            {ty:"D",st:{mon:1,d:22},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  65"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:23},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קמ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  147"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:23},rgns:["IL","PS"],inh:"SSYSAY118"},
+            {ty:"D",st:{mon:1,d:24},excludeRgns:["IL","PS"],inh:"SSYSAY118"},
+
+            // Ḥanukkah
+            {ty:"D",st:{mon:3,d:25},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:26},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:27},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:28},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:29},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYSAY30"},
+
+            // Behab
+            {ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},inh:"SSYSAYBehab"},
+            {ty:"D",st:{mon:2,d:6,thruD:11,wkd:[5]},inh:"SSYSAYBehab"},
+            {ty:"D",st:{mon:2,d:10,thruD:15,wkd:[2]},inh:"SSYSAYBehab"},
+            {ty:"D",st:{mon:9,d:5,thruD:10,wkd:[2]},inh:"SSYSAYBehab"},
+            {ty:"D",st:{mon:9,d:8,thruD:13,wkd:[5]},inh:"SSYSAYBehab"},
+            {ty:"D",st:{mon:9,d:12,thruD:17,wkd:[2]},inh:"SSYSAYBehab"},
+
+            //Ṣom Ṭeveth
             {ty:"D",st:{mon:4,d:10},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ד","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  74"},inh:"*LN*"},
+
+            // 4 Parshioth and Shabbath hagGadhol
+            // TODO:  4 Parshioth and Shabbath hagGadhol
+
+            // Fast of ’Ester
             {ty:"D",st:{mon:7,d:13},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  כ״ב","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  22"},inh:"*LN*"},
+
+            // Purim and Shushan Purim
             {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ז׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  7"},inh:"*LN*"},
-            {ty:"D",st:{mon:7,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס׳ (שושן פורים)","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  60 (Shushan Purim)"},inh:"*LN*"},
+            {ty:"D",st:{mon:7,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  60"},inh:"*LN*"},
+
+            // Pesaḥ
             {ty:"D",st:{mon:8,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  105"},inh:"*LN*"},
             {ty:"D",st:{mon:8,d:16},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  66"},inh:"*LN*"},
-            {ty:"D",st:{mon:8,d:16,thruD:20},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  78"},inh:"*LN*"},
+            {ty:"D",st:{mon:8,d:16},rgns:["IL","PS"],inh:"SSYSAY78"},
+            {ty:"D",st:{mon:8,d:17,thruD:20},inh:"SSYSAY78"},
             {ty:"D",st:{mon:8,d:21},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  י״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  18"},inh:"*LN*"},
             {ty:"D",st:{mon:8,d:22},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קי״ד","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  114"},inh:"*LN*"},
+
+            // Shavu‘oth
             {ty:"D",st:{mon:10,d:6},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  68"},inh:"*LN*"},
             {ty:"D",st:{mon:10,d:7},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  כ״ט","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  29"},inh:"*LN*"},
+
+            // Ṣom Tammuz
             {ty:"D",st:{mon:11,d:17},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ט","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  79"},inh:"*LN*"},
+
+            // Ṣom ’Av
             {ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קל״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  137"},inh:"*LN*"},
         ]},
 
@@ -1018,6 +1096,13 @@
         "SSYT114":{ty:"D",st:{mon:8,d:15},ttls:{"he":"שיר של יום לפי מנהג תימן:  קי״ד","en":"Shir shel Yom (Teman):  114"},inh:"*LN*"},
         "SSYEM83":{ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי עדות המזרח:  פ״ג","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  83"},inh:"*LN*"},
         "SSYT83":{ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי מנהג תימן:  פ״ג","en":"Shir shel Yom (Teman):  83"},inh:"*LN*"},
+        "SSYSAY97":{ty:"D",st:{mon:1,d:17,thruD:20},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  97"},inh:"*LN*"},
+        "SSYSAY118":{ty:"D",st:{mon:1,d:23},rgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קי״ח (אסרו חג)","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  118"},inh:"*LN*"},
+        "SSYSAY30":{ty:"D",st:{mon:3,d:25,thruD:29},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  30"},inh:"*LN*"},
+        "SSYSAYBehab":{ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל״ג","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  33"},inh:"*LN*"},
+        "SSYSAY78":{ty:"D",st:{mon:8,d:17,thruD:20},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  78"},inh:"*LN*"},
+
+
 
         "*ספירת העומר*":{ty:"D",st:{mon:8,d:16},urls:{"en":"https://www.ou.org/holidays/category/sefirat-haomer/"}},
         "*חנוכה*":{ty:"D",st:{mon:3,d:25},urls:{"en":"https://www.ou.org/holidays/category/chanukah/"},mog:"🕎"},
@@ -1119,5 +1204,9 @@
         "Hosha‘noth:  Qel leMosha‘oth":{ty:"D",st:{mon:1,d:18,wkd:[6]},ttls:{"he":"הושענות:  א׳ למושעות","en":"Hosha‘noth:  Qel leMosha‘oth"},inh:"*LN*"},
         "*LN*":{ty:"D",st:{},mog:"🕍"},
         "GMB":{ty:"D",st:{mon:7,d:29},ttls:{"he":"גורן למעשר בהמה"}, nts:{"en":"בכורות נ״ז ע״ב\nרמב״ם ספר קרבנות הלכות בכונות פ״ז ה״ח"}},
+        "Behab":{ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},ttls:{"he":"בה״ב","en":"Behab"}},
+        "YKQ":{ty:"D",st:{mon:2,d:29,wkd:[1,2,3,4,5]},ttls:{"he":"יום כיפור קטן","en":"Yom Kippur Qaṭan"}},
+        "YKQ (brought forward)":{ty:"D",st:{mon:2,d:27,wkd:[5]},ttls:{"he":"יום כיפור קטן (מוקדם)","en":"Yom Kippur Qaṭan (brought forward)"}}
+
     }
 }
