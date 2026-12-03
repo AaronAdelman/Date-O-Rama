@@ -270,13 +270,31 @@
         {inh:"פרשת בא", ty:"D",st:{wkd:[7],yLens:[353,355,383,385],mon:5,d:8}},
         {inh:"פרשת בשלח/שבת שירה", ty:"D",st:{wkd:[7],yLens:[353,355,383,385],mon:5,d:15}},
         {inh:"פרשת יתרו", ty:"D",st:{wkd:[7],yLens:[353,355,383,385],mon:5,d:22}},
-        {inh:"פרשת משפטים/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[353,355],mon:5,d:29},nts:{"he":"ראש חודש אדר יהיה ביום ראשון וביום שני"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[353,355],mon:5,d:29},inh:"פרשת משפטים/שבת שקלים",nts:{"he":"ראש חודש אדר יהיה ביום ראשון וביום שני"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
         {inh:"פרשת תרומה", ty:"D",st:{wkd:[7],yLens:[353,355],mon:7,d:6}},
-        {inh:"פרשת תצוה/שבת זכור", ty:"D",st:{wkd:[7],yLens:[353,355],mon:7,d:13}},
-        {inh:"פרשת כי תשא/שבת פרה", ty:"D",st:{wkd:[7],yLens:[353,355],mon:7,d:20}},
-        {inh:"פרשת ויקהל־פקודי/שבת החודש", ty:"D",st:{wkd:[7],yLens:[353,355],mon:7,d:27},nts:{"he":"ראש חודש ניסן יהיה ביום שלישי"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[353,355],mon:7,d:13},inh:"פרשת תצוה/שבת זכור",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[353,355],mon:7,d:20},inh:"פרשת כי תשא/שבת פרה",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[353,355],mon:7,d:27},inh:"פרשת ויקהל־פקודי/שבת החודש",nts:{"he":"ראש חודש ניסן יהיה ביום שלישי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
         {inh:"פרשת ויקרא", ty:"D",st:{wkd:[7],yLens:[353,355],mon:8,d:5}},
-        {inh:"פרשת צו/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[353,355],mon:8,d:12}},
+
+        {ty:"D",st:{wkd:[7],yLens:[353,355],mon:8,d:12},inh:"פרשת צו/שבת הגדול",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
         {inh:"פרשת שמיני", ty:"D",st:{wkd:[7],yLens:[353,355],mon:8,d:26},nts:{"he":"ראש חודש אייר יהיה ביום רביעי וביום חמישי"}},
         {inh:"פרשת תזריע־מצורע", ty:"D",st:{wkd:[7],yLens:[353,355],mon:9,d:3}},
         {inh:"פרשת אחרי מות־קדושים", ty:"D",st:{wkd:[7],yLens:[353,355],mon:9,d:10}},
@@ -312,13 +330,31 @@
         {inh:"פרשת בא", ty:"D",st:{wkd:[7],yLens:[355,354,385,384],mon:5,d:6}},
         {inh:"פרשת בשלח/שבת שירה", ty:"D",st:{wkd:[7],yLens:[355,354,385,384],mon:5,d:13}},
         {inh:"פרשת יתרו", ty:"D",st:{wkd:[7],yLens:[355,354,385,384],mon:5,d:20}},
-        {inh:"פרשת משפטים/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[355,354],mon:5,d:27},nts:{"he":"ראש חודש אדר יהיה ביום שלישי וביום רביעי"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[355,354],mon:5,d:27},inh:"פרשת משפטים/שבת שקלים",nts:{"he":"ראש חודש אדר יהיה ביום שלישי וביום רביעי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
         {inh:"פרשת תרומה", ty:"D",st:{wkd:[7],yLens:[355,354],mon:7,d:4}},
-        {inh:"פרשת תצוה/שבת זכור", ty:"D",st:{wkd:[7],yLens:[355,354],mon:7,d:11}},
-        {inh:"פרשת כי תשא/שבת פרה", ty:"D",st:{wkd:[7],yLens:[355,354],mon:7,d:18}},
-        {inh:"פרשת ויקהל־פקודי/שבת החודש", ty:"D",st:{wkd:[7],yLens:[355,354],mon:7,d:25},nts:{"he":"ראש חודש ניסן יהיה ביום חמישי"}},
+
+        {inh:"פרשת תצוה/שבת זכור", ty:"D",st:{wkd:[7],yLens:[355,354],mon:7,d:11},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[355,354],mon:7,d:18},inh:"פרשת כי תשא/שבת פרה",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[355,354],mon:7,d:25},inh:"פרשת ויקהל־פקודי/שבת החודש",nts:{"he":"ראש חודש ניסן יהיה ביום חמישי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
         {inh:"פרשת ויקרא", ty:"D",st:{wkd:[7],yLens:[355,354],mon:8,d:3}},
-        {inh:"פרשת צו/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[355,354],mon:8,d:10}},
+
+        {ty:"D",st:{wkd:[7],yLens:[355,354],mon:8,d:10},inh:"פרשת צו/שבת הגדול",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
         {inh:"פרשת שמיני", ty:"D",st:{wkd:[7],yLens:[355,354],mon:8,d:24},nts:{"he":"ראש חודש אייר יהיה ביום שישי וביום שבת קודש"}},
         {inh:"פרשת תזריע־מצורע", ty:"D",st:{wkd:[7],yLens:[355,354],mon:9,d:1}},
         {inh:"פרשת אחרי מות־קדושים", ty:"D",st:{wkd:[7],yLens:[355,354],mon:9,d:8}},
@@ -372,13 +408,31 @@
         {inh:"פרשת בשלח/שבת שירה", ty:"D",st:{wkd:[7],yLens:[355,385],mon:5,d:10}},
         {inh:"פרשת יתרו", ty:"D",st:{wkd:[7],yLens:[355,385],mon:5,d:17}},
         {inh:"פרשת משפטים", ty:"D",st:{wkd:[7],yLens:[355],mon:5,d:24},nts:{"he":"ראש חודש אדר יהיה ביום שישי וביום שבת קודש"}},
-        {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:1},ttls:{"he":"פרשת תרומה/שבת שקלים","en":"Parashath Terumah/Shabbath Sheqalim"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"}},
-        {inh:"פרשת תצוה/שבת זכור", ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:8}},
+
+        {ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:1},ttls:{"he":"פרשת תרומה/שבת שקלים","en":"Parashath Terumah/Shabbath Sheqalim"},inh:"*Shabbath*",urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:8},inh:"פרשת תצוה/שבת זכור",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
         {inh:"פרשת כי תשא", ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:15}},
-        {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:22},ttls:{"he":"פרשת ויקהל/שבת פרה","en":"Parashath Wayyaqhel/Shabbath Parah"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"}},
-        {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:29},ttls:{"he":"פרשת פקודי/שבת החודש","en":"Parashath Fequdhe/Shabbath HaḤodhesh"},nts:{"he":"ראש חודש ניסן יהיה ביום ראשון"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:22},ttls:{"he":"פרשת ויקהל/שבת פרה","en":"Parashath Wayyaqhel/Shabbath Parah"},inh:"*Shabbath*",urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[355],mon:7,d:29},ttls:{"he":"פרשת פקודי/שבת החודש","en":"Parashath Fequdhe/Shabbath HaḤodhesh"},inh:"*Shabbath*",nts:{"he":"ראש חודש ניסן יהיה ביום ראשון"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
         {inh:"פרשת ויקרא", ty:"D",st:{wkd:[7],yLens:[355,353],mon:8,d:7}},
-        {inh:"פרשת צו/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[355,353],mon:8,d:14}},
+
+        {ty:"D",st:{wkd:[7],yLens:[355,353],mon:8,d:14},inh:"פרשת צו/שבת הגדול",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
         {inh:"פרשת שמיני", ty:"D",st:{wkd:[7],yLens:[355,353],mon:8,d:28},nts:{"he":"ראש חודש אייר יהיה ביום שני וביום שלישי"}},
         {inh:"פרשת תזריע־מצורע", ty:"D",st:{wkd:[7],yLens:[355,353],mon:9,d:5}},
         {inh:"פרשת אחרי מות־קדושים", ty:"D",st:{wkd:[7],yLens:[355,353],mon:9,d:12}},
@@ -413,13 +467,31 @@
         {inh:"פרשת בא", ty:"D",st:{wkd:[7],yLens:[354],mon:5,d:4}},
         {inh:"פרשת בשלח/שבת שירה", ty:"D",st:{wkd:[7],yLens:[354],mon:5,d:11}},
         {inh:"פרשת יתרו", ty:"D",st:{wkd:[7],yLens:[354],mon:5,d:18}},
-        {inh:"פרשת משפטים/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[354],mon:5,d:25},nts:{"he":"ראש חודש אדר יהיה ביום חמישי וביום שישי"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[354],mon:5,d:25},inh:"פרשת משפטים/שבת שקלים",nts:{"he":"ראש חודש אדר יהיה ביום חמישי וביום שישי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
         {inh:"פרשת תרומה", ty:"D",st:{wkd:[7],yLens:[354],mon:7,d:2}},
-        {inh:"פרשת תצוה/שבת זכור", ty:"D",st:{wkd:[7],yLens:[354],mon:7,d:9}},
+
+        {ty:"D",st:{wkd:[7],yLens:[354],mon:7,d:9},inh:"פרשת תצוה/שבת זכור",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
         {inh:"פרשת כי תשא", ty:"D",st:{wkd:[7],yLens:[354],mon:7,d:16}},
-        {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[354],mon:7,d:23},ttls:{"he":"פרשת ויקהל־פקודי/שבת פרה","en":"Parashath Wayyaqhel-Fequdhe/Shabbath Parah"},nts:{"he":"ראש חודש ניסן יהיה ביום שבת קודש"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"}},
-        {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[354],mon:8,d:1},ttls:{"he":"פרשת ויקרא/שבת החודש","en":"Parashath Wayyiqra’/Shabbath HaḤodhesh"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"}},
-        {inh:"פרשת צו/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[354],mon:8,d:8}},
+
+       {ty:"D",st:{wkd:[7],yLens:[354],mon:7,d:23},ttls:{"he":"פרשת ויקהל־פקודי/שבת פרה","en":"Parashath Wayyaqhel-Fequdhe/Shabbath Parah"},inh:"*Shabbath*",nts:{"he":"ראש חודש ניסן יהיה ביום שבת קודש"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"},subEvts:[
+           {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+       ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[354],mon:8,d:1},ttls:{"he":"פרשת ויקרא/שבת החודש","en":"Parashath Wayyiqra’/Shabbath HaḤodhesh"},inh:"*Shabbath*",urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[354],mon:8,d:8},inh:"פרשת צו/שבת הגדול",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
         {inh:"פרשת שמיני", ty:"D",st:{wkd:[7],yLens:[354],mon:8,d:22},rgns:["IL","PS"]},
         {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[354],mon:8,d:29},ttls:{"he":"פרשת תזריע־מצורע/שבת מחר חודש","en":"Parasath Tazria‘-Meṣora‘/Shabbath Maḥar Ḥodhesh"},nts:{"he":"ראש חודש אייר יהיה ביום ראשון וביום שני"},rgns:["IL","PS"]},
         {inh:"פרשת אחרי מות־קדושים", ty:"D",st:{wkd:[7],yLens:[354],mon:9,d:6},rgns:["IL","PS"]},
@@ -466,11 +538,25 @@
         {inh:"פרשת בא", ty:"D",st:{wkd:[7],yLens:[353,383],mon:5,d:10}},
         {inh:"פרשת בשלח/שבת שירה", ty:"D",st:{wkd:[7],yLens:[353,383],mon:5,d:17}},
         {inh:"פרשת יתרו", ty:"D",st:{wkd:[7],yLens:[353],mon:5,d:24},nts:{"he":"ראש חודש אדר יהיה ביום שישי וביום שבת קודש"}},
-        {inh:"פרשת משפטים/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:1}},
-        {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:8},ttls:{"he":"פרשת תרומה/שבת זכור","en":"Parashath Terumah/Shabbath Zakhor"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:1},inh:"פרשת משפטים/שבת שקלים",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:8},ttls:{"he":"פרשת תרומה/שבת זכור","en":"Parashath Terumah/Shabbath Zakhor"},inh:"*Shabbath*",urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
         {inh:"פרשת תצוה", ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:15}},
-        {inh:"פרשת כי תשא/שבת פרה", ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:22}},
-        {inh:"פרשת ויקהל־פקודי/שבת החודש", ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:29},nts:{"he":"ראש חודש ניסן יהיה ביום ראשון"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:22},inh:"פרשת כי תשא/שבת פרה",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[353],mon:7,d:29},inh:"פרשת ויקהל־פקודי/שבת החודש",nts:{"he":"ראש חודש ניסן יהיה ביום ראשון"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
         {inh:"פרשת חיי שרה", ty:"D",st:{wkd:[7],yLens:[355,385],mon:2,d:27},nts:{"he":"ראש חודש כסלו יהיה ביום שלישי וביום רביעי"}},
         {inh:"פרשת תולדות", ty:"D",st:{wkd:[7],yLens:[355,385],mon:3,d:4}},
         {inh:"פרשת ויצא", ty:"D",st:{wkd:[7],yLens:[355,385],mon:3,d:11}},
@@ -480,13 +566,31 @@
         {inh:"פרשת תרומה", ty:"D",st:{wkd:[7],yLens:[383,385],mon:6,d:6}},
         {inh:"פרשת תצוה", ty:"D",st:{wkd:[7],yLens:[383,385],mon:6,d:13}},
         {inh:"פרשת כי תשא", ty:"D",st:{wkd:[7],yLens:[383,385],mon:6,d:20}},
-        {inh:"פרשת ויקהל/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[383,385],mon:6,d:27},nts:{"he":"ראש חודש אדר שני יהיה ביום שלישי וביום רביעי"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[383,385],mon:6,d:27},inh:"פרשת ויקהל/שבת שקלים",nts:{"he":"ראש חודש אדר שני יהיה ביום שלישי וביום רביעי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
         {inh:"פרשת פקודי", ty:"D",st:{wkd:[7],yLens:[383,385],mon:7,d:4}},
-        {inh:"פרשת ויקרא/שבת זכור", ty:"D",st:{wkd:[7],yLens:[383,385],mon:7,d:11}},
-        {inh:"פרשת צו/שבת פרה", ty:"D",st:{wkd:[7],yLens:[383,385],mon:7,d:18}},
-        {inh:"פרשת שמיני/שבת החודש", ty:"D",st:{wkd:[7],yLens:[383,385],mon:7,d:25},nts:{"he":"ראש חודש ניסן יהיה ביום חמישי"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[383,385],mon:7,d:11},inh:"פרשת ויקרא/שבת זכור",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383,385],mon:7,d:18},inh:"פרשת צו/שבת פרה",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383,385],mon:7,d:25},inh:"פרשת שמיני/שבת החודש",nts:{"he":"ראש חודש ניסן יהיה ביום חמישי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
         {inh:"פרשת תזריע", ty:"D",st:{wkd:[7],yLens:[383,385],mon:8,d:3}},
-        {inh:"פרשת מצורע/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[383,385],mon:8,d:10}},
+
+        {ty:"D",st:{wkd:[7],yLens:[383,385],mon:8,d:10},inh:"פרשת מצורע/שבת הגדול",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
         {inh:"פרשת אחרי מות", ty:"D",st:{wkd:[7],yLens:[383,385],mon:8,d:24},nts:{"he":"ראש חודש אייר יהיה ביום שישי וביום שבת קודש"}},
         {inh:"פרשת קדושים", ty:"D",st:{wkd:[7],yLens:[383,385],mon:9,d:1}},
         {inh:"פרשת אמור", ty:"D",st:{wkd:[7],yLens:[383,385],mon:9,d:8}},
@@ -496,13 +600,31 @@
         {inh:"פרשת תרומה", ty:"D",st:{wkd:[7],yLens:[385,384],mon:6,d:4}},
         {inh:"פרשת תצוה", ty:"D",st:{wkd:[7],yLens:[385,384],mon:6,d:11}},
         {inh:"פרשת כי תשא", ty:"D",st:{wkd:[7],yLens:[385,384],mon:6,d:18}},
-        {inh:"פרשת ויקהל/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[385,384],mon:6,d:25},nts:{"he":"ראש חודש אדר שני יהיה ביום חמישי וביום שישי"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[385,384],mon:6,d:25},inh:"פרשת ויקהל/שבת שקלים",nts:{"he":"ראש חודש אדר שני יהיה ביום חמישי וביום שישי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
         {inh:"פרשת פקודי", ty:"D",st:{wkd:[7],yLens:[385,384],mon:7,d:2}},
-        {inh:"פרשת ויקרא/שבת זכור", ty:"D",st:{wkd:[7],yLens:[385,384],mon:7,d:9}},
+
+        {ty:"D",st:{wkd:[7],yLens:[385,384],mon:7,d:9},inh:"פרשת ויקרא/שבת זכור",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
         {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[385,384],mon:7,d:16},ttls:{"he":"פרשת צו","en":"Parashath Ṣaw"}},
-        {inh:"פרשת שמיני/שבת פרה", ty:"D",st:{wkd:[7],yLens:[385,384],mon:7,d:23},nts:{"he":"ראש חודש ניסן יהיה ביום שבת קודש"}},
-        {inh:"פרשת תזריע/שבת החודש", ty:"D",st:{wkd:[7],yLens:[385,384],mon:8,d:1}},
-        {inh:"פרשת מצורע/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[385,384],mon:8,d:8}},
+
+        {ty:"D",st:{wkd:[7],yLens:[385,384],mon:7,d:23},inh:"פרשת שמיני/שבת פרה",nts:{"he":"ראש חודש ניסן יהיה ביום שבת קודש"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[385,384],mon:8,d:1},inh:"פרשת תזריע/שבת החודש",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[385,384],mon:8,d:8},inh:"פרשת מצורע/שבת הגדול",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
         {inh:"פרשת אחרי מות", ty:"D",st:{wkd:[7],yLens:[385,384],mon:8,d:22},rgns:["IL","PS"]},
         {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[385,384],mon:8,d:29},ttls:{"he":"פרשת קדושים/שבת מחר חודש","en":"Parashath Qedhoshim/Shabbath Maḥar Ḥodhesh"},nts:{"he":"ראש חודש אייר יהיה ביום ראשון וביום שני"},rgns:["IL","PS"]},
         {inh:"פרשת אמור", ty:"D",st:{wkd:[7],yLens:[385,384],mon:9,d:6},rgns:["IL","PS"]},
@@ -549,12 +671,31 @@
         {inh:"פרשת תרומה", ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:3}},
         {inh:"פרשת תצוה", ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:10}},
         {inh:"פרשת כי תשא", ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:17}},
-        {inh:"פרשת ויקהל־פקודי/שבת החודש", ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:24},nts:{"he":"ראש חודש אדר שני יהיה ביום שישי וביום שבת קודש"}},
-        {inh:"פרשת פקודי/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:1}},
-        {inh:"פרשת ויקרא/שבת זכור", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:8}},
-        {inh:"פרשת צו/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:15}},
-        {inh:"פרשת שמיני/שבת פרה", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:22}},
-        {inh:"פרשת תזריע/שבת החודש", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:29},nts:{"he":"ראש חודש ניסן יהיה ביום ראשון"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:24},inh:"פרשת ויקהל־פקודי/שבת החודש",nts:{"he":"ראש חודש אדר שני יהיה ביום שישי וביום שבת קודש"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:1},inh:"פרשת פקודי/שבת שקלים",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:8},inh:"פרשת ויקרא/שבת זכור",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:15},inh:"פרשת צו/שבת הגדול",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:22},inh:"פרשת שמיני/שבת פרה",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:29},inh:"פרשת תזריע/שבת החודש",nts:{"he":"ראש חודש ניסן יהיה ביום ראשון"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
         {inh:"פרשת מצורע", ty:"D",st:{wkd:[7],yLens:[383],mon:8,d:7}},
         {inh:"פרשת אחרי מות/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[383],mon:8,d:14}},
         {inh:"פרשת קדושים", ty:"D",st:{wkd:[7],yLens:[383],mon:8,d:28},nts:{"he":"ראש חודש אייר יהיה ביום שני וביום שלישי"}},
@@ -576,14 +717,35 @@
         {inh:"פרשת תרומה", ty:"D",st:{wkd:[7],yLens:[385],mon:6,d:1}},
         {inh:"פרשת תצוה", ty:"D",st:{wkd:[7],yLens:[385],mon:6,d:8}},
         {inh:"פרשת כי תשא", ty:"D",st:{wkd:[7],yLens:[385],mon:6,d:15}},
-        {inh:"פרשת ויקהל־פקודי/שבת החודש", ty:"D",st:{wkd:[7],yLens:[385],mon:6,d:22}},
-        {inh:"פרשת פקודי/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[385],mon:6,d:29},nts:{"he":"ראש חודש אדר שני יהיה ביום ראשון וביום שני"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[385],mon:6,d:22},inh:"פרשת ויקהל־פקודי/שבת החודש", subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[385],mon:6,d:29},inh:"פרשת פקודי/שבת שקלים",nts:{"he":"ראש חודש אדר שני יהיה ביום ראשון וביום שני"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
         {inh:"פרשת ויקרא", ty:"D",st:{wkd:[7],yLens:[385],mon:7,d:6}},
-        {inh:"*Shabbath*", ty:"D",st:{wkd:[7],yLens:[385],mon:7,d:13},ttls:{"he":"פרשת צו/שבת זכור"},urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"}},
-        {inh:"פרשת שמיני/שבת פרה", ty:"D",st:{wkd:[7],yLens:[385],mon:7,d:20}},
-        {inh:"פרשת תזריע/שבת החודש", ty:"D",st:{wkd:[7],yLens:[385],mon:7,d:27},nts:{"he":"ראש חודש ניסן יהיה ביום שלישי"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[385],mon:7,d:13},ttls:{"he":"פרשת צו/שבת זכור"},inh:"*Shabbath*",urls:{"en":"https://www.ou.org/holidays/category/four-shabbatot/"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[385],mon:7,d:20},inh:"פרשת שמיני/שבת פרה",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[385],mon:7,d:27},inh:"פרשת תזריע/שבת החודש",nts:{"he":"ראש חודש ניסן יהיה ביום שלישי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
         {inh:"פרשת מצורע", ty:"D",st:{wkd:[7],yLens:[385],mon:8,d:5}},
-        {inh:"פרשת אחרי מות/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[385],mon:8,d:12}},
+
+        {ty:"D",st:{wkd:[7],yLens:[385],mon:8,d:12},inh:"פרשת אחרי מות/שבת הגדול", subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
         {inh:"פרשת קדושים", ty:"D",st:{wkd:[7],yLens:[385],mon:8,d:26},nts:{"he":"ראש חודש אייר יהיה ביום רביעי וביום חמישי"}},
         {inh:"פרשת אמור", ty:"D",st:{wkd:[7],yLens:[385],mon:9,d:3}},
         {inh:"פרשת בהר", ty:"D",st:{wkd:[7],yLens:[385],mon:9,d:10}},
@@ -603,13 +765,31 @@
         {inh:"פרשת תרומה", ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:8}},
         {inh:"פרשת תצוה", ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:15}},
         {inh:"פרשת כי תשא", ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:22}},
-        {inh:"פרשת ויקהל/שבת שקלים", ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:29},nts:{"he":"ראש חודש אדר שני יהיה ביום ראשון וביום שני"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:6,d:29},inh:"פרשת ויקהל/שבת שקלים",nts:{"he":"ראש חודש אדר שני יהיה ביום ראשון וביום שני"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY49"},
+        ]},
+
         {inh:"פרשת פקודי", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:6}},
-        {inh:"פרשת ויקרא/שבת זכור", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:13}},
-        {inh:"פרשת צו/שבת פרה", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:20}},
-        {inh:"פרשת שמיני/שבת החודש", ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:27},nts:{"he":"ראש חודש ניסן יהיה ביום שלישי"}},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:13},inh:"פרשת ויקרא/שבת זכור",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY109"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:20},inh:"פרשת צו/שבת פרה",subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY51"},
+        ]},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:7,d:27},inh:"פרשת שמיני/שבת החודש",nts:{"he":"ראש חודש ניסן יהיה ביום שלישי"},subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY77"},
+        ]},
+
         {inh:"פרשת תזריע", ty:"D",st:{wkd:[7],yLens:[383],mon:8,d:5}},
-        {inh:"פרשת מצורע/שבת הגדול", ty:"D",st:{wkd:[7],yLens:[383],mon:8,d:12}},
+
+        {ty:"D",st:{wkd:[7],yLens:[383],mon:8,d:12},inh:"פרשת מצורע/שבת הגדול", subEvts:[
+            {ty:"D",st:{wkd:[7]},inh:"SSYASY95"},
+        ]},
+
         {inh:"פרשת אחרי מות", ty:"D",st:{wkd:[7],yLens:[383],mon:8,d:26},nts:{"he":"ראש חודש אייר יהיה ביום רביעי וביום חמישי"}},
         {inh:"פרשת קדושים", ty:"D",st:{wkd:[7],yLens:[383],mon:9,d:3}},
         {inh:"פרשת אמור", ty:"D",st:{wkd:[7],yLens:[383],mon:9,d:10}},
@@ -1101,6 +1281,12 @@
         "SSYSAY30":{ty:"D",st:{mon:3,d:25,thruD:29},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  30"},inh:"*LN*"},
         "SSYSAYBehab":{ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל״ג","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  33"},inh:"*LN*"},
         "SSYSAY78":{ty:"D",st:{mon:8,d:17,thruD:20},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  78"},inh:"*LN*"},
+        "SSYASY49":{ty:"D",st:{wkd:[7]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  מ״ט","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  49"},inh:"*LN*"},
+        "SSYASY109":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ט","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  109"},inh:"*LN*"},
+        "SSYASY51":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  נ״א","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  51"},inh:"*LN*"},
+        "SSYASY77":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  77"},inh:"*LN*"},
+        "SSYASY95":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  95"},inh:"*LN*"},
+
 
         "*OmerCounting*":{ty:"D",st:{mon:8,d:16},urls:{"en":"https://www.ou.org/holidays/category/sefirat-haomer/"}},
         "*Hanukkah*":{ty:"D",st:{mon:3,d:25},urls:{"en":"https://www.ou.org/holidays/category/chanukah/"},mog:"🕎"},
