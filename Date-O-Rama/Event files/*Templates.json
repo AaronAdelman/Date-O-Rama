@@ -8,7 +8,6 @@
     tpls:{
         "*Astrol*":{ty:"M",st:{}, urls:{"en":"http://skepdic.com/astrology.html"}},
         "*BD*":{ty:"D",st:{},mog:"🎂"},
-        "*Birthstone":{ty:"D",st:{},urls:{"en":"https://en.wikipedia.org/wiki/Birthstone"}},
         "*Choc*":{ty:"D",st:{mon:2,d:9}, urls:{"en":"https://en.wikipedia.org/wiki/World_Chocolate_Day"},mog:"🍫"},
         "*Coron*":{ty:"D",st:{},mog:"👑"},
         "*DA*":{ty:"D",st:{},mog:"🪦"},
