@@ -5,23 +5,21 @@
     color:{name:"pink"},
     mog:"🌼",
     fst:{era:1,y:1792},
+    urls:{"en":"https://www.almanac.com/content/birth-month-flowers-and-their-meanings"},
     evts:[
         {ty:"Y",st:{},subEvts:[
-            {ty:"M",st:{mon:1}, ttls:{"en":"January:  Carnation, Snowdrop"},inh:"*F*"},
-            {ty:"M",st:{mon:2}, ttls:{"en":"February:  Violet, Primrose"},inh:"*F*"},
-            {ty:"M",st:{mon:3}, ttls:{"en":"March:  Daffodil"},inh:"*F*"},
-            {ty:"M",st:{mon:4}, ttls:{"en":"April:  Sweet pea, Daisy"},inh:"*F*"},
-            {ty:"M",st:{mon:5}, ttls:{"en":"May:  Lily-of-the-valley, Hawthorn"},inh:"*F*"},
-            {ty:"M",st:{mon:6}, ttls:{"en":"June:  Rose, Honeysuckle"},inh:"*F*",mog:"🌹"},
-            {ty:"M",st:{mon:7}, ttls:{"en":"July:  Larkspur, Water lily"},inh:"*F*"},
-            {ty:"M",st:{mon:8}, ttls:{"en":"August:  Gladiolus, Poppy"},inh:"*F*"},
-            {ty:"M",st:{mon:9}, ttls:{"en":"September:  Aster, Morning glory"},inh:"*F*"},
-            {ty:"M",st:{mon:10},ttls:{"en":"October:  Marigold, Cosmos"},inh:"*F*"},
-            {ty:"M",st:{mon:11},ttls:{"en":"November:  Chrysanthemum"},inh:"*F*"},
-            {ty:"M",st:{mon:12},ttls:{"en":"December:  Holly, Narcissus (paperwhite)"},inh:"*F*"},
+            {ty:"M",st:{mon:1}, ttls:{"en":"January:  Carnation, Snowdrop"}},
+            {ty:"M",st:{mon:2}, ttls:{"en":"February:  Violet, Primrose"}},
+            {ty:"M",st:{mon:3}, ttls:{"en":"March:  Daffodil"}},
+            {ty:"M",st:{mon:4}, ttls:{"en":"April:  Sweet pea, Daisy"}},
+            {ty:"M",st:{mon:5}, ttls:{"en":"May:  Lily-of-the-valley, Hawthorn"}},
+            {ty:"M",st:{mon:6}, ttls:{"en":"June:  Rose, Honeysuckle"},mog:"🌹"},
+            {ty:"M",st:{mon:7}, ttls:{"en":"July:  Larkspur, Water lily"}},
+            {ty:"M",st:{mon:8}, ttls:{"en":"August:  Gladiolus, Poppy"}},
+            {ty:"M",st:{mon:9}, ttls:{"en":"September:  Aster, Morning glory"}},
+            {ty:"M",st:{mon:10},ttls:{"en":"October:  Marigold, Cosmos"}},
+            {ty:"M",st:{mon:11},ttls:{"en":"November:  Chrysanthemum"}},
+            {ty:"M",st:{mon:12},ttls:{"en":"December:  Holly, Narcissus (paperwhite)"}},
         ]},
-    ],
-    tpls:{
-        "*F*":{ty:"D",st:{},urls:{"en":"https://www.almanac.com/content/birth-month-flowers-and-their-meanings"}}
-    }
+    ]
 }
