@@ -809,15 +809,27 @@
         {ty:"D",st:{mon:9,d:20},inh:"GMB"},
         {ty:"D",st:{mon:13,d:29},inh:"GMB"},
 
-        {ty:"Y",st:{},subEvts:[
-            // Behab
-            {ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},inh:"Behab"},
-            {ty:"D",st:{mon:2,d:6,thruD:11,wkd:[5]},inh:"Behab"},
-            {ty:"D",st:{mon:2,d:10,thruD:15,wkd:[2]},inh:"Behab"},
-            {ty:"D",st:{mon:9,d:5,thruD:10,wkd:[2]},inh:"Behab"},
-            {ty:"D",st:{mon:9,d:8,thruD:13,wkd:[5]},inh:"Behab"},
-            {ty:"D",st:{mon:9,d:12,thruD:17,wkd:[2]},inh:"Behab"},
+        // Behab
+        {ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},inh:"Behab",subEvts:[
+            {ty:"D",st:{},inh:"SSYSAYBehab"},
+        ]},
+        {ty:"D",st:{mon:2,d:6,thruD:11,wkd:[5]},inh:"Behab",subEvts:[
+            {ty:"D",st:{},inh:"SSYSAYBehab"},
+        ]},
+        {ty:"D",st:{mon:2,d:10,thruD:15,wkd:[2]},inh:"Behab",subEvts:[
+            {ty:"D",st:{},inh:"SSYSAYBehab"},
+        ]},
+        {ty:"D",st:{mon:9,d:5,thruD:10,wkd:[2]},inh:"Behab",subEvts:[
+            {ty:"D",st:{},inh:"SSYSAYBehab"},
+        ]},
+        {ty:"D",st:{mon:9,d:8,thruD:13,wkd:[5]},inh:"Behab",subEvts:[
+            {ty:"D",st:{},inh:"SSYSAYBehab"},
+        ]},
+        {ty:"D",st:{mon:9,d:12,thruD:17,wkd:[2]},inh:"Behab",subEvts:[
+            {ty:"D",st:{},inh:"SSYSAYBehab"},
+        ]},
 
+        {ty:"Y",st:{},subEvts:[
             // Yom Kippur Qaṭan
             {ty:"D",st:{mon:2,d:29,wkd:[1,2,3,4,5]},inh:"YKQ"},
             {ty:"D",st:{mon:2,d:27,wkd:[5]},inh:"YKQ (brought forward)"},
@@ -1153,14 +1165,6 @@
             {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYSAY30"},
             {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYSAY30"},
             {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYSAY30"},
-
-            // Behab
-            {ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},inh:"SSYSAYBehab"},
-            {ty:"D",st:{mon:2,d:6,thruD:11,wkd:[5]},inh:"SSYSAYBehab"},
-            {ty:"D",st:{mon:2,d:10,thruD:15,wkd:[2]},inh:"SSYSAYBehab"},
-            {ty:"D",st:{mon:9,d:5,thruD:10,wkd:[2]},inh:"SSYSAYBehab"},
-            {ty:"D",st:{mon:9,d:8,thruD:13,wkd:[5]},inh:"SSYSAYBehab"},
-            {ty:"D",st:{mon:9,d:12,thruD:17,wkd:[2]},inh:"SSYSAYBehab"},
 
             //Ṣom Ṭeveth
             {ty:"D",st:{mon:4,d:10},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ד","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  74"},inh:"*LN*"},
