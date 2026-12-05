@@ -1262,7 +1262,7 @@
         "SSYG12":{ty:"D",st:{mon:1,d:22,wkd:[2,4,5]},ttls:{"he":"שיר של יום לפי הגר״א:  י״ב","en":"Shir shel Yom (Vilna Ga’on):  12"},inh:"*LN*"},
         "SSYG104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי הגר״א:  ק״ד","en":"Shir shel Yom (Vilna Ga’on):  104"},inh:"*LN*"},
         "SSY92":{ty:"D",st:{wkd:[7]},ttls:{"he":"שיר של יום:  צ״ב","en":"Shir shel Yom:  92"},inh:"*LN*"},
-        "SSYG30":{ty:"D",st:{wkd:[7]},ttls:{"he":"שיר של יום:  ל׳","en":"Shir shel Yom:  30"},inh:"*LN*"},
+        "SSYG30":{ty:"D",st:{wkd:[7]},ttls:{"he":"שיר של יום לפי הגר״א:  ל׳","en":"Shir shel Yom(Vilna Ga’on):  30"},inh:"*LN*"},
         "SSYEM104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי עדות המזרח:  ק״ד","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  104"},inh:"*LN*"},
         "SSYSAY104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ד","en":"Shir shel Yom (Siddur ‘Avodhath Yisra’el):  104"},inh:"*LN*"},
         "SSYT98-99":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי מנהג תימן:  צ״ח וצ״ט","en":"Shir shel Yom (Teman):  98 and 99"},inh:"*LN*"},

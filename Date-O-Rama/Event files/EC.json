@@ -23,7 +23,9 @@
         {ty:"D",st:{mon:11,d:2,wkd:[5]},ttls:{"en":"Independence of Cuenca (additional day)"},urls:{"en":"https://nationaltoday.com/independence-of-cuenca-holiday/"},fst:{era:1,y:1820}},
         {ty:"D",st:{mon:11,d:3},ttls:{"en":"Independence of Cuenca","es":"Independencia de Cuenca"},urls:{"en":"https://nationaltoday.com/independence-of-cuenca-holiday/"},fst:{era:1,y:1820}},
         {ty:"D",st:{mon:11,d:4,wkd:[2]},ttls:{"en":"Independence of Cuenca (in lieu)"},urls:{"en":"https://nationaltoday.com/independence-of-cuenca-holiday/"},fst:{era:1,y:1820}},
+        {ty:"D",st:{mon:12,d:5,wkd:[6]},inh:"QuitoFoundationD (IL)",fst:{era:1,y:1534}},
         {ty:"D",st:{mon:12,d:6},urls:{"en":"https://nationaltoday.com/foundation-of-quito-day/"},ttls:{"en":"Foundation of Quito Day","es":"Primer Grito de Independencia"},fst:{era:1,y:1534}},
+        {ty:"D",st:{mon:12,d:7,wkd:[2]},inh:"QuitoFoundationD (IL)",fst:{era:1,y:1534}},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
 
         {ty:"D",st:{mon:2,d:12},ttls:{"en":"Galapagos Day","es":"Día de la Provincia de Galápagos"},nts:{"en":"Amazon and Galapagos Day\nOrient Day","es":"Día del Oriente)"},mog:"🐢"},
@@ -38,5 +40,9 @@
         {ty:"D",st:{mon:7,d:14},inh:"FriendshipD"},
         {ty:"D",st:{mon:6,d:21},inh:"AndeanNY",fst:{era:1,y:2009}},
         {ty:"D",st:{mon:8,d:1},inh:"PachamamaD",fst:{era:1,y:1990}},
-    ]
+    ],
+    tpls:{
+        "QuitoFoundationD (IL)":{ty:"D",st:{mon:12,d:7,wkd:[2]},ttls:{"en":"Foundation of Quito Day (in lieu)"},urls:{"en":"https://www.officeholidays.com/holidays/ecuador/foundation-of-quito-day"}},
+
+    }
 }

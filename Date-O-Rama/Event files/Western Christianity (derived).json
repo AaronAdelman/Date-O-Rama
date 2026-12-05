@@ -111,7 +111,7 @@
         {ty:"D",st:{mon:12,d:5},inh:"LiteUpALifeD",fst:{era:1,y:1984}},
         {ty:"D",st:{mon:12,d:5},ttls:{"en":"Krampusnacht"}, urls:{"en":"https://www.daysoftheyear.com/days/krampusnacht/"},nts:{"en":"Krampus Night"}},
         {ty:"D",st:{mon:12,d:6,thruD:12,wkd:[5]},inh:"XmasJumperD",fst:{era:1,y:2012}},
-        {ty:"D",st:{mon:12,d:6},ttls:{"en":"Mitten Tree Day"}, urls:{"en":"https://www.daysoftheyear.com/days/mitten-tree-day/"},mog:"🧤"},
+        {ty:"D",st:{mon:12,d:6},ttls:{"en":"Mitten Tree Day"}, urls:{"en":"https://www.daysoftheyear.com/days/mitten-tree-day/"},mog:"🧤",fst:{era:1,y:1949},"//":"“First” is a bound."},
         {ty:"D",st:{mon:12,d:6},ttls:{"en":"National “Cook for Christmas” Day"}, urls:{"en":"https://www.checkiday.com/d230c484c886805e326988ea818fc006/national-cook-for-christmas-day"},fst:{era:1,y:2014}},
         {ty:"D",st:{mon:12,d:8},inh:"NXmasTreeD",fst:{era:1,y:2015}},
         {ty:"D",st:{mon:12,d:9},ttls:{"en":"Christmas Card Day"},nts:{"en":"National Christmas Card Day"}, urls:{"en":"https://www.daysoftheyear.com/days/christmas-card-day/"},fst:{era:1,y:1843},"//":"“First” is a bound."},
