@@ -35,6 +35,5 @@
     ],
     tpls:{
         "*Ox*":{ty:"D",st:{},mog:"🐂",inh:"*Astrol*"},
-        "*Rabbit*":{ty:"D",st:{},mog:"🐇",inh:"*Astrol*"},
     }
 }

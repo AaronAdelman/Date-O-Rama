@@ -3,7 +3,7 @@
 // Iceland
     defLocale:"en",
     cal:"gre",
-    color:{r:0.00,g:0.45,b:0.81},
+    color:{name:"cyan"},
     urls:{"en":"https://en.wikipedia.org/wiki/Public_holidays_in_Iceland"},
     fst:{era:1,y:1944},
     evts:[

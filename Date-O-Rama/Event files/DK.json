@@ -40,7 +40,7 @@
         {ty:"D",st:{mon:10,d:31},inh:"Halloween"},
         {ttls:{"en":"The eve before Saint Martin’s Day","da":"Mortensaften"}, ty:"D",st:{mon:11,d:10}},
         {ty:"D",st:{mon:11,d:11},inh:"StMartinOfTours"},
-        {inh:"StLucia", ty:"D",st:{mon:12,d:13}},
+        {ty:"D",st:{mon:12,d:13},inh:"StLucia"},
 
         {ty:"D",st:{mon:6,d:11},ttls:{"en":"Birthday of Prince Henrik"},inh:"*BD*",urls:{"en":"https://webplus.info/index.php?page=340&event=57737"}},
         {ty:"D",st:{mon:11,d:20},inh:"ChildrensD"},

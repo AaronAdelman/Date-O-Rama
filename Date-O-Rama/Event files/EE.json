@@ -3,7 +3,7 @@
 // Estonia
     defLocale:"en",
     cal:"gre",
-    color:{r:0.00,g:0.45,b:0.81},
+    color:{name:"cyan"},
     fst:{era:1,y:1918},
     urls:{"en":"https://en.wikipedia.org/wiki/Public_holidays_in_Estonia"},
     evts:[

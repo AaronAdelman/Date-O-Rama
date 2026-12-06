@@ -3,7 +3,7 @@
 // Saint Lucia, AKA Saint Luica
     defLocale:"en",
     cal:"gre",
-    color:{r:0.00,g:0.47,b:0.78},
+    color:{name:"cyan"},
     fst:{era:1,y:1979},
     urls:{"en":"https://en.wikipedia.org/wiki/Public_holidays_in_Saint_Lucia"},
     evts:[
@@ -15,15 +15,16 @@
         {ty:"D",st:{mon:5,d:1},inh:"LaborD"},
         {ty:"D",st:{misc:"E",oD:50},inh:"WhitMon"},
         {ty:"D",st:{misc:"E",oD:60},inh:"CorpusXi"},
-        {ty:"D",st:{mon:8,d:1},inh:"EmancipationD", urls:{"en":"https://www.officeholidays.com/holidays/saint-lucia/emancipation-day"}},
-        {ty:"D",st:{mon:10,wkd:[2],nth:1}, urls:{"en":"https://www.officeholidays.com/holidays/saint-lucia/thanksgiving-day"},inh:"Tg"},
-        {ty:"D",st:{mon:12,d:13}, urls:{"en":"https://nationaltoday.com/national-day-of-saint-lucia/"},inh:"ND",fst:{era:1,y:1979}},
-        {inh:"StLucia", ty:"D",st:{mon:12,d:13}},
+        {ty:"D",st:{mon:8,d:1},inh:"EmancipationD",urls:{"en":"https://www.officeholidays.com/holidays/saint-lucia/emancipation-day"}},
+        {ty:"D",st:{mon:10,wkd:[2],nth:1},inh:"Tg", urls:{"en":"https://www.officeholidays.com/holidays/saint-lucia/thanksgiving-day"}},
+        {ty:"D",st:{mon:12,d:13},inh:"ND",urls:{"en":"https://nationaltoday.com/national-day-of-saint-lucia/"},fst:{era:1,y:1979}},
+        {ty:"D",st:{mon:12,d:14,wkd:[2]},inh:"ND (IL)",urls:{"en":"https://nationaltoday.com/national-day-of-saint-lucia/"},fst:{era:1,y:1979}},
+        {ty:"D",st:{mon:12,d:13},inh:"StLucia"},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
         {ty:"D",st:{mon:12,d:26},inh:"BoxingD"},
 
-        {ty:"D",st:{mon:9,d:27}, urls:{"en":"https://www.officeholidays.com/holidays/saint-lucia/julien-alfred-day"},ttls:{"en":"Julien Alfred Day"},fst:{era:1,y:2024},mog:"🥇"},
-        
+        {ty:"D",st:{mon:9,d:27},ttls:{"en":"Julien Alfred Day"},urls:{"en":"https://www.officeholidays.com/holidays/saint-lucia/julien-alfred-day"},fst:{era:1,y:2024},mog:"🥇"},
+
         {ty:"D",st:{mon:6,wkd:[1],nth:3},inh:"FathersD"},
         {ty:"D",st:{mon:5,wkd:[1],nth:2},inh:"MothersD"},
     ]
