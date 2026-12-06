@@ -2,7 +2,7 @@
     ttls:{"*":"SR"},
 // Suriname
     defLocale:"en",
-    cal:"chi*",
+    cal:"chi",
     color:{name:"green"},
     urls:{"en":"https://en.wikipedia.org/wiki/Culture_of_Suriname"},
     evts:[

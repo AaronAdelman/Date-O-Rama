@@ -83,7 +83,7 @@ enum ASACalendarCode: String, Codable {
     
     /// Gregorian and all calendar systems in which the days, months, and weeks are identical to Gregorian, e.g., Buddhist and Japanese
     case allGregorianMonthsWeeksDays = "gre*"
-    case allChineseMonthsWeeksDays = "chi*"
+//    case allChineseMonthsWeeksDays = "chi*"
 
     case allSupportingTimeZones      = "tz*"
     case allSupportingEarthLocations = "xloc*"
@@ -94,7 +94,9 @@ extension ASACalendarCode {
     /// An “abstract” calendar code represents a group of calendars, not an individual calendar which can be manifested.
     var isAbstract: Bool {
         switch self {
-        case .allEarth, .allHebrew, .allHebrewSolarTime, .allIslamic, .allIslamicSolarTime, .allGregorianMonthsWeeksDays, .allChineseMonthsWeeksDays, .allSupportingTimeZones, .allSupportingEarthLocations, .allEthiopic:
+        case .allEarth, .allHebrew, .allHebrewSolarTime, .allIslamic, .allIslamicSolarTime, .allGregorianMonthsWeeksDays,
+//                .allChineseMonthsWeeksDays,
+                .allSupportingTimeZones, .allSupportingEarthLocations, .allEthiopic:
             return true
             
         default:
@@ -557,9 +559,9 @@ extension ASACalendarCode {
             return true
         }
         
-        if self == .allChineseMonthsWeeksDays && otherCalendarCode.isChineseMonthWeeksDaysCalendar {
-            return true
-        }
+//        if self == .allChineseMonthsWeeksDays && otherCalendarCode.isChineseMonthWeeksDaysCalendar {
+//            return true
+//        }
         
         if self == .allSupportingTimeZones && !otherCalendarCode.isJulianDayCalendar {
             return true
@@ -603,8 +605,11 @@ extension ASACalendarCode {
         case .buddhist:
             return [regionCode + " (Buddhist)"]
 
-        case .chinese, .dangi:
+        case .chinese:
             return [regionCode + " (Chinese)"]
+
+        case .dangi:
+            return [regionCode + " (Dangi)"]
 
         case .vietnamese:
             return [regionCode + " (Vietnamese)"]

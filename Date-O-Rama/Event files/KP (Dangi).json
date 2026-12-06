@@ -1,0 +1,42 @@
+{
+    ttls:{"*":"KP"},
+// North Korea
+// TODO:  Korean calendar observances, Chungmyung Day
+    defLocale:"en",
+    cal:"dangi",
+    color:{name:"red"},
+    fst:{era:1,y:1948},
+    urls:{"en":"https://en.wikipedia.org/wiki/Public_holidays_in_North_Korea"},
+    evts:[
+        {ty:"nY",st:{},end:{},subEvts:[
+            {ty:"Y",st:{yDiv:12,yRem:1},inh:"MouseY"},
+            {ty:"Y",st:{yDiv:12,yRem:2},inh:"CowY"},
+            {ty:"Y",st:{yDiv:12,yRem:3},inh:"TigerY"},
+            {ty:"Y",st:{yDiv:12,yRem:4},inh:"RabbitY"},
+            {ty:"Y",st:{yDiv:12,yRem:5},inh:"DragonY"},
+            {ty:"Y",st:{yDiv:12,yRem:6},inh:"SnakeY"},
+            {ty:"Y",st:{yDiv:12,yRem:7},inh:"HorseY"},
+            {ty:"Y",st:{yDiv:12,yRem:8},inh:"SheepY"},
+            {ty:"Y",st:{yDiv:12,yRem:9},inh:"MonkeyY"},
+            {ty:"Y",st:{yDiv:12,yRem:10},inh:"RoosterY"},
+            {ty:"Y",st:{yDiv:12,yRem:11},inh:"DogY"},
+            {ty:"Y",st:{yDiv:12,yRem:0},inh:"PigY"},
+        ]},
+        {ty:"Y",st:{},subEvts:[
+            {ty:"M",st:{mon:11},inh:"MouseM"},
+            {ty:"M",st:{mon:12},inh:"CowM"},
+            {ty:"M",st:{mon:1},inh:"TigerM"},
+            {ty:"M",st:{mon:2},inh:"RabbitM"},
+            {ty:"M",st:{mon:3},inh:"DragonM"},
+            {ty:"M",st:{mon:4},inh:"SnakeM"},
+            {ty:"M",st:{mon:5},inh:"HorseM"},
+            {ty:"M",st:{mon:6},inh:"SheepM"},
+            {ty:"M",st:{mon:7},inh:"MonkeyM"},
+            {ty:"M",st:{mon:8},inh:"RoosterM"},
+            {ty:"M",st:{mon:9},inh:"DogM"},
+            {ty:"M",st:{mon:10},inh:"PigM"},
+        ]},
+
+    {ty:"nD",st:{mon:8,d:14,durD:3},inh:"Chuseok"}
+    ]
+}

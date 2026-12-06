@@ -2,7 +2,7 @@
     ttls:{"*":"MY"},
 // Malaysia
     defLocale:"en",
-    cal:"chi*",
+    cal:"chi",
     color:{name:"indigo"},
     urls:{"en":"https://publicholidays.com.my/","ms":"https://publicholidays.com.my/ms/","zh":"https://publicholidays.com.my/zh/"},
     evts:[
