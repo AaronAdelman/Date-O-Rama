@@ -1,3 +1,5 @@
+// TODO:  Hansik, Dongji
+
 {
     ttls:{"*":"KR"},
 // South Korea
@@ -37,12 +39,16 @@
 
         {ty:"nD",st:{mon:1,d:1},end:{mon:1,d:3},inh:"KoreanNY"},
         {ty:"D",st:{mon:1,d:15},inh:"Daeboreum"},
+        {ty:"D",st:{mon:2,d:1},inh:"Meoseumnal"},
+        {ty:"D",st:{mon:3,d:3},inh:"Double3rdFestival"},
         {ty:"D",st:{mon:4,d:8},inh:"BuddhasBD",urls:{"en":"https://www.officeholidays.com/holidays/south-korea/buddhas-birthday"}},
         {ty:"D",st:{mon:4,d:9,wkd:[2]},inh:"BuddhasBD (IL)",urls:{"en":"https://www.officeholidays.com/holidays/south-korea/buddhas-birthday"}},
-        {ty:"D",st:{mon:8,d:14},ttls:{"en":"Harvest Festival Holiday"},urls:{"en":"https://www.officeholidays.com/holidays/south-korea/south-korea-harvest-festival"}},
+        {ty:"D",st:{mon:5,d:5},inh:"Dano"},
+        {ty:"D",st:{mon:6,d:15},inh:"Yudu"},
+        {ty:"D",st:{mon:7,d:7},inh:"Chilseok"},
+        {ty:"D",st:{mon:7,d:15},inh:"GhostFestival"},
         {ty:"nD",st:{mon:8,d:14,durD:3},inh:"Chuseok"},
-        {ty:"D",st:{mon:8,d:16},ttls:{"en":"Harvest Festival Holiday"},urls:{"en":"https://www.officeholidays.com/holidays/south-korea/south-korea-harvest-festival"}},
-
-        {ty:"D",st:{mon:12,d:30},ttls:{"en":"Korean New Year Holiday"},urls:{"en":"https://www.officeholidays.com/holidays/south-korea/korean-new-year"}},
+        {ty:"D",st:{mon:9,d:9},inh:"Double9thFestival"},
+        {ty:"D",st:{mon:12,d:-1},inh:"SeotdalGeumeum"},
     ]
 }

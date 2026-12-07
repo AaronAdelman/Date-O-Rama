@@ -37,17 +37,17 @@
             {ty:"M",st:{mon:10},inh:"PigM"},
         ]},
 
-        {ty:"D",st:{mon:12,d:-1},ttls:{"en":"Seotdal Geumeum","ko":"설날"}},
         {ty:"D",st:{mon:1,d:1},inh:"KoreanNY"},
         {ty:"D",st:{mon:1,d:15},inh:"Daeboreum"},
-        {ty:"D",st:{mon:2,d:1},ttls:{"en":"Meoseumnal","ko":"머슴날"}},
-        {ty:"D",st:{mon:3,d:3},ttls:{"en":"Double Third Festival","fr":"Fête de Shangsi","ja":"上巳","ko":"삼짇날","wuu":"上巳节","zh":"上巳节"},urls:{"en":"https://en.wikipedia.org/wiki/Double_Third_Festival"},nts:{"en":"Washing Festival\nThird-month Third"}},
+        {ty:"D",st:{mon:2,d:1},inh:"Meoseumnal"},
+        {ty:"D",st:{mon:3,d:3},inh:"Double3rdFestival"},
         {ty:"D",st:{mon:4,d:8},inh:"BuddhasBD",urls:{"en":"https://www.officeholidays.com/holidays/south-korea/buddhas-birthday"}},
-        {ty:"D",st:{mon:5,d:5},ttls:{"cs":"Svátek Tano","de":"Dano","en":"Dano","fr":"Dano-je","hu":"Tano","hy":"Տանո","id":"Dano","it":"Dano","ja":"韓国の端午","jv":"Dano","ko":"단오","ru":"Тано","sk":"Tano (sviatok)","sv":"Dano","uk":"Тано","uz":"Janubiy Koreya “Dano” bayrami"},nts:{"en":"수릿날"},urls:{"en":"https://en.wikipedia.org/wiki/Dano_(festival)"}},
-        {ty:"D",st:{mon:6,d:15},ttls:{"en":"Yudu","ko":"류두"}},
-        {ty:"D",st:{mon:7,d:7},ttls:{"ca":"Chilseok","en":"Chilseok","es":"Chilseok","fr":"Chilseok","id":"Chilseok","it":"Chilseok","ja":"七夕","ko":"칠석","sv":"Chilseok","zh":"七夕"},urls:{"en":"https://en.wikipedia.org/wiki/Chilseok"}},
+        {ty:"D",st:{mon:5,d:5},inh:"Dano"},
+        {ty:"D",st:{mon:6,d:15},inh:"Yudu"},
+        {ty:"D",st:{mon:7,d:7},inh:"Chilseok"},
         {ty:"D",st:{mon:7,d:15},inh:"GhostFestival"},
         {ty:"nD",st:{mon:8,d:14,durD:3},inh:"Chuseok"},
         {ty:"D",st:{mon:9,d:9},inh:"Double9thFestival"},
+        {ty:"D",st:{mon:12,d:-1},inh:"SeotdalGeumeum"},
     ]
 }
