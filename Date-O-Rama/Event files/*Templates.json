@@ -879,5 +879,7 @@
         "Yudu":{ty:"D",st:{mon:6,d:15},ttls:{"en":"Yudu","ko":"류두"}},
         "Chilseok":{ty:"D",st:{mon:7,d:7},ttls:{"ca":"Chilseok","en":"Chilseok","es":"Chilseok","fr":"Chilseok","id":"Chilseok","it":"Chilseok","ja":"七夕","ko":"칠석","sv":"Chilseok","zh":"七夕"},urls:{"en":"https://en.wikipedia.org/wiki/Chilseok"}},
         "SeotdalGeumeum":{ty:"D",st:{mon:12,d:-1},ttls:{"en":"Seotdal Geumeum","ko":"설날"}},
+        "Dongzhi":{ty:"D",st:{misc:"Dec"},ttls:{"af":"Dongzhi","cdo":"Dĕ̤ng-cé","en":"Dongzhi","fa":"جشن دونگ‌ژی","hak":"Tûng-chṳ","ja":"冬至","ko":"동지","lzh":"冬至","ms":"Pesta Dongzhi","nan":"Tang-chì","pt":"Dongji","sv":"Dongzhi","ta":"டோங்ஷி விழா","wuu":"冬至","yue":"冬至","za":"Doengceiq","zh":"冬至","as":"ডংজি উৎসৱ","hu":"Tungcse-fesztivál","id":"Dongzhi","it":"Festa di Dongzhi","lt":"Dongdži festivalis","nl":"Winterfeest","ru":"Дунчжи","th":"เทศกาลตังโจ่ย","ug":"قىشلىق كۈن توختاش كۈنى","uk":"Дунчжі"},inh:"WinterSolstice",urls:{"en":"https://www.officeholidays.com/holidays/macau/dongzhi"}},
+
     }
 }

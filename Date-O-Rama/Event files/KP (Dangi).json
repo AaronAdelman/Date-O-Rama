@@ -1,7 +1,7 @@
 {
     ttls:{"*":"KP"},
     // North Korea
-    // TODO:  Korean calendar observances, Chungmyung Day, Hansik, Dongzhi/Dongji
+    // TODO:  Korean calendar observances, Chungmyung Day, Hansik
     defLocale:"en",
     cal:"dangi",
     color:{name:"red"},
@@ -49,5 +49,6 @@
         {ty:"nD",st:{mon:8,d:14,durD:3},inh:"Chuseok"},
         {ty:"D",st:{mon:9,d:9},inh:"Double9thFestival"},
         {ty:"D",st:{mon:12,d:-1},inh:"SeotdalGeumeum"},
+        {ty:"D",st:{misc:"Dec"},inh:"Dongzhi"},
     ]
 }
