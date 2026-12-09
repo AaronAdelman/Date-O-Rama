@@ -1,7 +1,6 @@
 {
     ttls:{"*":"KP"},
 // North Korea
-// TODO:  Korean calendar observances, Chungmyung Day
     defLocale:"en",
     cal:"gre",
     color:{name:"red"},
