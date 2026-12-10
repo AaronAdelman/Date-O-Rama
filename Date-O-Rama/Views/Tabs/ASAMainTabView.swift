@@ -76,6 +76,7 @@ struct ASAMainTabView: View {
                 let DATE_NAME = "ellipsis.calendar"
                 Menu {
                     Button {
+                        now = Date()
                         usingRealTime = true
                     } label: {
                         Label("Now", systemImage: NOW_NAME)
@@ -83,7 +84,6 @@ struct ASAMainTabView: View {
                     }
                     Button {
                         usingRealTime = false
-                        now = Date()
                     } label: {
                         Label("Date:", systemImage: DATE_NAME)
                         if !usingRealTime { Image(systemName: "checkmark") }
