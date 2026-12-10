@@ -130,14 +130,28 @@
         ]},
 
         {ttls:{"he":"ערב חנוכה","en":"Eve of Ḥanukkah"}, ty:"D",st:{mon:3,d:24},urls:{"en":"https://www.ou.org/holidays/category/chanukah/"}},
-        {ttls:{"he":"חנוכה (יום א׳)","en":"Ḥanukkah (day 1)"}, ty:"D",st:{mon:3,d:25},inh:"*Hanukkah*"},
-        {ttls:{"he":"חנוכה (יום ב׳)","en":"Ḥanukkah (day 2)"}, ty:"D",st:{mon:3,d:26},inh:"*Hanukkah*"},
-        {ttls:{"he":"חנוכה (יום ג׳)","en":"Ḥanukkah (day 3)"}, ty:"D",st:{mon:3,d:27},inh:"*Hanukkah*"},
-        {ttls:{"he":"חנוכה (יום ד׳)","en":"Ḥanukkah (day 4)"}, ty:"D",st:{mon:3,d:28},inh:"*Hanukkah*"},
-        {ttls:{"he":"חנוכה (יום ה׳)","en":"Ḥanukkah (day 5)"}, ty:"D",st:{mon:3,d:29},inh:"*Hanukkah*"},
+        {ttls:{"he":"חנוכה (יום א׳)","en":"Ḥanukkah (day 1)"}, ty:"D",st:{mon:3,d:25},inh:"*Hanukkah*",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYG30"},
+        ]},
+        {ttls:{"he":"חנוכה (יום ב׳)","en":"Ḥanukkah (day 2)"}, ty:"D",st:{mon:3,d:26},inh:"*Hanukkah*",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYG30"},
+        ]},
+        {ttls:{"he":"חנוכה (יום ג׳)","en":"Ḥanukkah (day 3)"}, ty:"D",st:{mon:3,d:27},inh:"*Hanukkah*",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYG30"},
+        ]},
+        {ttls:{"he":"חנוכה (יום ד׳)","en":"Ḥanukkah (day 4)"}, ty:"D",st:{mon:3,d:28},inh:"*Hanukkah*",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYG30"},
+        ]},
+        {ttls:{"he":"חנוכה (יום ה׳)","en":"Ḥanukkah (day 5)"}, ty:"D",st:{mon:3,d:29},inh:"*Hanukkah*",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYG30"},
+        ]},
         {ttls:{"he":"חנוכה (יום ו׳)","en":"Ḥanukkah (day 6)"}, ty:"D",st:{mon:3,d:29,oD:1},inh:"*Hanukkah*"},
-        {ttls:{"he":"חנוכה (יום ז׳)","en":"Ḥanukkah (day 7)"}, ty:"D",st:{mon:3,d:29,oD:2},inh:"*Hanukkah*"},
-        {ttls:{"he":"חנוכה (יום ח׳)","en":"Ḥanukkah (day 8)"}, ty:"D",st:{mon:3,d:29,oD:3},inh:"*Hanukkah*",nts:{"he":"זאת חנוכה","en":"Zo’th Ḥanukkah"}},
+        {ttls:{"he":"חנוכה (יום ז׳)","en":"Ḥanukkah (day 7)"}, ty:"D",st:{mon:3,d:29,oD:2},inh:"*Hanukkah*",overlappingSubEvts:[
+            {ty:"D",st:{d:2},inh:"SSYG30"},
+        ]},
+        {ttls:{"he":"חנוכה (יום ח׳)","en":"Ḥanukkah (day 8)"}, ty:"D",st:{mon:3,d:29,oD:3},inh:"*Hanukkah*",nts:{"he":"זאת חנוכה","en":"Zo’th Ḥanukkah"},overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYG30"},
+        ]},
 
         {ty:"nD",st:{mon:3,d:30,yLens:[354,355,384,385]},end:{mon:4,d:1},inh:"ראש חודש טבת",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
@@ -1080,16 +1094,6 @@
             {ty:"D",st:{mon:1,d:22,wkd:[2,4,5]},inh:"SSYG12"},
             {ty:"D",st:{mon:1,d:23,wkd:[1]},inh:"SSYG12",excludeRgns:["IL","PS"],inh:"*LN*"},
             {ty:"D",st:{mon:1,d:21,wkd:[2,3,6]},ttls:{"he":"שיר של יום לפי הגר״א:  ח׳","en":"Shir shel Yom (Vilna Ga’on):  8"},excludeRgns:["IL","PS"],inh:"*LN*"},
-
-            // Ḥanukkah
-            {ty:"D",st:{mon:3,d:25,wkd:[1,2,3,4,5,6]},inh:"SSYG30"},
-            {ty:"D",st:{mon:3,d:26,wkd:[1,2,3,4,5,6]},inh:"SSYG30"},
-            {ty:"D",st:{mon:3,d:27,wkd:[1,2,3,4,5,6]},inh:"SSYG30"},
-            {ty:"D",st:{mon:3,d:28,wkd:[1,2,3,4,5,6]},inh:"SSYG30"},
-            {ty:"D",st:{mon:3,d:29,wkd:[1,2,3,4,5,6]},inh:"SSYG30"},
-            {ty:"D",st:{mon:3,d:29,oD:1,wkd:[1,2,3,4,5,6]},inh:"SSYG30"},
-            {ty:"D",st:{mon:3,d:29,oD:2,wkd:[1,2,3,4,5,6]},inh:"SSYG30"},
-            {ty:"D",st:{mon:3,d:29,oD:3,wkd:[1,2,3,4,5,6]},inh:"SSYG30"},
 
             // Purim
             {ty:"D",st:{mon:7,d:14,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (חוץ מירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (except in Yerushalayim)"},inh:"*LN*"},
