@@ -198,19 +198,61 @@
         {inh:"תענית בכורות", ty:"D",st:{mon:8,d:14,wkd:[1,2,3,4,5,6]}},
         {inh:"תענית בכורות", ty:"D",st:{mon:8,d:12,wkd:[5]}},
         {ttls:{"he":"ערב פסח","en":"Eve of Pesaḥ (Passover)"}, ty:"D",st:{mon:8,d:14},urls:{"en":"https://www.ou.org/holidays/category/passover/"}},
-        {ttls:{"he":"פסח (יום טוב ראשון)","en":"Pesaḥ (Passover) (yom ṭov ri’shon)"}, ty:"D",st:{mon:8,d:15},inh:"*Pesah*",nts:{"he":"סעודת אסתר"}},
-        {inh:"פסח (חול המועד, יום א׳)",rgns:["IL","PS"], ty:"D",st:{mon:8,d:16},nts:{"en":"יום הנף"}},
-        {inh:"פסח (חול המועד, יום ב׳)",rgns:["IL","PS"], ty:"D",st:{mon:8,d:17}},
-        {inh:"פסח (חול המועד, יום ג׳)",rgns:["IL","PS"], ty:"D",st:{mon:8,d:18}},
-        {inh:"פסח (חול המועד, יום ד׳)",rgns:["IL","PS"], ty:"D",st:{mon:8,d:19}},
-        {ttls:{"he":"פסח (חול המועד, יום ה׳)","en":"Pesaḥ (Passover) (ḥol hammo‘edh, day 5)"},rgns:["IL","PS"], ty:"D",st:{mon:8,d:20},inh:"*Pesah*"},
-        {ttls:{"he":"פסח (יום טוב אחרון)","en":"Pesaḥ (Passover) (yom ṭov ’aḥaron)"}, ty:"D",st:{mon:8,d:21},inh:"*Pesah*"},
-        {ttls:{"he":"פסח (יום טוב שני)","en":"Pesaḥ (Passover) (yom ṭov sheni)"},excludeRgns:["IL","PS"], ty:"D",st:{mon:8,d:16},inh:"*Pesah*"},
-        {inh:"פסח (חול המועד, יום א׳)",excludeRgns:["IL","PS"], ty:"D",st:{mon:8,d:17}},
-        {inh:"פסח (חול המועד, יום ב׳)",excludeRgns:["IL","PS"], ty:"D",st:{mon:8,d:18}},
-        {inh:"פסח (חול המועד, יום ג׳)",excludeRgns:["IL","PS"], ty:"D",st:{mon:8,d:19}},
-        {inh:"פסח (חול המועד, יום ד׳)",excludeRgns:["IL","PS"], ty:"D",st:{mon:8,d:20}},
-        {ttls:{"he":"פסח (יום טוב אחרון שני)","en":"Pesaḥ (Passover) (yom ṭov ’aḥaron sheni)"},excludeRgns:["IL","PS"], ty:"D",st:{mon:8,d:22},inh:"*Pesah*"},
+
+        {ty:"D",st:{mon:8,d:15},ttls:{"he":"פסח (יום טוב ראשון)","en":"Pesaḥ (Passover) (yom ṭov ri’shon)"},inh:"*Pesah*",nts:{"he":"סעודת אסתר"},overlappingSubEvts:[
+            {ty:"D",st:{mon:8,d:15,wkd:[1,3,5]},inh:"SSYG114"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:16},inh:"פסח (חול המועד, יום א׳)",rgns:["IL","PS"], nts:{"en":"יום הנף"},overlappingSubEvts:[
+            {ty:"D",st:{mon:8,d:16,wkd:[1]},inh:"SSYG114"},
+            {ty:"D",st:{mon:8,d:16,wkd:[2,4,6]},inh:"SSYG78"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:17},inh:"פסח (חול המועד, יום ב׳)",rgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{mon:8,d:17,wkd:[2]},inh:"SSYG78"},
+            {ty:"D",st:{mon:8,d:17,wkd:[3,5]},inh:"SSYG80"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:18},inh:"פסח (חול המועד, יום ג׳)",rgns:["IL","PS"],overlappingSubEvts:[        {ty:"D",st:{mon:8,d:18,wkd:[1,2]},inh:"SSYG80"},
+            {ty:"D",st:{mon:8,d:18,wkd:[4,6]},inh:"SSYG105"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:19},inh:"פסח (חול המועד, יום ד׳)",rgns:["IL","PS"],overlappingSubEvts:[        {ty:"D",st:{mon:8,d:19,wkd:[2,4]},inh:"SSYG105"},
+            {ty:"D",st:{mon:8,d:19,wkd:[5]},inh:"SSYG135"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:20},ttls:{"he":"פסח (חול המועד, יום ה׳)","en":"Pesaḥ (Passover) (ḥol hammo‘edh, day 5)"},rgns:["IL","PS"],inh:"*Pesah*",overlappingSubEvts:[{ty:"D",st:{mon:8,d:20,wkd:[1,3,5]},inh:"SSYG135"},
+            {ty:"D",st:{mon:8,d:20,wkd:[6]},inh:"SSYG66"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:21},ttls:{"he":"פסח (יום טוב אחרון)","en":"Pesaḥ (Passover) (yom ṭov ’aḥaron)"},inh:"*Pesah*",overlappingSubEvts:[        {ty:"D",st:{mon:8,d:21,wkd:[2,4,6]},inh:"SSYG18"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:16},ttls:{"he":"פסח (יום טוב שני)","en":"Pesaḥ (Passover) (yom ṭov sheni)"},excludeRgns:["IL","PS"],inh:"*Pesah*",overlappingSubEvts:[
+            {ty:"D",st:{mon:8,d:16,wkd:[1]},inh:"SSYG114"},
+            {ty:"D",st:{mon:8,d:16,wkd:[2,4,6]},inh:"SSYG78"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:17},inh:"פסח (חול המועד, יום א׳)",excludeRgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{mon:8,d:17,wkd:[2]},inh:"SSYG78"},
+            {ty:"D",st:{mon:8,d:17,wkd:[3,5]},inh:"SSYG80"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:18},inh:"פסח (חול המועד, יום ב׳)",excludeRgns:["IL","PS"],overlappingSubEvts:[        {ty:"D",st:{mon:8,d:18,wkd:[1,2]},inh:"SSYG80"},
+            {ty:"D",st:{mon:8,d:18,wkd:[4,6]},inh:"SSYG105"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:19},inh:"פסח (חול המועד, יום ג׳)",excludeRgns:["IL","PS"],overlappingSubEvts:[        {ty:"D",st:{mon:8,d:19,wkd:[2,4]},inh:"SSYG105"},
+            {ty:"D",st:{mon:8,d:19,wkd:[5]},inh:"SSYG135"},
+        ]},
+
+        {ty:"D",st:{mon:8,d:20},inh:"פסח (חול המועד, יום ד׳)",excludeRgns:["IL","PS"]},
+
+        {ty:"D",st:{mon:8,d:22},ttls:{"he":"פסח (יום טוב אחרון שני)","en":"Pesaḥ (Passover) (yom ṭov ’aḥaron sheni)"},excludeRgns:["IL","PS"], inh:"*Pesah*",overlappingSubEvts:[
+            {ty:"D",st:{mon:8,d:22,wkd:[1]},inh:"SSYG18"},
+            {ty:"D",st:{mon:8,d:22,wkd:[5]},ttls:{"he":"שיר של יום לפי הגר״א:  קל״ו","en":"Shir shel Yom (Vilna Ga’on):  136"},inh:"*LN*"},
+        ]},
+
         {inh:"מימונה/אסרו חג פסח",rgns:["IL","PS"], ty:"D",st:{mon:8,d:22}},
         {inh:"מימונה/אסרו חג פסח",excludeRgns:["IL","PS"], ty:"D",st:{mon:8,d:23}},
         {ty:"nD",st:{mon:8,d:16},end:{mon:10,d:5},subEvts:[
@@ -1059,22 +1101,6 @@
         // Shir shel Yom (Vilna Ga’on)
         {ty:"Y",st:{},subEvts:[
 
-            // Pesaḥ
-            {ty:"D",st:{mon:8,d:15,wkd:[1,3,5]},inh:"SSYG114"},
-            {ty:"D",st:{mon:8,d:16,wkd:[1]},inh:"SSYG114"},
-            {ty:"D",st:{mon:8,d:16,wkd:[2,4,6]},inh:"SSYG78"},
-            {ty:"D",st:{mon:8,d:17,wkd:[2]},inh:"SSYG78"},
-            {ty:"D",st:{mon:8,d:17,wkd:[3,5]},inh:"SSYG80"},
-            {ty:"D",st:{mon:8,d:18,wkd:[1,2]},inh:"SSYG80"},
-            {ty:"D",st:{mon:8,d:18,wkd:[4,6]},inh:"SSYG105"},
-            {ty:"D",st:{mon:8,d:19,wkd:[2,4]},inh:"SSYG105"},
-            {ty:"D",st:{mon:8,d:19,wkd:[5]},inh:"SSYG135"},
-            {ty:"D",st:{mon:8,d:20,wkd:[1,3,5]},inh:"SSYG135"},
-            {ty:"D",st:{mon:8,d:20,wkd:[6]},ttls:{"he":"שיר של יום לפי הגר״א:  ס״ו","en":"Shir shel Yom (Vilna Ga’on):  66"},inh:"*LN*"},
-            {ty:"D",st:{mon:8,d:21,wkd:[2,4,6]},inh:"SSYG18"},
-            {ty:"D",st:{mon:8,d:22,wkd:[1]},inh:"SSYG18"},
-            {ty:"D",st:{mon:8,d:22,wkd:[5]},ttls:{"he":"שיר של יום לפי הגר״א:  קל״ו","en":"Shir shel Yom (Vilna Ga’on):  136"},excludeRgns:["IL","PS"],inh:"*LN*"},
-
             // Shavu‘oth
             {ty:"D",st:{mon:10,d:6,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  י״ט","en":"Shir shel Yom (Vilna Ga’on):  19"}},
             {ty:"D",st:{mon:10,d:7,wkd:[2,3,5]},ttls:{"he":"שיר של יום לפי הגר״א:  ס״ח","en":"Shir shel Yom (Vilna Ga’on):  68"},excludeRgns:["IL","PS"],inh:"*LN*"},
@@ -1327,6 +1353,8 @@
         "SSYG12":{ty:"D",st:{mon:1,d:22,wkd:[2,4,5]},ttls:{"he":"שיר של יום לפי הגר״א:  י״ב","en":"Shir shel Yom (Vilna Ga’on):  12"},inh:"*LN*"},
         "SSYG104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי הגר״א:  ק״ד","en":"Shir shel Yom (Vilna Ga’on):  104"},inh:"*LN*"},
         "SSYG30":{ty:"D",st:{wkd:[7]},ttls:{"he":"שיר של יום לפי הגר״א:  ל׳","en":"Shir shel Yom(Vilna Ga’on):  30"},inh:"*LN*"},
+        "SSYG66":{ty:"D",st:{mon:8,d:20,wkd:[6]},ttls:{"he":"שיר של יום לפי הגר״א:  ס״ו","en":"Shir shel Yom (Vilna Ga’on):  66"},inh:"*LN*"},
+
         "SSYEM104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי עדות המזרח:  ק״ד","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  104"},inh:"*LN*"},
         "SSYSAY104":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ד","en":"Shir shel Yom (Siddur ‘Avodhath Yisra’el):  104"},inh:"*LN*"},
         "SSYT98-99":{ty:"D",st:{d:1},ttls:{"he":"שיר של יום לפי מנהג תימן:  צ״ח וצ״ט","en":"Shir shel Yom (Teman):  98 and 99"},inh:"*LN*"},
