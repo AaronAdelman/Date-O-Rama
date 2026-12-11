@@ -798,6 +798,16 @@
 		A5DEFE8C2822FE9600EF1651 /* KR.json in Resources */ = {isa = PBXBuildFile; fileRef = A5DEFE8A2822FE9600EF1651 /* KR.json */; };
 		A5DEFE8E2822FF4900EF1651 /* KP.json in Resources */ = {isa = PBXBuildFile; fileRef = A5DEFE8D2822FF4900EF1651 /* KP.json */; };
 		A5DEFE8F2822FF4900EF1651 /* KP.json in Resources */ = {isa = PBXBuildFile; fileRef = A5DEFE8D2822FF4900EF1651 /* KP.json */; };
+		A5DFE88030CBC9F2000F4AB7 /* Birth month flower.json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE87E30CBC9F2000F4AB7 /* Birth month flower.json */; };
+		A5DFE88130CBC9F2000F4AB7 /* Birthstone.json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE87F30CBC9F2000F4AB7 /* Birthstone.json */; };
+		A5DFE88230CBC9F2000F4AB7 /* Birth month flower.json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE87E30CBC9F2000F4AB7 /* Birth month flower.json */; };
+		A5DFE88330CBC9F2000F4AB7 /* Birthstone.json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE87F30CBC9F2000F4AB7 /* Birthstone.json */; };
+		A5DFE88530CBC9FD000F4AB7 /* Pseudoscience (Julian).json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE88430CBC9FD000F4AB7 /* Pseudoscience (Julian).json */; };
+		A5DFE88630CBC9FD000F4AB7 /* Pseudoscience (Julian).json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE88430CBC9FD000F4AB7 /* Pseudoscience (Julian).json */; };
+		A5DFE88930CBCA0A000F4AB7 /* KR (Dangi).json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE88830CBCA0A000F4AB7 /* KR (Dangi).json */; };
+		A5DFE88A30CBCA0A000F4AB7 /* KP (Dangi).json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE88730CBCA0A000F4AB7 /* KP (Dangi).json */; };
+		A5DFE88B30CBCA0A000F4AB7 /* KR (Dangi).json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE88830CBCA0A000F4AB7 /* KR (Dangi).json */; };
+		A5DFE88C30CBCA0A000F4AB7 /* KP (Dangi).json in Resources */ = {isa = PBXBuildFile; fileRef = A5DFE88730CBCA0A000F4AB7 /* KP (Dangi).json */; };
 		A5E04AB02851CA5F001A4911 /* AQ.json in Resources */ = {isa = PBXBuildFile; fileRef = A5E04AAF2851CA5F001A4911 /* AQ.json */; };
 		A5E04AB12851CA5F001A4911 /* AQ.json in Resources */ = {isa = PBXBuildFile; fileRef = A5E04AAF2851CA5F001A4911 /* AQ.json */; };
 		A5E13C462A38B166009EDEFA /* GE (Julian).json in Resources */ = {isa = PBXBuildFile; fileRef = A5E13C452A38B166009EDEFA /* GE (Julian).json */; };
@@ -1750,6 +1760,11 @@
 		A5DDAFCC2E56505000093307 /* The X-Files.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "The X-Files.json"; sourceTree = "<group>"; };
 		A5DEFE8A2822FE9600EF1651 /* KR.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = KR.json; sourceTree = "<group>"; };
 		A5DEFE8D2822FF4900EF1651 /* KP.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = KP.json; sourceTree = "<group>"; };
+		A5DFE87E30CBC9F2000F4AB7 /* Birth month flower.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Birth month flower.json"; sourceTree = "<group>"; };
+		A5DFE87F30CBC9F2000F4AB7 /* Birthstone.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Birthstone.json; sourceTree = "<group>"; };
+		A5DFE88430CBC9FD000F4AB7 /* Pseudoscience (Julian).json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Pseudoscience (Julian).json"; sourceTree = "<group>"; };
+		A5DFE88730CBCA0A000F4AB7 /* KP (Dangi).json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "KP (Dangi).json"; sourceTree = "<group>"; };
+		A5DFE88830CBCA0A000F4AB7 /* KR (Dangi).json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "KR (Dangi).json"; sourceTree = "<group>"; };
 		A5E04AAF2851CA5F001A4911 /* AQ.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = AQ.json; sourceTree = "<group>"; };
 		A5E13C452A38B166009EDEFA /* GE (Julian).json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "GE (Julian).json"; sourceTree = "<group>"; };
 		A5E13C482A3990DB009EDEFA /* CY (Julian).json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "CY (Julian).json"; sourceTree = "<group>"; };
@@ -2115,6 +2130,8 @@
 				A5E292EE285A644000925EBD /* BH.json */,
 				A5EFFFFE285B8DF800F2205F /* BH (Muslim).json */,
 				A5B999A428622A1200072FD5 /* BI.json */,
+				A5DFE87E30CBC9F2000F4AB7 /* Birth month flower.json */,
+				A5DFE87F30CBC9F2000F4AB7 /* Birthstone.json */,
 				A5B999A728622A4000072FD5 /* BJ.json */,
 				A5B999A828622A4000072FD5 /* BL.json */,
 				A5E292F7285A65FB00925EBD /* BM.json */,
@@ -2284,7 +2301,9 @@
 				A5E496192862511C001BF40C /* KM.json */,
 				A5E4961F2862522F001BF40C /* KN.json */,
 				A5DEFE8D2822FF4900EF1651 /* KP.json */,
+				A5DFE88730CBCA0A000F4AB7 /* KP (Dangi).json */,
 				A5DEFE8A2822FE9600EF1651 /* KR.json */,
+				A5DFE88830CBCA0A000F4AB7 /* KR (Dangi).json */,
 				A5EFFF6D285B7B1300F2205F /* KW.json */,
 				A5EF0007285B8EEA00F2205F /* KW (Muslim).json */,
 				A5E496222862525C001BF40C /* KY.json */,
@@ -2391,6 +2410,7 @@
 				A5364DA02851066200054BC2 /* PR.json */,
 				A5EB4F8E2850D5DE00A32FB1 /* PS.json */,
 				A58CB7262DB77FFB00A724D5 /* Pseudoscience.json */,
+				A5DFE88430CBC9FD000F4AB7 /* Pseudoscience (Julian).json */,
 				A581B881284E570500407D68 /* PT.json */,
 				A502D3DB28637D7D00A625A9 /* PW.json */,
 				A502D3DD28637DA900A625A9 /* PY.json */,
@@ -3031,6 +3051,7 @@
 				A501C8042861F97A00211E33 /* AZ.json in Resources */,
 				A5FB22BC28638F2900B5042B /* TJ.json in Resources */,
 				A5769951259EDCC000757B0F /* IL (Hebrew).json in Resources */,
+				A5DFE88630CBC9FD000F4AB7 /* Pseudoscience (Julian).json in Resources */,
 				A5D850B2280C96FE005247BD /* FR.json in Resources */,
 				A5EFFF5C285B5F9B00F2205F /* GY.json in Resources */,
 				A5EF0013285B8EEB00F2205F /* SO (Muslim).json in Resources */,
@@ -3111,6 +3132,8 @@
 				A5EF001B285B8EEB00F2205F /* SY (Muslim).json in Resources */,
 				A5EB851F2869EC7E00C9321A /* EG (Coptic).json in Resources */,
 				A5AD8B292F390142008160FF /* Adrienne Sioux Koopersmith.json in Resources */,
+				A5DFE88930CBCA0A000F4AB7 /* KR (Dangi).json in Resources */,
+				A5DFE88A30CBCA0A000F4AB7 /* KP (Dangi).json in Resources */,
 				A5E495E528624E22001BF40C /* GA.json in Resources */,
 				A5EF000B285B8EEB00F2205F /* YE (Muslim).json in Resources */,
 				A5759145282BE30700675058 /* DK.json in Resources */,
@@ -3297,6 +3320,8 @@
 				A5BA7B003097A625000CBAA8 /* SG (Vikram Samvat).json in Resources */,
 				A5E4960328624F55001BF40C /* GS.json in Resources */,
 				A54F561C2E7BE79900079BC0 /* AHA.json in Resources */,
+				A5DFE88030CBC9F2000F4AB7 /* Birth month flower.json in Resources */,
+				A5DFE88130CBC9F2000F4AB7 /* Birthstone.json in Resources */,
 				A5EFFF43285B5CE800F2205F /* CR.json in Resources */,
 				A5BA03C92A4227940039B9FC /* BD (Muslim).json in Resources */,
 				A5D850BE280C9A69005247BD /* MY.json in Resources */,
@@ -3482,6 +3507,8 @@
 				A5EE2FA12815DB9800B6E81E /* JP.json in Resources */,
 				A5765A38279ED15900BF1F7E /* Rural.json in Resources */,
 				A5EFFFF0285B88C200F2205F /* SS.json in Resources */,
+				A5DFE88B30CBCA0A000F4AB7 /* KR (Dangi).json in Resources */,
+				A5DFE88C30CBCA0A000F4AB7 /* KP (Dangi).json in Resources */,
 				A5EFFFCA285B81BD00F2205F /* ZM.json in Resources */,
 				A5FB22C428638F9D00B5042B /* TM.json in Resources */,
 				A52C157D3085D84500CCE986 /* BT (Vikram Samvat).json in Resources */,
@@ -3671,6 +3698,8 @@
 				A5EFFF96285B7DB700F2205F /* PA.json in Resources */,
 				A53D234030590E8800DED1AF /* NP (Vikram Samvat).json in Resources */,
 				A5B91140268E7C9E0058EA69 /* Time changes.json in Resources */,
+				A5DFE88230CBC9F2000F4AB7 /* Birth month flower.json in Resources */,
+				A5DFE88330CBC9F2000F4AB7 /* Birthstone.json in Resources */,
 				A50DA51428686272008D54AE /* HK (Chinese).json in Resources */,
 				A54B61B72A93F25E005CC33D /* KG (Julian).json in Resources */,
 				A5E49653286254AC001BF40C /* NF.json in Resources */,
@@ -3702,6 +3731,7 @@
 				A5E292F5285A658200925EBD /* BZ.json in Resources */,
 				A5E3606624C756FF0000A268 /* IL (Hebrew).json in Resources */,
 				A5E292E0285A60E000925EBD /* DZ.json in Resources */,
+				A5DFE88530CBC9FD000F4AB7 /* Pseudoscience (Julian).json in Resources */,
 				A5E713DE2B0A7DE500DBAFAE /* ML (Muslim).json in Resources */,
 				A5FB22A928638D2B00B5042B /* SH.json in Resources */,
 				A5BA7AFC3097A2F5000CBAA8 /* MM (Vikram Samvat).json in Resources */,

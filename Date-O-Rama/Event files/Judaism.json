@@ -52,7 +52,7 @@
 
         {ty:"nD",st:{mon:1,d:1},end:{mon:1,d:10},ttls:{"ar":"أيام التوبة العشرة","arz":"ايام التوبه العشره","ca":"Aseret Yemei Teixuvà","de":"Die zehn Tage der Umkehr","en":"Ten Days of Repentance","es":"Aseret Yemei Teshuvá","fa":"ده روز توبه","fr":"Dix jours de pénitence","he":"עשרת ימי תשובה","mk":"Десет дена на покајание","nl":"Aseret Jemé Tesjoewa","pt":"Aseret Yemei Teshuva","ru":"Дни покаяния","ur":"عشرہ ایام توبہ","yi":"עשרת ימי תשובה","zh":"十日懺悔"},overlappingSubEvts:[
             {ty:"D",st:{mon:1,d:3,thruD:9,wkd:[7]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל״ב","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  32"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:3,thruD:9,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  י׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  10"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:3,thruD:8,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  י׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  10"},inh:"*LN*"},
             {ttls:{"he":"סליחות לפי אשכנזים (עשרת ימי תשובה, יום ב׳)","en":"Seliḥoth according to ’Ashkenazim (Ten Days of Repentance, day 2)"}, ty:"D",st:{mon:1,d:4,wkd:[5,6,3]},inh:"*LN*"},
             {ttls:{"he":"סליחות לפי אשכנזים (עשרת ימי תשובה, יום ב׳)","en":"Seliḥoth according to ’Ashkenazim (Ten Days of Repentance, day 2)"}, ty:"D",st:{mon:1,d:5,wkd:[2]},inh:"*LN*"},
             {ttls:{"he":"סליחות לפי אשכנזים (עשרת ימי תשובה, יום ג׳)","en":"Seliḥoth according to ’Ashkenazim (Ten Days of Repentance, day 3)"}, ty:"D",st:{mon:1,d:5,wkd:[6, 4]},inh:"*LN*"},
@@ -76,23 +76,77 @@
 
         {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"צום גדליה"},
         {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"צום גדליה"},
-        {ttls:{"he":"ערב יום כיפור","en":"Eve of Yom Kippur (Day of Atonement)"}, ty:"D",st:{mon:1,d:9},urls:{"en":"https://www.ou.org/holidays/category/yom-kippur/"}},
-        {ty:"D",st:{mon:1,d:10},ttls:{"af":"Jom Kippoer","ang":"Godbōtdæg","ar":"يوم الغفران","arz":"يوم الغفران","ast":"Yom Kippur","az":"Yom-Küpür","be":"Ём-Кіпур","bg":"Йом Кипур","br":"Yom Kippour","ca":"Yom Kippur","ceb":"Yom Kipur","ckb":"یۆم کیپور","cs":"Jom kipur","da":"Yom Kippur","de":"Jom Kippur","diq":"Yom Kippur","el":"Γιομ Κιπούρ","en":"Yom Kippur","eo":"Jom Kipur","es":"Yom Kipur","et":"Yom Kippur","eu":"Yom Kippur","fa":"یوم‌کیپور","fi":"Jom kippur","fr":"Yom Kippour","fy":"Jom Kipoer","ga":"Yom Kippur","gl":"Yom Kippur","gn":"Yom Kippur","gsw":"Jom Kippur","ha":"Yom Kippur","he":"יום כיפור","hi":"योम किपुर","hr":"Dan pomirenja","hu":"Jom kippur","hy":"Յոմ Կիպուր","ia":"Yom Kippur","iba":"Yom Kippur","id":"Yom Kippur","it":"Yom Kippur","ja":"ヨム・キプル","jv":"Yom Kippur","ka":"იომ-ქიფური","kk":"Йом-киппур","ko":"욤 키푸르","la":"Dies Expiationis","lt":"Jom Kipuras","lv":"Salīdzināšanas diena","mg":"Yom Kippur","mk":"Јом кипур","ms":"Yom Kippur","nb":"Jom kippúr","nl":"Jom Kipoer","nn":"Jom kippúr","pa":"ਯੋਮ ਕੀਪੂਰ","pl":"Jom Kipur","pnb":"یوم کپور","pt":"Yom Kippur","ro":"Iom Kipur","ru":"Йом-кипур","sd":"يوم ڪپور","sh":"Jom kipur","sk":"Jom kipur","sl":"Jom Kipur","sr":"Јом кипур","sv":"Jom kippur","sw":"Yom Kippur","ta":"யோம் கிப்பூர்","th":"ยมคิปปูร์","tl":"Araw ng Pagbabayad-sala","tr":"Yom Kippur","uk":"Йом Кіпур","ur":"یوم کپور","vi":"Lễ đền tội","war":"Yom Kippur","wuu":"赎罪日","yi":"יום כיפור","yue":"贖罪日","zh":"贖罪日"},nts:{"he":"יום הכיפורים","en":"Day of Atonement","es":"Día del Perdón"},urls:{"en":"https://www.ou.org/holidays/category/yom-kippur/"}},
+
+        {ttls:{"he":"ערב יום כיפור","en":"Eve of Yom Kippur (Day of Atonement)"}, ty:"D",st:{mon:1,d:9},urls:{"en":"https://www.ou.org/holidays/category/yom-kippur/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  107"},inh:"*LN*"},
+        ]},
+
+        {ty:"D",st:{mon:1,d:10},ttls:{"af":"Jom Kippoer","ang":"Godbōtdæg","ar":"يوم الغفران","arz":"يوم الغفران","ast":"Yom Kippur","az":"Yom-Küpür","be":"Ём-Кіпур","bg":"Йом Кипур","br":"Yom Kippour","ca":"Yom Kippur","ceb":"Yom Kipur","ckb":"یۆم کیپور","cs":"Jom kipur","da":"Yom Kippur","de":"Jom Kippur","diq":"Yom Kippur","el":"Γιομ Κιπούρ","en":"Yom Kippur","eo":"Jom Kipur","es":"Yom Kipur","et":"Yom Kippur","eu":"Yom Kippur","fa":"یوم‌کیپور","fi":"Jom kippur","fr":"Yom Kippour","fy":"Jom Kipoer","ga":"Yom Kippur","gl":"Yom Kippur","gn":"Yom Kippur","gsw":"Jom Kippur","ha":"Yom Kippur","he":"יום כיפור","hi":"योम किपुर","hr":"Dan pomirenja","hu":"Jom kippur","hy":"Յոմ Կիպուր","ia":"Yom Kippur","iba":"Yom Kippur","id":"Yom Kippur","it":"Yom Kippur","ja":"ヨム・キプル","jv":"Yom Kippur","ka":"იომ-ქიფური","kk":"Йом-киппур","ko":"욤 키푸르","la":"Dies Expiationis","lt":"Jom Kipuras","lv":"Salīdzināšanas diena","mg":"Yom Kippur","mk":"Јом кипур","ms":"Yom Kippur","nb":"Jom kippúr","nl":"Jom Kipoer","nn":"Jom kippúr","pa":"ਯੋਮ ਕੀਪੂਰ","pl":"Jom Kipur","pnb":"یوم کپور","pt":"Yom Kippur","ro":"Iom Kipur","ru":"Йом-кипур","sd":"يوم ڪپور","sh":"Jom kipur","sk":"Jom kipur","sl":"Jom Kipur","sr":"Јом кипур","sv":"Jom kippur","sw":"Yom Kippur","ta":"யோம் கிப்பூர்","th":"ยมคิปปูร์","tl":"Araw ng Pagbabayad-sala","tr":"Yom Kippur","uk":"Йом Кіпур","ur":"یوم کپور","vi":"Lễ đền tội","war":"Yom Kippur","wuu":"赎罪日","yi":"יום כיפור","yue":"贖罪日","zh":"贖罪日"},nts:{"he":"יום הכיפורים","en":"Day of Atonement","es":"Día del Perdón"},urls:{"en":"https://www.ou.org/holidays/category/yom-kippur/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ק״ל","en":"Shir shel Yom (Massekheth Soferim):  130"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:10,wkd:[2,4,5]},ttls:{"he":"שיר של יום לפי הגר״א:  ל״ב","en":"Shir shel Yom (Vilna Ga’on):  32"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי עדות המזרח:  י״ז, כ״ה, ל״ב, נ״א, ס״ה, פ״ה, פ״ו, ק״ב, ק״ג וק״ד","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  17, 25, 32, 51, 65, 85, 86, 102, 103 and 104"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי מנהג תימן:  צ״ב","en":"Shir shel Yom (Teman):  92"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ט (בכל נדרי)","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  99 (at Kol Nidre)"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  65"},inh:"*LN*"},
+        ]},
+
         {ttls:{"he":"ערב סוכות","en":"Eve of Sukkoth"}, ty:"D",st:{mon:1,d:14},urls:{"en":"https://www.ou.org/holidays/category/sukkot/"}},
-        {inh:"*Sukkoth*",ttls:{"he":"סוכות (יום טוב)","en":"Sukkoth (yom ṭov)"}, ty:"D",st:{mon:1,d:15}},
-        {inh:"סוכות (חול המועד, יום א׳)",rgns:["IL","PS"], ty:"D",st:{mon:1,d:16}},
-        {inh:"סוכות (חול המועד, יום ב׳)",rgns:["IL","PS"], ty:"D",st:{mon:1,d:17}},
-        {inh:"סוכות (חול המועד, יום ג׳)",rgns:["IL","PS"], ty:"D",st:{mon:1,d:18}},
-        {inh:"סוכות (חול המועד, יום ד׳)",rgns:["IL","PS"], ty:"D",st:{mon:1,d:19}},
-        {inh:"*Sukkoth*",ttls:{"he":"סוכות (חול המועד, יום ה׳)","en":"Sukkoth (ḥol hammo‘edh, day 5)"},rgns:["IL","PS"], ty:"D",st:{mon:1,d:20}},
-        {ttls:{"he":"הושענא רבה","en":"Hosha‘na’ Rabbah"}, ty:"D",st:{mon:1,d:21},urls:{"en":"https://www.ou.org/holidays/category/hoshanah-rabbah/"}},
-        {ttls:{"he":"שמיני עצרת","en":"Shemini ‘Aṣereth"}, ty:"D",st:{mon:1,d:22},urls:{"en":"https://www.ou.org/holidays/category/shmini-atzeret/"}},
-        {inh:"*Sukkoth*",ttls:{"he":"סוכות (יום טוב שני)","en":"Sukkoth (yom ṭov sheni)"},excludeRgns:["IL","PS"], ty:"D",st:{mon:1,d:16}},
-        {inh:"סוכות (חול המועד, יום א׳)",excludeRgns:["IL","PS"], ty:"D",st:{mon:1,d:17}},
-        {inh:"סוכות (חול המועד, יום ב׳)",excludeRgns:["IL","PS"], ty:"D",st:{mon:1,d:18}},
-        {inh:"סוכות (חול המועד, יום ג׳)",excludeRgns:["IL","PS"], ty:"D",st:{mon:1,d:19}},
-        {inh:"סוכות (חול המועד, יום ד׳)",excludeRgns:["IL","PS"], ty:"D",st:{mon:1,d:20}},
-        {ttls:{"he":"שמחת תורה","en":"Simḥath Torah"},excludeRgns:["IL","PS"], ty:"D",st:{mon:1,d:23},urls:{"en":"https://www.ou.org/holidays/category/simchat-torah/"}},
+
+        {ty:"D",st:{mon:1,d:15,thruD:21},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ע״ו","en":"Shir shel Yom (Massekheth Soferim):  76"},inh:"*LN*"},
+        {ty:"D",st:{mon:1,d:15,thruD:21},ttls:{"he":"שיר של יום לפי עדות המזרח:  מ״ב ומ״ג","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  42 and 43"},inh:"*LN*"},
+
+        {ty:"D",st:{mon:1,d:15},inh:"*Sukkoth*",ttls:{"he":"סוכות (יום טוב)","en":"Sukkoth (yom ṭov)"},overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:15,wkd:[2,3,5]},ttls:{"he":"שיר של יום לפי הגר״א:  ע״ו","en":"Shir shel Yom (Vilna Ga’on):  76"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  76"},inh:"*LN*"},
+        ]},
+
+        {ty:"D",st:{mon:1,d:16,wkd:[1,3,4,6]},inh:"SSYG29",rgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:16,wkd:[1,3,4,6]},ttls:{"he":"שיר של יום לפי הגר״א:  מ״ב","en":"Shir shel Yom (Vilna Ga’on):  42"},excludeRgns:["IL","PS"],inh:"*LN*"},
+        {ty:"D",st:{mon:1,d:16},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  66"},inh:"*LN*"},
+        {ty:"D",st:{mon:1,d:16},inh:"*Sukkoth*",ttls:{"he":"סוכות (יום טוב שני)","en":"Sukkoth (yom ṭov sheni)"},excludeRgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:16},inh:"סוכות (חול המועד, יום א׳)",rgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:16},rgns:["IL","PS"],inh:"SSYSAY97"},
+
+        {ty:"D",st:{mon:1,d:17,thruD:20},inh:"SSYSAY97"},
+        {ty:"D",st:{mon:1,d:17,wkd:[2,4,5]},inh:"SSYG29",excludeRgns:["IL","PS"],inh:"*LN*"},
+        {ty:"D",st:{mon:1,d:17,wkd:[2,4,5]},inh:"SSYG50",rgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:17},inh:"סוכות (חול המועד, יום ב׳)",rgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:17},inh:"סוכות (חול המועד, יום א׳)",excludeRgns:["IL","PS"]},
+
+        {ty:"D",st:{mon:1,d:18,wkd:[1]},inh:"SSYG50"},
+        {ty:"D",st:{mon:1,d:18,wkd:[3,5,6]},inh:"SSYG50",excludeRgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:18,wkd:[3,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · מי יקום","en":"Shir shel Yom (Vilna Ga’on):  94 · Mi yaqum"},rgns:["IL","PS"],inh:"*LN*"},
+        {ty:"D",st:{mon:1,d:18},inh:"סוכות (חול המועד, יום ג׳)",rgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:18},inh:"סוכות (חול המועד, יום ב׳)",excludeRgns:["IL","PS"]},
+
+        {ty:"D",st:{mon:1,d:19,wkd:[2,4,5]},inh:"SSYG94",excludeRgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:19,wkd:[2,4,5]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · א׳ נקמות","en":"Shir shel Yom (Vilna Ga’on):  94 · Qel neqamoth"},rgns:["IL","PS"],inh:"*LN*"},
+        {ty:"D",st:{mon:1,d:19},inh:"סוכות (חול המועד, יום ד׳)",rgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:19},inh:"סוכות (חול המועד, יום ג׳)",excludeRgns:["IL","PS"]},
+
+        {ty:"D",st:{mon:1,d:20,wkd:[1,3,5]},inh:"SSYG94",excludeRgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:20,wkd:[1,3]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · א׳ נקמות","en":"Shir shel Yom (Vilna Ga’on):  94 · Qel neqamoth"},rgns:["IL","PS"],inh:"*LN*"},
+        {ty:"D",st:{mon:1,d:20,wkd:[5]},inh:"SSYG81"},
+        {ty:"D",st:{mon:1,d:20},inh:"*Sukkoth*",ttls:{"he":"סוכות (חול המועד, יום ה׳)","en":"Sukkoth (ḥol hammo‘edh, day 5)"},rgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:20},inh:"סוכות (חול המועד, יום ד׳)",excludeRgns:["IL","PS"]},
+
+        {ty:"D",st:{mon:1,d:21},ttls:{"he":"הושענא רבה","en":"Hosha‘na’ Rabbah"},urls:{"en":"https://www.ou.org/holidays/category/hoshanah-rabbah/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:21,wkd:[1,2,4]},inh:"SSYG81"},
+            {ty:"D",st:{mon:1,d:21,wkd:[1,6]},ttls:{"he":"שיר של יום לפי הגר״א:  פ״ב","en":"Shir shel Yom (Vilna Ga’on):  82"},inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:21,wkd:[2,3,6]},ttls:{"he":"שיר של יום לפי הגר״א:  ח׳","en":"Shir shel Yom (Vilna Ga’on):  8"},excludeRgns:["IL","PS"],inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:21},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  פ״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  88"},inh:"*LN*"},
+        ]},
+
+        {ty:"D",st:{mon:1,d:22},ttls:{"he":"שמיני עצרת","en":"Shemini ‘Aṣereth"},urls:{"en":"https://www.ou.org/holidays/category/shmini-atzeret/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:22,wkd:[2,4,5]},inh:"SSYG12"},
+            {ty:"D",st:{mon:1,d:22},inh:"SSYMS12"},
+        ]},
+
+        {ty:"D",st:{mon:1,d:23},ttls:{"he":"שמחת תורה","en":"Simḥath Torah"},excludeRgns:["IL","PS"],urls:{"en":"https://www.ou.org/holidays/category/simchat-torah/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:23,wkd:[1]},inh:"SSYG12",excludeRgns:["IL","PS"],inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:23},inh:"SSYMS12",excludeRgns:["IL","PS"]},
+        ]},
+
         {ttls:{"he":"אסרו חג שמיני עצרת","en":"’Isru Ḥagh Shemini ‘Aṣereth"},rgns:["IL","PS"], ty:"D",st:{mon:1,d:23}},
         {ttls:{"he":"אסרו חג שמחת תורה","en":"’Isru Ḥagh Simḥath Torah"},excludeRgns:["IL","PS"], ty:"D",st:{mon:1,d:24}},
 
@@ -1061,14 +1115,6 @@
 
         // Shir shel Yom (Massekheth Soferim)
         {ty:"Y",st:{},subEvts:[
-            // Yom Kippur
-            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ק״ל","en":"Shir shel Yom (Massekheth Soferim):  130"},inh:"*LN*"},
-
-            // Sukkoth
-            {ty:"D",st:{mon:1,d:15,thruD:21},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ע״ו","en":"Shir shel Yom (Massekheth Soferim):  76"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:22},inh:"SSYMS12"},
-            {ty:"D",st:{mon:1,d:23},inh:"SSYMS12",excludeRgns:["IL","PS"]},
-
             // Ḥanukkah
             {ty:"D",st:{mon:3,d:25},inh:"SSYMS30"},
             {ty:"D",st:{mon:3,d:26},inh:"SSYMS30"},
@@ -1105,29 +1151,6 @@
             {ty:"D",st:{mon:10,d:6,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  י״ט","en":"Shir shel Yom (Vilna Ga’on):  19"}},
             {ty:"D",st:{mon:10,d:7,wkd:[2,3,5]},ttls:{"he":"שיר של יום לפי הגר״א:  ס״ח","en":"Shir shel Yom (Vilna Ga’on):  68"},excludeRgns:["IL","PS"],inh:"*LN*"},
 
-            // Yom Kippur
-            {ty:"D",st:{mon:1,d:10,wkd:[2,4,5]},ttls:{"he":"שיר של יום לפי הגר״א:  ל״ב","en":"Shir shel Yom (Vilna Ga’on):  32"},inh:"*LN*"},
-
-            // Sukkoth
-            {ty:"D",st:{mon:1,d:15,wkd:[2,3,5]},ttls:{"he":"שיר של יום לפי הגר״א:  ע״ו","en":"Shir shel Yom (Vilna Ga’on):  76"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:16,wkd:[1,3,4,6]},inh:"SSYG29",rgns:["IL","PS"]},
-            {ty:"D",st:{mon:1,d:16,wkd:[1,3,4,6]},ttls:{"he":"שיר של יום לפי הגר״א:  מ״ב","en":"Shir shel Yom (Vilna Ga’on):  42"},excludeRgns:["IL","PS"],inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:17,wkd:[2,4,5]},inh:"SSYG50",rgns:["IL","PS"]},
-            {ty:"D",st:{mon:1,d:17,wkd:[2,4,5]},inh:"SSYG29",excludeRgns:["IL","PS"],inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:18,wkd:[1]},inh:"SSYG50"},
-            {ty:"D",st:{mon:1,d:18,wkd:[3,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · מי יקום","en":"Shir shel Yom (Vilna Ga’on):  94 · Mi yaqum"},rgns:["IL","PS"],inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:18,wkd:[3,5,6]},inh:"SSYG50",excludeRgns:["IL","PS"]},
-            {ty:"D",st:{mon:1,d:19,wkd:[2,4,5]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · א׳ נקמות","en":"Shir shel Yom (Vilna Ga’on):  94 · Qel neqamoth"},rgns:["IL","PS"],inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:19,wkd:[2,4,5]},inh:"SSYG94",excludeRgns:["IL","PS"]},
-            {ty:"D",st:{mon:1,d:20,wkd:[1,3]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · א׳ נקמות","en":"Shir shel Yom (Vilna Ga’on):  94 · Qel neqamoth"},rgns:["IL","PS"],inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:20,wkd:[1,3,5]},inh:"SSYG94",excludeRgns:["IL","PS"]},
-            {ty:"D",st:{mon:1,d:20,wkd:[5]},inh:"SSYG81"},
-            {ty:"D",st:{mon:1,d:21,wkd:[1,2,4]},inh:"SSYG81"},
-            {ty:"D",st:{mon:1,d:21,wkd:[1,6]},ttls:{"he":"שיר של יום לפי הגר״א:  פ״ב","en":"Shir shel Yom (Vilna Ga’on):  82"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:22,wkd:[2,4,5]},inh:"SSYG12"},
-            {ty:"D",st:{mon:1,d:23,wkd:[1]},inh:"SSYG12",excludeRgns:["IL","PS"],inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:21,wkd:[2,3,6]},ttls:{"he":"שיר של יום לפי הגר״א:  ח׳","en":"Shir shel Yom (Vilna Ga’on):  8"},excludeRgns:["IL","PS"],inh:"*LN*"},
-
             // Purim
             {ty:"D",st:{mon:7,d:14,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (חוץ מירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (except in Yerushalayim)"},inh:"*LN*"},
             {ty:"D",st:{mon:7,d:15,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (בירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (in Yerushalayim)"},inh:"*LN*"},
@@ -1145,12 +1168,6 @@
             // Ṣom Gedhalyah
             {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"SSYEM83"},
             {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"SSYEM83"},
-
-            // Yom Kippur
-            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי עדות המזרח:  י״ז, כ״ה, ל״ב, נ״א, ס״ה, פ״ה, פ״ו, ק״ב, ק״ג וק״ד","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  17, 25, 32, 51, 65, 85, 86, 102, 103 and 104"},inh:"*LN*"},
-
-            // Sukkoth
-            {ty:"D",st:{mon:1,d:15,thruD:21},ttls:{"he":"שיר של יום לפי עדות המזרח:  מ״ב ומ״ג","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  42 and 43"},inh:"*LN*"},
 
             // Shemini ‘Aṣereth
             {ty:"D",st:{mon:1,d:22},inh:"SSYEM12"},
@@ -1195,9 +1212,6 @@
             {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"SSYT83"},
             {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"SSYT83"},
 
-            // Yom Kippur
-            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי מנהג תימן:  צ״ב","en":"Shir shel Yom (Teman):  92"},inh:"*LN*"},
-
             // Ḥanukkah
             {ty:"D",st:{mon:3,d:25},inh:"SSYT30"},
             {ty:"D",st:{mon:3,d:26},inh:"SSYT30"},
@@ -1228,18 +1242,6 @@
             // Ro’sh Ḥodhesh
             {ty:"D",st:{d:30},inh:"SSYSAY104"},
             {ty:"D",st:{d:1},inh:"SSYSAY104"},
-
-            // Yom Kippur
-            {ty:"D",st:{mon:1,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  107"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ט (בכל נדרי)","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  99 (at Kol Nidre)"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:10},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  65"},inh:"*LN*"},
-
-            // Sukkoth
-            {ty:"D",st:{mon:1,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  76"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:16},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  66"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:16},rgns:["IL","PS"],inh:"SSYSAY97"},
-            {ty:"D",st:{mon:1,d:17,thruD:20},inh:"SSYSAY97"},
-            {ty:"D",st:{mon:1,d:21},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  פ״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  88"},inh:"*LN*"},
 
             // Shemini ‘Aṣereth
             {ty:"D",st:{mon:1,d:22},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  65"},inh:"*LN*"},

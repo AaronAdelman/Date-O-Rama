@@ -427,7 +427,10 @@
         {ty:"D",st:{mon:7,d:16},ttls:{"en":"National Cherry Day"},urls:{"en":"https://www.daysoftheyear.com/days/national-cherry-day/"},mog:"🍒"},
         {ty:"D",st:{mon:8,d:29},ttls:{"en":"Potteries Bottle Oven Day"},urls:{"en":"https://gladstonepotterymuseumstory.blogspot.com/p/potteries-bottle-oven-day.html"},fst:{era:1,y:1978},nts:{"en":"Created by Terry Woolliscroft"}},
         {ty:"D",st:{mon:9,d:2},ttls:{"en":"Calendar Adjustment Day"},urls:{"en":"https://www.daysoftheyear.com/days/calendar-adjustment-day/"},fst:{era:1,y:1752},mog:"📆"},
-        
+
+        // Doesn’t work; needs debugging
+        {ty:"nD",st:{mon:12,d:17},end:{mon:1,d:1},ttls:{"en":"Festival of Winter Walking"},nts:{"en":"Festival of Winter Walkers"},urls:{"en": "https://www.ramblers.org.uk/go-walking-hub/festival-winter-walking"},fst:{era:1,y:1935}},
+
         {ty:"nD",st:{mon:11,d:11,thruD:17,wkd:[2],durD:5},ttls:{"ar":"أسبوع مكافحة التنمر","en":"Anti-Bullying Week","hy":"Հակաբուլինգյան շաբաթ","ko":"집단 따돌림 반대의 주"},urls:{"en":"https://www.daysoftheyear.com/days/anti-bullying-week/"},nts:{"en":"Created by the Anti-Bullying Alliance"},fst:{era:1,y:2004},subEvts:[
             {ty:"D",st:{mon:11,wkd:[3],d:12,thruD:18},ttls:{"en":"Odd Socks Day"},fst:{era:1,y:2017},urls:{"en":"https://www.daysoftheyear.com/days/odd-socks-day/"},mog:"🧦",nts:{"en":"Created by the Anti-Bullying Alliance"}},
         ]},
