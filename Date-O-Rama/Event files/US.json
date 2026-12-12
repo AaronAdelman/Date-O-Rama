@@ -689,7 +689,7 @@
         {ty:"D",st:{mon:9,d:23},ttls:{"en":"Restless Legs Awareness Day","he":"יום הרגליים חסרות המנוחה"},urls:{"en":"https://www.daysoftheyear.com/days/restless-legs-awareness-day/"},fst:{era:1,y:2012},inh:"*MedAw*",nts:{"en":"Created by the Willis-Ekbom Disease Foundation"}},
         {ty:"W",st:{mon:9,fullWk:-1},ttls:{"en":"National Older Workers Employment Week"},urls:{"en":"https://www.dol.gov/agencies/eta/seniors/national-employ-older-workers-week"},mog:"👴👵",nts:{"en":"National Employ Older Workers Week"}},
         {ty:"D",st:{mon:12,d:12},inh:"PoinsettiaD",fst:{era:1,y:2002}},
-        {ty:"D",st:{mon:12,d:13},ttls:{"en":"Day of the Horse","he":"יום הסוס הלאומי"},urls:{"en":"https://www.daysoftheyear.com/days/day-of-the-horse/"},nts:{"en":"National Horse Day\nNational Day of the Horse\nCreated by the US Congress"},mog:"🐴",fst:{era:1,y:2004}},
+        {ty:"D",st:{mon:12,d:13},ttls:{"en":"Day of the Horse","he":"יום הסוס"},urls:{"en":"https://www.daysoftheyear.com/days/day-of-the-horse/"},nts:{"he":"יום הסוס הלאומי","en":"National Horse Day\nNational Day of the Horse\nCreated by the US Congress"},mog:"🐴",fst:{era:1,y:2004}},
         {ty:"D",st:{era:1,y:2025,mon:1,d:9},inh:"MourningD",urls:{"en":"https://www.officeholidays.com/holidays/usa/day-of-mourning"}},
         {ty:"M",st:{mon:1},ttls:{"en":"National Mentoring Month","fa":"ماه ملی مربیگری"},urls:{"en":"https://www.mentoring.org/campaigns/national-mentoring-month/"},fst:{era:1,y:2025}},
         {ty:"D",st:{mon:1,wkd:[2],nth:3},ttls:{"en":"National Day of Service"},nts:{"en":"Martin Luther King, Jr., Service Day\nMartin Luther King, Jr. Day of Service"},urls:{"en":"https://www.checkiday.com/5999cd5959391def1f1363b880437562/national-day-of-service"},fst:{era:1,y:1995}},
