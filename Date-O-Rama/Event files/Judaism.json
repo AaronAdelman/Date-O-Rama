@@ -100,35 +100,59 @@
             {ty:"D",st:{mon:1,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  76"},inh:"*LN*"},
         ]},
 
-        {ty:"D",st:{mon:1,d:16,wkd:[1,3,4,6]},inh:"SSYG29",rgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:16,wkd:[1,3,4,6]},ttls:{"he":"שיר של יום לפי הגר״א:  מ״ב","en":"Shir shel Yom (Vilna Ga’on):  42"},excludeRgns:["IL","PS"],inh:"*LN*"},
-        {ty:"D",st:{mon:1,d:16},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  66"},inh:"*LN*"},
-        {ty:"D",st:{mon:1,d:16},inh:"*Sukkoth*",ttls:{"he":"סוכות (יום טוב שני)","en":"Sukkoth (yom ṭov sheni)"},excludeRgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:16},inh:"סוכות (חול המועד, יום א׳)",rgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:16},rgns:["IL","PS"],inh:"SSYSAY97"},
+        {ty:"D",st:{mon:1,d:16},inh:"סוכות (חול המועד, יום א׳)",rgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:16,wkd:[1,3,4,6]},inh:"SSYG29",rgns:["IL","PS"]},
+            {ty:"D",st:{mon:1,d:16},rgns:["IL","PS"],inh:"SSYSAY97"},
+        ]},
+        {ty:"D",st:{mon:1,d:16},ttls:{"he":"סוכות (יום טוב שני)","en":"Sukkoth (yom ṭov sheni)"},inh:"*Sukkoth*",excludeRgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:16,wkd:[1,3,4,6]},ttls:{"he":"שיר של יום לפי הגר״א:  מ״ב","en":"Shir shel Yom (Vilna Ga’on):  42"},excludeRgns:["IL","PS"],inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:16},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ו","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  66"},inh:"*LN*"},
+        ]},
 
-        {ty:"D",st:{mon:1,d:17,thruD:20},inh:"SSYSAY97"},
-        {ty:"D",st:{mon:1,d:17,wkd:[2,4,5]},inh:"SSYG29",excludeRgns:["IL","PS"],inh:"*LN*"},
-        {ty:"D",st:{mon:1,d:17,wkd:[2,4,5]},inh:"SSYG50",rgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:17},inh:"סוכות (חול המועד, יום ב׳)",rgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:17},inh:"סוכות (חול המועד, יום א׳)",excludeRgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:17},inh:"סוכות (חול המועד, יום ב׳)",rgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:17,wkd:[2,4,5]},inh:"SSYG29",excludeRgns:["IL","PS"],inh:"*LN*"},
+            {ty:"D",st:{},inh:"SSYSAY97"},
+        ]},
+        {ty:"D",st:{mon:1,d:17},inh:"סוכות (חול המועד, יום א׳)",excludeRgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{mon:1,d:17,wkd:[2,4,5]},inh:"SSYG50",rgns:["IL","PS"]},
+            {ty:"D",st:{},inh:"SSYSAY97"},
+        ]},
 
-        {ty:"D",st:{mon:1,d:18,wkd:[1]},inh:"SSYG50"},
-        {ty:"D",st:{mon:1,d:18,wkd:[3,5,6]},inh:"SSYG50",excludeRgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:18,wkd:[3,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · מי יקום","en":"Shir shel Yom (Vilna Ga’on):  94 · Mi yaqum"},rgns:["IL","PS"],inh:"*LN*"},
-        {ty:"D",st:{mon:1,d:18},inh:"סוכות (חול המועד, יום ג׳)",rgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:18},inh:"סוכות (חול המועד, יום ב׳)",excludeRgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:18},inh:"סוכות (חול המועד, יום ג׳)",rgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYSAY97"},
+            {ty:"D",st:{mon:1,d:18,wkd:[1]},inh:"SSYG50"},
+            {ty:"D",st:{mon:1,d:18,wkd:[3,5,6]},inh:"SSYG50",excludeRgns:["IL","PS"]},
+            {ty:"D",st:{mon:1,d:18,wkd:[3,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · מי יקום","en":"Shir shel Yom (Vilna Ga’on):  94 · Mi yaqum"},rgns:["IL","PS"],inh:"*LN*"},
+        ]},
+        {ty:"D",st:{mon:1,d:18},inh:"סוכות (חול המועד, יום ב׳)",excludeRgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYSAY97"},
+            {ty:"D",st:{mon:1,d:18,wkd:[1]},inh:"SSYG50"},
 
-        {ty:"D",st:{mon:1,d:19,wkd:[2,4,5]},inh:"SSYG94",excludeRgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:19,wkd:[2,4,5]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · א׳ נקמות","en":"Shir shel Yom (Vilna Ga’on):  94 · Qel neqamoth"},rgns:["IL","PS"],inh:"*LN*"},
-        {ty:"D",st:{mon:1,d:19},inh:"סוכות (חול המועד, יום ד׳)",rgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:19},inh:"סוכות (חול המועד, יום ג׳)",excludeRgns:["IL","PS"]},
+        ]},
 
-        {ty:"D",st:{mon:1,d:20,wkd:[1,3,5]},inh:"SSYG94",excludeRgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:20,wkd:[1,3]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · א׳ נקמות","en":"Shir shel Yom (Vilna Ga’on):  94 · Qel neqamoth"},rgns:["IL","PS"],inh:"*LN*"},
-        {ty:"D",st:{mon:1,d:20,wkd:[5]},inh:"SSYG81"},
-        {ty:"D",st:{mon:1,d:20},inh:"*Sukkoth*",ttls:{"he":"סוכות (חול המועד, יום ה׳)","en":"Sukkoth (ḥol hammo‘edh, day 5)"},rgns:["IL","PS"]},
-        {ty:"D",st:{mon:1,d:20},inh:"סוכות (חול המועד, יום ד׳)",excludeRgns:["IL","PS"]},
+        {ty:"D",st:{mon:1,d:19},inh:"סוכות (חול המועד, יום ד׳)",rgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYSAY97"},
+            {ty:"D",st:{mon:1,d:19,wkd:[2,4,5]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · א׳ נקמות","en":"Shir shel Yom (Vilna Ga’on):  94 · Qel neqamoth"},rgns:["IL","PS"],inh:"*LN*"},
+
+        ]},
+        {ty:"D",st:{mon:1,d:19},inh:"סוכות (חול המועד, יום ג׳)",excludeRgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYSAY97"},
+            {ty:"D",st:{mon:1,d:19,wkd:[2,4,5]},inh:"SSYG94",excludeRgns:["IL","PS"]},
+
+        ]},
+
+        {ty:"D",st:{mon:1,d:20},inh:"*Sukkoth*",ttls:{"he":"סוכות (חול המועד, יום ה׳)","en":"Sukkoth (ḥol hammo‘edh, day 5)"},rgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYSAY97"},
+            {ty:"D",st:{mon:1,d:20,wkd:[1,3,5]},inh:"SSYG94",excludeRgns:["IL","PS"]},
+            {ty:"D",st:{mon:1,d:20,wkd:[1,3]},ttls:{"he":"שיר של יום לפי הגר״א:  צ״ד · א׳ נקמות","en":"Shir shel Yom (Vilna Ga’on):  94 · Qel neqamoth"},rgns:["IL","PS"],inh:"*LN*"},
+            {ty:"D",st:{mon:1,d:20,wkd:[5]},inh:"SSYG81"},
+
+        ]},
+        {ty:"D",st:{mon:1,d:20},inh:"סוכות (חול המועד, יום ד׳)",excludeRgns:["IL","PS"],overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYSAY97"},
+            {ty:"D",st:{mon:1,d:20,wkd:[5]},inh:"SSYG81"},
+
+        ]},
 
         {ty:"D",st:{mon:1,d:21},ttls:{"he":"הושענא רבה","en":"Hosha‘na’ Rabbah"},urls:{"en":"https://www.ou.org/holidays/category/hoshanah-rabbah/"},overlappingSubEvts:[
             {ty:"D",st:{mon:1,d:21,wkd:[1,2,4]},inh:"SSYG81"},
