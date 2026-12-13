@@ -225,25 +225,58 @@
         {ttls:{"he":"ערב חנוכה","en":"Eve of Ḥanukkah"}, ty:"D",st:{mon:3,d:24},urls:{"en":"https://www.ou.org/holidays/category/chanukah/"}},
         {ttls:{"he":"חנוכה (יום א׳)","en":"Ḥanukkah (day 1)"}, ty:"D",st:{mon:3,d:25},inh:"*Hanukkah*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG30"},
+            {ty:"D",st:{mon:3,d:25},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:25},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:25},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:25},inh:"SSYT30"},
         ]},
         {ttls:{"he":"חנוכה (יום ב׳)","en":"Ḥanukkah (day 2)"}, ty:"D",st:{mon:3,d:26},inh:"*Hanukkah*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG30"},
+            {ty:"D",st:{mon:3,d:26},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:26},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:26},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:26},inh:"SSYT30"},
         ]},
         {ttls:{"he":"חנוכה (יום ג׳)","en":"Ḥanukkah (day 3)"}, ty:"D",st:{mon:3,d:27},inh:"*Hanukkah*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG30"},
-        ]},
+            {ty:"D",st:{mon:3,d:27},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:27},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:27},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:27},inh:"SSYT30"},
+       ]},
         {ttls:{"he":"חנוכה (יום ד׳)","en":"Ḥanukkah (day 4)"}, ty:"D",st:{mon:3,d:28},inh:"*Hanukkah*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG30"},
+            {ty:"D",st:{mon:3,d:28},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:28},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:28},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:28},inh:"SSYT30"},
         ]},
         {ttls:{"he":"חנוכה (יום ה׳)","en":"Ḥanukkah (day 5)"}, ty:"D",st:{mon:3,d:29},inh:"*Hanukkah*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG30"},
+            {ty:"D",st:{mon:3,d:29},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:29},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:29},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:29},inh:"SSYT30"},
+       ]},
+        {ttls:{"he":"חנוכה (יום ו׳)","en":"Ḥanukkah (day 6)"}, ty:"D",st:{mon:3,d:29,oD:1},inh:"*Hanukkah*",overlappingSubEvts:[
+            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYT30"},
         ]},
-        {ttls:{"he":"חנוכה (יום ו׳)","en":"Ḥanukkah (day 6)"}, ty:"D",st:{mon:3,d:29,oD:1},inh:"*Hanukkah*"},
         {ttls:{"he":"חנוכה (יום ז׳)","en":"Ḥanukkah (day 7)"}, ty:"D",st:{mon:3,d:29,oD:2},inh:"*Hanukkah*",overlappingSubEvts:[
             {ty:"D",st:{d:2},inh:"SSYG30"},
+            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYT30"},
         ]},
         {ttls:{"he":"חנוכה (יום ח׳)","en":"Ḥanukkah (day 8)"}, ty:"D",st:{mon:3,d:29,oD:3},inh:"*Hanukkah*",nts:{"he":"זאת חנוכה","en":"Zo’th Ḥanukkah"},overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG30"},
+            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYEM30"},
+            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYMS30"},
+            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYSAY30"},
+            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYT30"},
         ]},
 
         {ty:"nD",st:{mon:3,d:30,yLens:[354,355,384,385]},end:{mon:4,d:1},inh:"ראש חודש טבת",overlappingSubEvts:[
@@ -1267,61 +1300,6 @@
             {ty:"D",st:{wkd:[5]},ttls:{"he":"שיר של יום:  פ״א","en":"Shir shel Yom:  81"},inh:"*LN*"},
             {ty:"D",st:{wkd:[6]},ttls:{"he":"שיר של יום:  צ״ג","en":"Shir shel Yom:  93"},inh:"*LN*"},
             {ty:"D",st:{wkd:[7]},ttls:{"he":"שיר של יום:  צ״ב","en":"Shir shel Yom:  92"},inh:"*LN*"},
-        ]},
-
-        // Shir shel Yom (Massekheth Soferim)
-        {ty:"Y",st:{},subEvts:[
-            // Ḥanukkah
-            {ty:"D",st:{mon:3,d:25},inh:"SSYMS30"},
-            {ty:"D",st:{mon:3,d:26},inh:"SSYMS30"},
-            {ty:"D",st:{mon:3,d:27},inh:"SSYMS30"},
-            {ty:"D",st:{mon:3,d:28},inh:"SSYMS30"},
-            {ty:"D",st:{mon:3,d:29},inh:"SSYMS30"},
-            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYMS30"},
-            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYMS30"},
-            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYMS30"},
-       ]},
-
-        // Shir shel Yom (‘Edhuth hamMizraḥ)
-        {ty:"Y",st:{},subEvts:[
-
-            // Ḥanukkah
-            {ty:"D",st:{mon:3,d:25},inh:"SSYEM30"},
-            {ty:"D",st:{mon:3,d:26},inh:"SSYEM30"},
-            {ty:"D",st:{mon:3,d:27},inh:"SSYEM30"},
-            {ty:"D",st:{mon:3,d:28},inh:"SSYEM30"},
-            {ty:"D",st:{mon:3,d:29},inh:"SSYEM30"},
-            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYEM30"},
-            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYEM30"},
-            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYEM30"},
-        ]},
-
-        // Shir shel Yom (Teman)
-        {ty:"Y",st:{},subEvts:[
-
-            // Ḥanukkah
-            {ty:"D",st:{mon:3,d:25},inh:"SSYT30"},
-            {ty:"D",st:{mon:3,d:26},inh:"SSYT30"},
-            {ty:"D",st:{mon:3,d:27},inh:"SSYT30"},
-            {ty:"D",st:{mon:3,d:28},inh:"SSYT30"},
-            {ty:"D",st:{mon:3,d:29},inh:"SSYT30"},
-            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYT30"},
-            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYT30"},
-            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYT30"},
-        ]},
-
-        // Shir shel Yom (Siddur ‘Avodath Yisra’el)
-        {ty:"Y",st:{},subEvts:[
-
-            // Ḥanukkah
-            {ty:"D",st:{mon:3,d:25},inh:"SSYSAY30"},
-            {ty:"D",st:{mon:3,d:26},inh:"SSYSAY30"},
-            {ty:"D",st:{mon:3,d:27},inh:"SSYSAY30"},
-            {ty:"D",st:{mon:3,d:28},inh:"SSYSAY30"},
-            {ty:"D",st:{mon:3,d:29},inh:"SSYSAY30"},
-            {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYSAY30"},
-            {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYSAY30"},
-            {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYSAY30"},
         ]},
 
         {ty:"pt",st:{ptTy:"twiR",deg:0.833,offset:0.0},inh:"Sunrise"},
