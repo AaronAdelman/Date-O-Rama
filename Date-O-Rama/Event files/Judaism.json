@@ -258,15 +258,25 @@
             {ty:"D",st:{},inh:"SSYG104"},
         ]},
 
-        {ttls:{"he":"יום־שנה של משה רבנו","en":"Yohrtsayt of Mosheh Rabbenu"}, ty:"D",st:{mon:7,d:7},inh:"*DA*",fst:{era:0,y:2489}},
-        {ttls:{"he":"פורים קטן","en":"Purim Qaṭan"}, ty:"D",st:{mon:6,d:14}},
-        {ttls:{"he":"שושן פורים קטן","en":"Shushan Purim Qaṭan"}, ty:"D",st:{mon:6,d:15}},
-        {inh:"תענית אסתר", ty:"D",st:{mon:7,d:13,wkd:[1,2,3,4,5,6]}},
-        {inh:"תענית אסתר", ty:"D",st:{mon:7,d:11,wkd:[5]}},
-        {ttls:{"he":"ערב פורים","en":"Eve of Purim"}, ty:"D",st:{mon:7,d:13},urls:{"en":"https://www.ou.org/holidays/category/purim/"}},
-        {ttls:{"he":"פורים","en":"Purim"}, ty:"D",st:{mon:7,d:14},urls:{"en":"https://www.ou.org/holidays/category/purim/"}},
-        {ttls:{"he":"שושן פורים","en":"Shushan Purim"}, ty:"D",st:{mon:7,d:15},urls:{"en":"https://www.ou.org/holidays/category/shushan-purim/"}},
-        {ttls:{"he":"פורים משולש","en":"Purim Meshullash"}, ty:"D",st:{mon:7,d:16,wkd:[1]}},
+        {ty:"D",st:{mon:6,d:14},ttls:{"he":"פורים קטן","en":"Purim Qaṭan"}},
+        {ty:"D",st:{mon:6,d:15},ttls:{"he":"שושן פורים קטן","en":"Shushan Purim Qaṭan"}},
+        {ty:"D",st:{mon:7,d:13,wkd:[1,2,3,4,5,6]},inh:"תענית אסתר"},
+        {ty:"D",st:{mon:7,d:11,wkd:[5]},inh:"תענית אסתר"},
+        {ty:"D",st:{mon:7,d:7},ttls:{"he":"יום־שנה של משה רבנו","en":"Yohrtsayt of Mosheh Rabbenu"},inh:"*DA*",fst:{era:0,y:2489}},
+        {ty:"D",st:{mon:7,d:13},ttls:{"he":"ערב פורים","en":"Eve of Purim"},urls:{"en":"https://www.ou.org/holidays/category/purim/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:7,d:13},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  כ״ב","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  22"},inh:"*LN*"},
+        ]},
+        {ty:"D",st:{mon:7,d:14},ttls:{"he":"פורים","en":"Purim"},urls:{"en":"https://www.ou.org/holidays/category/purim/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ז׳","en":"Shir shel Yom (Massekheth Soferim):  7"},inh:"*LN*"},
+            {ty:"D",st:{mon:7,d:14,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (חוץ מירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (except in Yerushalayim)"},inh:"*LN*"},
+            {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מנהג תימן: כ״ב או (לפי הבלדים) פ״ג","en":"Shir shel Yom (Teman):  22 or, according to the Baladhim, 83"},inh:"*LN*"},
+            {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ז׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  7"},inh:"*LN*"},
+        ]},
+        {ty:"D",st:{mon:7,d:15},ttls:{"he":"שושן פורים","en":"Shushan Purim"},urls:{"en":"https://www.ou.org/holidays/category/shushan-purim/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:7,d:15,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (בירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (in Yerushalayim)"},inh:"*LN*"},
+            {ty:"D",st:{mon:7,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  60"},inh:"*LN*"},
+        ]},
+        {ty:"D",st:{mon:7,d:16,wkd:[1]},ttls:{"he":"פורים משולש","en":"Purim Meshullash"}},
 
         {ty:"D",st:{mon:8,d:1},ttls:{"he":"ראש חודש ניסן","en":"Ro’sh Ḥodhesh Nisan"}, inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
@@ -1149,9 +1159,6 @@
             {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYMS30"},
             {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYMS30"},
 
-            // Purim
-            {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ז׳","en":"Shir shel Yom (Massekheth Soferim):  7"},inh:"*LN*"},
-
             // Pesaḥ
             {ty:"D",st:{mon:8,d:15},inh:"SSYM135"},
             {ty:"D",st:{mon:8,d:16},inh:"SSYM135",excludeRgns:["IL","PS"]},
@@ -1175,9 +1182,6 @@
             {ty:"D",st:{mon:10,d:6,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  י״ט","en":"Shir shel Yom (Vilna Ga’on):  19"}},
             {ty:"D",st:{mon:10,d:7,wkd:[2,3,5]},ttls:{"he":"שיר של יום לפי הגר״א:  ס״ח","en":"Shir shel Yom (Vilna Ga’on):  68"},excludeRgns:["IL","PS"],inh:"*LN*"},
 
-            // Purim
-            {ty:"D",st:{mon:7,d:14,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (חוץ מירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (except in Yerushalayim)"},inh:"*LN*"},
-            {ty:"D",st:{mon:7,d:15,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (בירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (in Yerushalayim)"},inh:"*LN*"},
         ]},
 
         {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מנהג איטליה:  ז׳","en":"Shir shel Yom (Italy):  7"},inh:"*LN*"},
@@ -1249,9 +1253,6 @@
             // Ṣom Ṭeveth
             {ty:"D",st:{mon:4,d:10},inh:"SSYT83"},
 
-            // Purim
-            {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מנהג תימן: כ״ב או (לפי הבלדים) פ״ג","en":"Shir shel Yom (Teman):  22 or, according to the Baladhim, 83"},inh:"*LN*"},
-
             // Pesaḥ
             {ty:"D",st:{mon:8,d:15},inh:"SSYT114"},
             {ty:"D",st:{mon:8,d:16,excludeRgns:["IL","PS"]},inh:"SSYT114"},
@@ -1288,13 +1289,6 @@
 
             // 4 Parshioth and Shabbath hagGadhol
             // TODO:  4 Parshioth and Shabbath hagGadhol
-
-            // Fast of ’Ester
-            {ty:"D",st:{mon:7,d:13},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  כ״ב","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  22"},inh:"*LN*"},
-
-            // Purim and Shushan Purim
-            {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ז׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  7"},inh:"*LN*"},
-            {ty:"D",st:{mon:7,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  60"},inh:"*LN*"},
 
             // Pesaḥ
             {ty:"D",st:{mon:8,d:15},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  105"},inh:"*LN*"},
