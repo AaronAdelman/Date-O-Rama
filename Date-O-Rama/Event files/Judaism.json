@@ -162,19 +162,24 @@
             {ty:"D",st:{mon:1,d:21,wkd:[2,3,6]},ttls:{"he":"שיר של יום לפי הגר״א:  ח׳","en":"Shir shel Yom (Vilna Ga’on):  8"},excludeRgns:["IL","PS"],inh:"*LN*"},
             {ty:"D",st:{mon:1,d:21},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  פ״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  88"},inh:"*LN*"},
         ]},
-
         {ty:"D",st:{mon:1,d:22},ttls:{"he":"שמיני עצרת","en":"Shemini ‘Aṣereth"},urls:{"en":"https://www.ou.org/holidays/category/shmini-atzeret/"},overlappingSubEvts:[
             {ty:"D",st:{mon:1,d:22,wkd:[2,4,5]},inh:"SSYG12"},
             {ty:"D",st:{mon:1,d:22},inh:"SSYMS12"},
+            {ty:"D",st:{mon:1,d:22},inh:"SSYEM12"},
+            {ty:"D",st:{mon:1,d:22},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  65"},inh:"*LN*"},
         ]},
-
         {ty:"D",st:{mon:1,d:23},ttls:{"he":"שמחת תורה","en":"Simḥath Torah"},excludeRgns:["IL","PS"],urls:{"en":"https://www.ou.org/holidays/category/simchat-torah/"},overlappingSubEvts:[
             {ty:"D",st:{mon:1,d:23,wkd:[1]},inh:"SSYG12",excludeRgns:["IL","PS"],inh:"*LN*"},
             {ty:"D",st:{mon:1,d:23},inh:"SSYMS12",excludeRgns:["IL","PS"]},
+            {ty:"D",st:{mon:1,d:23,excludeRgns:["IL","PS"]},inh:"SSYEM12"},
+             {ty:"D",st:{mon:1,d:23},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קמ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  147"},inh:"*LN*"},
         ]},
-
-        {ttls:{"he":"אסרו חג שמיני עצרת","en":"’Isru Ḥagh Shemini ‘Aṣereth"},rgns:["IL","PS"], ty:"D",st:{mon:1,d:23}},
-        {ttls:{"he":"אסרו חג שמחת תורה","en":"’Isru Ḥagh Simḥath Torah"},excludeRgns:["IL","PS"], ty:"D",st:{mon:1,d:24}},
+        {ty:"D",st:{mon:1,d:23},rgns:["IL","PS"],ttls:{"he":"אסרו חג שמיני עצרת","en":"’Isru Ḥagh Shemini ‘Aṣereth"},overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYSAY118"},
+        ]},
+        {ty:"D",st:{mon:1,d:24},excludeRgns:["IL","PS"],ttls:{"he":"אסרו חג שמחת תורה","en":"’Isru Ḥagh Simḥath Torah"},overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYSAY118"},
+        ]},
 
         {ty:"D",st:{mon:1,d:15}, ttls:{"he":"אושפיזין:  אברהם","en":"’Ushpizin:  ’Avraham"}},
         {ty:"D",st:{mon:1,d:16}, ttls:{"he":"אושפיזין:  יצחק","en":"’Ushpizin:  Yiṣḥaq"}},
@@ -1257,14 +1262,8 @@
             {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYMS30"},
        ]},
 
-
         // Shir shel Yom (‘Edhuth hamMizraḥ)
         {ty:"Y",st:{},subEvts:[
-
-            // Shemini ‘Aṣereth
-            {ty:"D",st:{mon:1,d:22},inh:"SSYEM12"},
-            {ty:"D",st:{mon:1,d:23,excludeRgns:["IL","PS"]},inh:"SSYEM12"},
-
 
             // Ḥanukkah
             {ty:"D",st:{mon:3,d:25},inh:"SSYEM30"},
@@ -1308,11 +1307,6 @@
 
         // Shir shel Yom (Siddur ‘Avodath Yisra’el)
         {ty:"Y",st:{},subEvts:[
-            // Shemini ‘Aṣereth
-            {ty:"D",st:{mon:1,d:22},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  65"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:23},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קמ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  147"},inh:"*LN*"},
-            {ty:"D",st:{mon:1,d:23},rgns:["IL","PS"],inh:"SSYSAY118"},
-            {ty:"D",st:{mon:1,d:24},excludeRgns:["IL","PS"],inh:"SSYSAY118"},
 
             // Ḥanukkah
             {ty:"D",st:{mon:3,d:25},inh:"SSYSAY30"},
@@ -1415,7 +1409,7 @@
         "SSYEM83":{ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי עדות המזרח:  פ״ג","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  83"},inh:"*LN*"},
         "SSYT83":{ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי מנהג תימן:  פ״ג","en":"Shir shel Yom (Teman):  83"},inh:"*LN*"},
         "SSYSAY97":{ty:"D",st:{mon:1,d:17,thruD:20},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  97"},inh:"*LN*"},
-        "SSYSAY118":{ty:"D",st:{mon:1,d:23},rgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קי״ח (אסרו חג)","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  118"},inh:"*LN*"},
+        "SSYSAY118":{ty:"D",st:{mon:1,d:23},rgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קי״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  118"},inh:"*LN*"},
         "SSYSAY30":{ty:"D",st:{mon:3,d:25,thruD:29},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  30"},inh:"*LN*"},
         "SSYSAYBehab":{ty:"D",st:{mon:2,d:3,thruD:8,wkd:[2]},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ל״ג","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  33"},inh:"*LN*"},
         "SSYSAY78":{ty:"D",st:{mon:8,d:17,thruD:20},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ח","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  78"},inh:"*LN*"},
@@ -1425,7 +1419,6 @@
         "SSYASY77":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  77"},inh:"*LN*"},
         "SSYASY95":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  95"},inh:"*LN*"},
         "SSYMS79&137":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ירמיהו י״ד, י״ט–כ״ב; ע״ט וקל״ז","en":"Shir shel Yom (Massekheth Soferim):  Jeremiah 14:19–22; 79 and 137"},inh:"*LN*"},
-
 
         "*OmerCounting*":{ty:"D",st:{mon:8,d:16},urls:{"en":"https://www.ou.org/holidays/category/sefirat-haomer/"}},
         "*Hanukkah*":{ty:"D",st:{mon:3,d:25},urls:{"en":"https://www.ou.org/holidays/category/chanukah/"},mog:"🕎"},
