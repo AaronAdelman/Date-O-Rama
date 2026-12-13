@@ -65,17 +65,19 @@
 
         {ty:"nD",st:{mon:1,d:1},end:{mon:1,d:2},ttls:{"af":"Roosj Hasjana","ar":"روش هاشناه","arz":"روش هاشناه","ast":"Rosh Hashaná","az":"Roş-Ha-Şana","ba":"Рош һа-Шана","bar":"Rosch Haschana","be":"Рош Ха-Шана","bg":"Рош Хашана","br":"Roch ha-Chanah","ca":"Roix ha-Xanà","ceb":"Rosh haShana","ckb":"ڕوش ھەشانا","cs":"Roš ha-šana","da":"Rosh Hashanah","de":"Rosch ha-Schana","el":"Ρος Ασανά","en":"Ro’sh hashShanah","eo":"Roŝ Haŝana","es":"Rosh Hashaná","fa":"روش هشانا","fi":"Roš hašana","fr":"Roch Hachana","gsw":"Rosch ha-Schana","he":"ראש השנה","hi":"रोश हशाना","hr":"Roš hašana","hu":"Rós ha-sána","hy":"Ամանորն Իսրայելում","ia":"Rosh HaShanah","id":"Rosh Hashanah","it":"Rosh haShana","ja":"ローシュ・ハッシャーナー","ka":"როშ ჰაშანა","kcg":"Rosh HaShanah","ko":"나팔절","la":"Exordium anni","lad":"Rosh Ashana","lb":"Rosch ha-Schanah","lt":"Roš ha-šana","lv":"Roš Hašana","mg":"Rosh ha-Shana","mk":"Рош ашана","ml":"റോഷ് ഹഷാന","ms":"Rosh Hashanah","nb":"Rosj hasjaná","nl":"Rosj Hasjana","nn":"Rosj hasjaná","pl":"Rosz ha-Szana","pnb":"نرسنگیاں دی عید","pt":"Rosh Hashaná","ro":"Roș Hașana","ru":"Рош ха-Шана","sco":"Rosh Hashanah","sh":"Roš Hašana","sk":"Roš ha-šana","sl":"Roš hašana","sr":"Рош хашана","sv":"Rosh hashana","sw":"Rosh Hashanah","ta":"ரோஷ் ஹஷானா","th":"โรชฮาชานาห์","tl":"Rosh haShana","tr":"Roş Haşanah","uk":"Рош га-Шана","ur":"روش ہشاناہ","vi":"Rosh Hashanah","war":"Rosh Hashana","wuu":"犹太新年","yi":"ראש השנה","yue":"歲首節","zh":"猶太新年"},urls:{"en":"https://www.ou.org/holidays/category/rosh-hashanah/"},mog:"🍎🍯",overlappingSubEvts:[
             {ty:"D",st:{mon:1,d:1,thruD:2},ttls:{"he":"שיר של יום לפי מסכת סופרים:  מ״ז","en":"Shir shel Yom (Massekheth Soferim):  47"},inh:"*LN*"},
-
             {ty:"D",st:{mon:1,d:1,thruD:2,wkd:[1,2,3,4,5,6]},inh:"SSYG81"},
-
             {ty:"D",st:{mon:1,d:1,thruD:2},ttls:{"he":"שיר של יום לפי עדות המזרח:  פ״א","en":"Shir shel Yom (‘Edhuth hamMizraḥ):  81"},inh:"*LN*"},
-
             {ty:"D",st:{mon:1,d:1},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  פ״א","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  81"},inh:"*LN*"},
             {ty:"D",st:{mon:1,d:2},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  מ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  47"},inh:"*LN*"},
         ]},
-
-        {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"צום גדליה"},
-        {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"צום גדליה"},
+        {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"צום גדליה",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYEM83"},
+            {ty:"D",st:{},inh:"SSYT83"},
+        ]},
+        {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"צום גדליה",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYEM83"},
+            {ty:"D",st:{},inh:"SSYT83"},
+        ]},
 
         {ttls:{"he":"ערב יום כיפור","en":"Eve of Yom Kippur (Day of Atonement)"}, ty:"D",st:{mon:1,d:9},urls:{"en":"https://www.ou.org/holidays/category/yom-kippur/"},overlappingSubEvts:[
             {ty:"D",st:{mon:1,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ק״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  107"},inh:"*LN*"},
@@ -247,7 +249,7 @@
             {ty:"D",st:{},inh:"SSYG104"},
         ]},
 
-        {ttls:{"he":"צום טבת","en":"Fast of Ṭeveth"}, ty:"D",st:{mon:4,d:10},urls:{"en":"https://www.ou.org/holidays/category/asarah-btevet/"}},
+        {ty:"D",st:{mon:4,d:10},ttls:{"he":"צום טבת","en":"Fast of Ṭeveth"},urls:{"en":"https://www.ou.org/holidays/category/asarah-btevet/"}},
 
         {ty:"D",st:{mon:5,d:1},ttls:{"he":"ראש חודש שבט","en":"Ro’sh Ḥodhesh Shevaṭ"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
@@ -256,7 +258,7 @@
             {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
-        {ttls:{"he":"ראש השנה לאילן","en":"Ro’sh hashShanah (New Year) for Trees (Ṭu biShvaṭ)"}, ty:"D",st:{mon:5,d:15},urls:{"en":"https://www.ou.org/holidays/category/tu-bshevat/"},nts:{"he":"מלידה"}},
+        {ty:"D",st:{mon:5,d:15},ttls:{"he":"ראש השנה לאילן","en":"Ro’sh hashShanah (New Year) for Trees (Ṭu biShvaṭ)"},urls:{"en":"https://www.ou.org/holidays/category/tu-bshevat/"},nts:{"he":"מלידה"}},
 
         {ty:"nD",st:{mon:5,d:30,yLens:[353,354,355]},end:{mon:7,d:1},ttls:{"he":"ראש חודש אדר","en":"Ro’sh Ḥodhesh ’Adhar"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
@@ -292,6 +294,7 @@
             {ty:"D",st:{mon:7,d:14,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (חוץ מירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (except in Yerushalayim)"},inh:"*LN*"},
             {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מנהג תימן: כ״ב או (לפי הבלדים) פ״ג","en":"Shir shel Yom (Teman):  22 or, according to the Baladhim, 83"},inh:"*LN*"},
             {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ז׳","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  7"},inh:"*LN*"},
+            {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מנהג איטליה:  ז׳","en":"Shir shel Yom (Italy):  7"},inh:"*LN*"},
         ]},
         {ty:"D",st:{mon:7,d:15},ttls:{"he":"שושן פורים","en":"Shushan Purim"},urls:{"en":"https://www.ou.org/holidays/category/shushan-purim/"},overlappingSubEvts:[
             {ty:"D",st:{mon:7,d:15,wkd:[1,2,3,4,5,6]},ttls:{"he":"שיר של יום לפי הגר״א:  כ״ב (בירושלים)","en":"Shir shel Yom (Vilna Ga’on):  22 (in Yerushalayim)"},inh:"*LN*"},
@@ -310,10 +313,6 @@
         {ty:"D",st:{mon:8,d:12,wkd:[5]},inh:"תענית בכורות"},
         {ty:"D",st:{mon:8,d:14,wkd:[1,2,3,4,5,6]},inh:"תענית בכורות"},
         {ty:"D",st:{mon:8,d:14},ttls:{"he":"ערב פסח","en":"Eve of Pesaḥ (Passover)"},urls:{"en":"https://www.ou.org/holidays/category/passover/"}},
-
-
-
-
         {ty:"D",st:{mon:8,d:15},ttls:{"he":"פסח (יום טוב ראשון)","en":"Pesaḥ (Passover) (yom ṭov ri’shon)"},inh:"*Pesah*",nts:{"he":"סעודת אסתר"},overlappingSubEvts:[
             {ty:"D",st:{mon:8,d:15,wkd:[1,3,5]},inh:"SSYG114"},
             {ty:"D",st:{mon:8,d:15},inh:"SSYM135"},
@@ -1258,13 +1257,9 @@
             {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYMS30"},
        ]},
 
-        {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מנהג איטליה:  ז׳","en":"Shir shel Yom (Italy):  7"},inh:"*LN*"},
 
         // Shir shel Yom (‘Edhuth hamMizraḥ)
         {ty:"Y",st:{},subEvts:[
-            // Ṣom Gedhalyah
-            {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"SSYEM83"},
-            {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"SSYEM83"},
 
             // Shemini ‘Aṣereth
             {ty:"D",st:{mon:1,d:22},inh:"SSYEM12"},
@@ -1293,9 +1288,6 @@
 
         // Shir shel Yom (Teman)
         {ty:"Y",st:{},subEvts:[
-            // Ṣom Gedhalyah
-            {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"SSYT83"},
-            {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"SSYT83"},
 
             // Ḥanukkah
             {ty:"D",st:{mon:3,d:25},inh:"SSYT30"},
