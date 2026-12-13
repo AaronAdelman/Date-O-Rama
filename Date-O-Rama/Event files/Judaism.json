@@ -473,8 +473,14 @@
             {ty:"D",st:{},inh:"SSYG104"},
         ]},
 
-        {ty:"D",st:{mon:12,d:9,wkd:[1,2,3,4,5,6]},inh:"צום אב"},
-        {ty:"D",st:{mon:12,d:10,wkd:[1]},inh:"צום אב"},
+        {ty:"D",st:{mon:12,d:9,wkd:[1,2,3,4,5,6]},inh:"צום אב",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYMS79&137"},
+            {ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קל״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  137"},inh:"*LN*"},
+        ]},
+        {ty:"D",st:{mon:12,d:10,wkd:[1]},inh:"צום אב",overlappingSubEvts:[
+            {ty:"D",st:{},inh:"SSYMS79&137"},            {ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קל״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  137"},inh:"*LN*"},
+        ]},
+
         {ty:"D",st:{mon:12,d:10,wkd:[2,3,4,5,6,7]},ttls:{"he":"המשך צום אב","en":"Continuation of the Fast of ’Av"}},
         {ty:"nD",st:{mon:11,d:17},end:{mon:12,d:9},ttls:{"he":"ג׳ שבועות","en":"Three Weeks"},urls:{"en":"https://www.ou.org/holidays/category/the-three-weeks/"},overlappingSubEvts:[
             {ty:"D",st:{mon:11,d:17,wkd:[1,2,3,4,5,6]},inh:"FastOfTammuz"},
@@ -1211,10 +1217,7 @@
             {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYMS30"},
             {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYMS30"},
             {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYMS30"},
-
-            // Tisha‘ be’Av
-            {ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ירמיהו י״ד, י״ט–כ״ב; ע״ט וקל״ז","en":"Shir shel Yom (Massekheth Soferim):  Jeremiah 14:19–22; 79 and 137"},inh:"*LN*"},
-        ]},
+       ]},
 
         {ty:"D",st:{mon:7,d:14},ttls:{"he":"שיר של יום לפי מנהג איטליה:  ז׳","en":"Shir shel Yom (Italy):  7"},inh:"*LN*"},
 
@@ -1309,9 +1312,6 @@
 
             // Ṣom Tammuz
             {ty:"D",st:{mon:11,d:17},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ט","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  79"},inh:"*LN*"},
-
-            // Ṣom ’Av
-            {ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קל״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  137"},inh:"*LN*"},
         ]},
 
         {ty:"pt",st:{ptTy:"twiR",deg:0.833,offset:0.0},inh:"Sunrise"},
@@ -1407,6 +1407,7 @@
         "SSYASY51":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  נ״א","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  51"},inh:"*LN*"},
         "SSYASY77":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  77"},inh:"*LN*"},
         "SSYASY95":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  צ״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  95"},inh:"*LN*"},
+        "SSYMS79&137":{ty:"D",st:{mon:12,d:9},ttls:{"he":"שיר של יום לפי מסכת סופרים:  ירמיהו י״ד, י״ט–כ״ב; ע״ט וקל״ז","en":"Shir shel Yom (Massekheth Soferim):  Jeremiah 14:19–22; 79 and 137"},inh:"*LN*"},
 
 
         "*OmerCounting*":{ty:"D",st:{mon:8,d:16},urls:{"en":"https://www.ou.org/holidays/category/sefirat-haomer/"}},
