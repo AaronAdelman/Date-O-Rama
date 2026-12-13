@@ -195,15 +195,24 @@
         {ty:"D",st:{mon:1,d:20,wkd:[1,3,5]},ttls:{"he":"הושענות:  אדון המושיע","en":"Hosha‘noth:  ’Adhon hamMoshia‘"},inh:"*LN*"},
 
         {ty:"nD",st:{mon:1,d:30},end:{mon:2,d:1},ttls:{"he":"ראש חודש חשון","en":"Ro’sh Ḥodhesh Ḥeshwan"}, inh:"*NuMonth*",overlappingSubEvts:[
-            {ty:"D",st:{wkd:[]},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
         {ty:"nD",st:{mon:2,d:30,yLens:[355,385]},end:{mon:3,d:1},inh:"ראש חודש כסלו",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
         {ty:"D",st:{mon:3,d:1,yLens:[353,354,383,384]},inh:"ראש חודש כסלו",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
         {ttls:{"he":"ערב חנוכה","en":"Eve of Ḥanukkah"}, ty:"D",st:{mon:3,d:24},urls:{"en":"https://www.ou.org/holidays/category/chanukah/"}},
@@ -242,20 +251,32 @@
 
         {ty:"D",st:{mon:5,d:1},ttls:{"he":"ראש חודש שבט","en":"Ro’sh Ḥodhesh Shevaṭ"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
         {ttls:{"he":"ראש השנה לאילן","en":"Ro’sh hashShanah (New Year) for Trees (Ṭu biShvaṭ)"}, ty:"D",st:{mon:5,d:15},urls:{"en":"https://www.ou.org/holidays/category/tu-bshevat/"},nts:{"he":"מלידה"}},
 
         {ty:"nD",st:{mon:5,d:30,yLens:[353,354,355]},end:{mon:7,d:1},ttls:{"he":"ראש חודש אדר","en":"Ro’sh Ḥodhesh ’Adhar"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
        {ty:"nD",st:{mon:5,d:30,yLens:[383,384,385]},end:{mon:6,d:1},ttls:{"he":"ראש חודש אדר א׳","en":"Ro’sh Ḥodhesh ’Adhar Ri’shon"},inh:"*NuMonth*",overlappingSubEvts:[
            {ty:"D",st:{},inh:"SSYG104"},
+           {ty:"D",st:{},inh:"SSYEM104"},
+           {ty:"D",st:{},inh:"SSYT98-99"},
+           {ty:"D",st:{},inh:"SSYSAY104"},
        ]},
 
         {ty:"nD",st:{mon:6,d:30,yLens:[383,384,385]},end:{mon:7,d:1},ttls:{"he":"ראש חודש אדר ב׳","en":"Ro’sh Ḥodhesh ’Adhar Sheni"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
         {ty:"D",st:{mon:6,d:14},ttls:{"he":"פורים קטן","en":"Purim Qaṭan"}},
@@ -280,6 +301,9 @@
 
         {ty:"D",st:{mon:8,d:1},ttls:{"he":"ראש חודש ניסן","en":"Ro’sh Ḥodhesh Nisan"}, inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
             {ty:"D",st:{},ttls:{"he":"ראש השנה למלכים ולרגלים","en":"Ro’sh hashShanah (New Year) for Kings and Festivals"},nts:{"he":"ליל הבסיסה/nסדר אל-תווחִיד\nסדר הייחוד"}},
         ]},
 
@@ -443,6 +467,9 @@
 
         {ty:"nD",st:{mon:8,d:30},end:{mon:9,d:1},ttls:{"he":"ראש חודש אייר","en":"Ro’sh Ḥodhesh ’Iyyar"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
         {ttls:{"he":"פסח שני","en":"Pesaḥ (Passover) Sheni"}, ty:"D",st:{mon:9,d:14},urls:{"en":"https://www.ou.org/holidays/category/pesach-sheini/"}},
@@ -450,6 +477,9 @@
 
         {ty:"D",st:{mon:10,d:1},ttls:{"he":"ראש חודש סיון","en":"Ro’sh Ḥodhesh Siwan"}, inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
         {ty:"D",st:{mon:10,d:5},ttls:{"he":"ערב שבועות","en":"Eve of Shavu‘oth"}},
@@ -471,6 +501,9 @@
 
         {ty:"nD",st:{mon:10,d:30},end:{mon:11,d:1},ttls:{"he":"ראש חודש תמוז","en":"Ro’sh Ḥodhesh Tammuz"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
 
         {ty:"D",st:{mon:12,d:9,wkd:[1,2,3,4,5,6]},inh:"צום אב",overlappingSubEvts:[
@@ -489,12 +522,18 @@
         ]},
         {ty:"D",st:{mon:12,d:1},ttls:{"he":"ראש חודש אב","en":"Ro’sh Ḥodhesh ’Av"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
         ]},
         {ty:"D",st:{mon:12,d:15},ttls:{"he":"יום הריקודים בכרם","en":"Vineyard Dancing Day (Ṭu be’Av)"}, urls:{"en":"https://www.ou.org/holidays/category/tu-bav/"},nts:{"he":"בבא בתרא קכ״א ע״א־ע״ב"}},
         {ty:"D",st:{mon:12,d:30,yDiv:7,yRem:6},ttls:{"he":"עשר נטיעות","en":"‘Eser Neṭi‘oth"},nts:{"he":"סוכה ל״ד ע״א, סוכה מ״ד ע״א, תענית ג׳ ע״א, מועד קטן ג׳ ע״ב"}},
 
         {ty:"nD",st:{mon:12,d:30},end:{mon:13,d:1},ttls:{"he":"ראש חודש אלול","en":"Ro’sh Ḥodhesh ’Elul"},urls:{"en":"https://www.ou.org/holidays/category/months/elul/"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
+            {ty:"D",st:{},inh:"SSYEM104"},
+            {ty:"D",st:{},inh:"SSYT98-99"},
+            {ty:"D",st:{},inh:"SSYSAY104"},
             {ty:"D",st:{mon:13,d:1},ttls:{"he":"ראש השנה למעשר בהמה","en":"Ro’sh hashShanah (New Year) for Animal Tithes"}},
         ]},
 
@@ -1223,11 +1262,6 @@
 
         // Shir shel Yom (‘Edhuth hamMizraḥ)
         {ty:"Y",st:{},subEvts:[
-
-            // Ro’sh Ḥodhesh
-            {ty:"D",st:{d:30},inh:"SSYEM104"},
-            {ty:"D",st:{d:1},inh:"SSYEM104"},
-
             // Ṣom Gedhalyah
             {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"SSYEM83"},
             {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"SSYEM83"},
@@ -1259,10 +1293,6 @@
 
         // Shir shel Yom (Teman)
         {ty:"Y",st:{},subEvts:[
-            // Ro’sh Ḥodhesh
-            {ty:"D",st:{d:30},inh:"SSYT98-99"},
-            {ty:"D",st:{d:1},inh:"SSYT98-99"},
-
             // Ṣom Gedhalyah
             {ty:"D",st:{mon:1,d:3,wkd:[1,2,3,4,5,6]},inh:"SSYT83"},
             {ty:"D",st:{mon:1,d:4,wkd:[1]},inh:"SSYT83"},
@@ -1286,11 +1316,6 @@
 
         // Shir shel Yom (Siddur ‘Avodath Yisra’el)
         {ty:"Y",st:{},subEvts:[
-
-            // Ro’sh Ḥodhesh
-            {ty:"D",st:{d:30},inh:"SSYSAY104"},
-            {ty:"D",st:{d:1},inh:"SSYSAY104"},
-
             // Shemini ‘Aṣereth
             {ty:"D",st:{mon:1,d:22},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ס״ה","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  65"},inh:"*LN*"},
             {ty:"D",st:{mon:1,d:23},excludeRgns:["IL","PS"],ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  קמ״ז","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  147"},inh:"*LN*"},
