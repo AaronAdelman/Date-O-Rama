@@ -254,7 +254,11 @@
             {ty:"D",st:{},inh:"SSYG104"},
         ]},
 
-        {ty:"D",st:{mon:4,d:10},ttls:{"he":"צום טבת","en":"Fast of Ṭeveth"},urls:{"en":"https://www.ou.org/holidays/category/asarah-btevet/"}},
+        {ty:"D",st:{mon:4,d:10},ttls:{"he":"צום טבת","en":"Fast of Ṭeveth"},urls:{"en":"https://www.ou.org/holidays/category/asarah-btevet/"},overlappingSubEvts:[
+            {ty:"D",st:{mon:4,d:10},inh:"SSYEM83"},
+            {ty:"D",st:{mon:4,d:10},inh:"SSYT83"},
+            {ty:"D",st:{mon:4,d:10},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ד","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  74"},inh:"*LN*"},
+        ]},
 
         {ty:"D",st:{mon:5,d:1},ttls:{"he":"ראש חודש שבט","en":"Ro’sh Ḥodhesh Shevaṭ"},inh:"*NuMonth*",overlappingSubEvts:[
             {ty:"D",st:{},inh:"SSYG104"},
@@ -1275,9 +1279,6 @@
             {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYEM30"},
             {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYEM30"},
 
-            // Ṣom Ṭeveth
-            {ty:"D",st:{mon:4,d:10},inh:"SSYEM83"},
-
             // Ta‘anith ’Ester and Purim
             {ty:"D",st:{mon:7,d:13,thruD:14},ttls:{"he":"שיר של יום לפי עדות המזרח:  כ״ב","en":"Shir shel Yom (‘Edhoth hamMizraḥ):  22"},inh:"*LN*"},
 
@@ -1298,9 +1299,6 @@
             {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYT30"},
             {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYT30"},
 
-            // Ṣom Ṭeveth
-            {ty:"D",st:{mon:4,d:10},inh:"SSYT83"},
-
             // Ṣom Tammuz
             {ty:"D",st:{mon:11,d:17},inh:"SSYT83"},
         ]},
@@ -1317,9 +1315,6 @@
             {ty:"D",st:{mon:3,d:29,oD:1},inh:"SSYSAY30"},
             {ty:"D",st:{mon:3,d:29,oD:2},inh:"SSYSAY30"},
             {ty:"D",st:{mon:3,d:29,oD:3},inh:"SSYSAY30"},
-
-            //Ṣom Ṭeveth
-            {ty:"D",st:{mon:4,d:10},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ד","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  74"},inh:"*LN*"},
 
             // Ṣom Tammuz
             {ty:"D",st:{mon:11,d:17},ttls:{"he":"שיר של יום לפי סידור עבודת ישראל:  ע״ט","en":"Shir shel Yom (Siddur ‘Avodath Yisra’el):  79"},inh:"*LN*"},
