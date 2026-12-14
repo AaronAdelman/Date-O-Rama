@@ -22,7 +22,7 @@
         {ty:"D",st:{mon:8,wkd:[3],nth:1},ttls:{"bn":"কালচারামা","de":"Culturama","en":"Culturama","es":"Culturama (festival)","mk":"Културама"},urls:{"en":"https://nationaltoday.com/culturama-day/"}},
         {ty:"D",st:{mon:9,d:16},inh:"NHeroesD",fst:{era:1,y:1998},urls:{"en":"https://www.officeholidays.com/holidays/saint-kitts-and-nevis/saint-kitts-and-nevis-national-heroes-day"}},
         {ty:"D",st:{mon:9,d:19},inh:"ID",fst:{era:1,y:1983},urls:{"en":"https://www.officeholidays.com/holidays/saint-kitts-and-nevis/saint-kitts-and-nevis-independence-day"}},
-        {ty:"D",st:{mon:9,d:20,thruD:21,wkd:[2]},inh:"ID (IL)",fst:{era:1,y:1983},urls:{"en":"https://www.officeholidays.com/holidays/saint-kitts-and-nevis/saint-kitts-and-nevis-independence-day"}},
+        {ty:"D",st:{mon:9,d:20,thruD:21,wkd:[2]},inh:"ID(IL)",fst:{era:1,y:1983},urls:{"en":"https://www.officeholidays.com/holidays/saint-kitts-and-nevis/saint-kitts-and-nevis-independence-day"}},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
         {ty:"D",st:{mon:12,d:26},inh:"BoxingD"},
 

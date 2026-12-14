@@ -42,7 +42,7 @@
         {ty:"D",st:{mon:2,d:1},inh:"Meoseumnal"},
         {ty:"D",st:{mon:3,d:3},inh:"Double3rdFestival"},
         {ty:"D",st:{mon:4,d:8},inh:"BuddhasBD",urls:{"en":"https://www.officeholidays.com/holidays/south-korea/buddhas-birthday"}},
-        {ty:"D",st:{mon:4,d:9,wkd:[2]},inh:"BuddhasBD (IL)",urls:{"en":"https://www.officeholidays.com/holidays/south-korea/buddhas-birthday"}},
+        {ty:"D",st:{mon:4,d:9,wkd:[2]},inh:"BuddhasBD(IL)",urls:{"en":"https://www.officeholidays.com/holidays/south-korea/buddhas-birthday"}},
         {ty:"D",st:{mon:5,d:5},inh:"Dano"},
         {ty:"D",st:{mon:6,d:15},inh:"Yudu"},
         {ty:"D",st:{mon:7,d:7},inh:"Chilseok"},

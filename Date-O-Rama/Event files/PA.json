@@ -8,7 +8,7 @@
     urls:{"en":"https://en.wikipedia.org/wiki/Public_holidays_in_Panama"},
     evts:[
         {ty:"D",st:{mon:1,d:1},inh:"NYD"},
-        {ty:"D",st:{mon:1,d:2,wkd:[2]}, urls:{"en":"https://www.officeholidays.com/holidays/panama/international-new-years-day"},inh:"NYD (IL)"},
+        {ty:"D",st:{mon:1,d:2,wkd:[2]}, urls:{"en":"https://www.officeholidays.com/holidays/panama/international-new-years-day"},inh:"NYD(IL)"},
         {ty:"D",st:{mon:1,d:9},inh:"Martyrs’D", urls:{"en":"https://nationaltoday.com/panamas-martyrs-day/"}},
         {ty:"D",st:{misc:"E",oD:-48}, urls:{"en":"https://www.officeholidays.com/holidays/panama/carnival-monday"},inh:"CarnivalMon"},
         {ty:"D",st:{misc:"E",oD:-47}, urls:{"en":"https://www.officeholidays.com/holidays/panama/carnival-tuesday"},inh:"ShroveTue"},
@@ -23,7 +23,7 @@
         {ty:"D",st:{mon:11,d:11,wkd:[2]}, urls:{"en":"https://www.officeholidays.com/holidays/panama/los-santos-uprising-day"},ttls:{"en":"Los Santos Uprising Day (in lieu)"}},
         {ty:"D",st:{mon:11,d:28},inh:"ID",fst:{era:1,y:1821}},
         {inh:"MothersD", ty:"D",st:{mon:12,d:8}, urls:{"en":"https://nationaltoday.com/panama-mothers-day/"},fst:{era:1,y:1930}},
-        {inh:"Mother’sD (IL)", ty:"D",st:{mon:12,d:9,wkd:[2]}, urls:{"en":"https://nationaltoday.com/panama-mothers-day/"},fst:{era:1,y:1930}},
+        {inh:"Mother’sD(IL)", ty:"D",st:{mon:12,d:9,wkd:[2]}, urls:{"en":"https://nationaltoday.com/panama-mothers-day/"},fst:{era:1,y:1930}},
         {ty:"D",st:{mon:12,d:20}, urls:{"en":"https://www.officeholidays.com/holidays/panama/panama-national-mourning-day"},ttls:{"en":"National Mourning Day"}},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
         

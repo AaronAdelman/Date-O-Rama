@@ -25,9 +25,9 @@
         {ty:"D",st:{mon:12,d:13},urls:{"en":"https://nationaltoday.com/malta-republic-day/"},inh:"RepublicD",fst:{era:1,y:1974}},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
         
-        {ty:"D",st:{mon:1,d:2,thruD:5,wkd:[1]},inh:"Epiphany (IL)"},
+        {ty:"D",st:{mon:1,d:2,thruD:5,wkd:[1]},inh:"Epiphany(IL)"},
         {ty:"D",st:{mon:1,d:6},inh:"Epiphany"},
-        {ty:"D",st:{mon:1,d:7,thruD:8,wkd:[1]},inh:"Epiphany (IL)"},
+        {ty:"D",st:{mon:1,d:7,thruD:8,wkd:[1]},inh:"Epiphany(IL)"},
         {ty:"D",st:{mon:1,d:13},ttls:{"en":"Feast of Saint Anthony the Abbot","mt":"San Anton Abbati"}},
         {ty:"D",st:{mon:1,d:25},inh:"StPaulsConversion"},
         
