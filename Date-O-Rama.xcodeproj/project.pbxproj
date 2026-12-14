@@ -283,6 +283,8 @@
 		A56F0D7E25F1634700301969 /* ASAEKEventEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A56F0D7D25F1634700301969 /* ASAEKEventEditView.swift */; };
 		A57083F3254818B200904E7C /* DateFormatterExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57083F2254818B200904E7C /* DateFormatterExtensions.swift */; };
 		A570840825481BB900904E7C /* DateFormatterExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57083F2254818B200904E7C /* DateFormatterExtensions.swift */; };
+		A572419730D02902000E6294 /* Buddhism (derived).json in Resources */ = {isa = PBXBuildFile; fileRef = A572419630D02902000E6294 /* Buddhism (derived).json */; };
+		A572419830D02902000E6294 /* Buddhism (derived).json in Resources */ = {isa = PBXBuildFile; fileRef = A572419630D02902000E6294 /* Buddhism (derived).json */; };
 		A5746303299C23A600896FC7 /* XK.json in Resources */ = {isa = PBXBuildFile; fileRef = A5746302299C23A600896FC7 /* XK.json */; };
 		A5746304299C23A600896FC7 /* XK.json in Resources */ = {isa = PBXBuildFile; fileRef = A5746302299C23A600896FC7 /* XK.json */; };
 		A574648129B3D734008A664D /* Dudeism.json in Resources */ = {isa = PBXBuildFile; fileRef = A574648029B3D734008A664D /* Dudeism.json */; };
@@ -1495,6 +1497,7 @@
 		A56EA58C25EFB40500D46610 /* ASADateSpecification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ASADateSpecification.swift; sourceTree = "<group>"; };
 		A56F0D7D25F1634700301969 /* ASAEKEventEditView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ASAEKEventEditView.swift; sourceTree = "<group>"; };
 		A57083F2254818B200904E7C /* DateFormatterExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatterExtensions.swift; sourceTree = "<group>"; };
+		A572419630D02902000E6294 /* Buddhism (derived).json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Buddhism (derived).json"; sourceTree = "<group>"; };
 		A5746302299C23A600896FC7 /* XK.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = XK.json; sourceTree = "<group>"; };
 		A574648029B3D734008A664D /* Dudeism.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Dudeism.json; sourceTree = "<group>"; };
 		A575913D282BE18400675058 /* IE.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = IE.json; sourceTree = "<group>"; };
@@ -2148,6 +2151,7 @@
 				A51C8577282D64A00081A11B /* Buddhism.json */,
 				A5A72D0E303CC36300C01787 /* Buddhism (Bangla).json */,
 				A5171A5E2899A81600CCA91A /* Buddhism (Chinese).json */,
+				A572419630D02902000E6294 /* Buddhism (derived).json */,
 				A5A72D0B303CBB7A00C01787 /* Buddhism (Vikram Samvat).json */,
 				A5B999B028622B1700072FD5 /* BV.json */,
 				A5EFFF2C285B5B9E00F2205F /* BW.json */,
@@ -3135,6 +3139,7 @@
 				A5DFE88930CBCA0A000F4AB7 /* KR (Dangi).json in Resources */,
 				A5DFE88A30CBCA0A000F4AB7 /* KP (Dangi).json in Resources */,
 				A5E495E528624E22001BF40C /* GA.json in Resources */,
+				A572419830D02902000E6294 /* Buddhism (derived).json in Resources */,
 				A5EF000B285B8EEB00F2205F /* YE (Muslim).json in Resources */,
 				A5759145282BE30700675058 /* DK.json in Resources */,
 				A5D850A3280C9250005247BD /* MU.json in Resources */,
@@ -3651,6 +3656,7 @@
 				A5B999C128622BBA00072FD5 /* CC.json in Resources */,
 				A5D850AE280C95F6005247BD /* ZA.json in Resources */,
 				A5E4960628624F9A001BF40C /* GU.json in Resources */,
+				A572419730D02902000E6294 /* Buddhism (derived).json in Resources */,
 				A5A72D0F303CC36300C01787 /* Buddhism (Bangla).json in Resources */,
 				A5E495FB28624EFE001BF40C /* GM.json in Resources */,
 				A508C7F5283E244E00D96947 /* *Templates.json in Resources */,
