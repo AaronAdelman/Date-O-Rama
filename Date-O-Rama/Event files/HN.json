@@ -12,7 +12,7 @@
         {ty:"D",st:{misc:"E",oD:-6},inh:"HolyMon"},
         {ty:"D",st:{misc:"E",oD:-5},inh:"HolyTue"},
         {ty:"D",st:{misc:"E",oD:-4},inh:"HolyWed"},
-        {ty:"D",st:{misc:"E",oD:-3},inh:"Maundy Thu"},
+        {ty:"D",st:{misc:"E",oD:-3},inh:"MaundyThu"},
         {ty:"D",st:{misc:"E",oD:-2},inh:"GoodFri"},
         {ty:"D",st:{misc:"E",oD:-1},inh:"HolySat"},
         {ty:"D",st:{misc:"E"},inh:"Easter"},
@@ -23,8 +23,8 @@
         {ty:"D",st:{mon:5,wkd:[1],nth:2},inh:"MothersD", urls:{"en":"https://www.officeholidays.com/holidays/honduras/mothers-day"}},
         {ty:"D",st:{mon:9,d:15},inh:"ID",fst:{era:1,y:1821}, urls:{"en":"https://nationaltoday.com/honduras-independence-day/"}},
         {ty:"D",st:{mon:10,d:3},ttls:{"en":"Francisco Morazán’s Day","es":"Día del Soldado"}, urls:{"en":"https://nationaltoday.com/francisco-morazans-day/"},fst:{era:1,y:1792},nts:{"en":"Francisco Morazan’s Birthday\nSoldier’s Day","he":"יום החייל"},inh:"*BD*"},
-        {ty:"D",st:{mon:10,d:5},inh:"Francisco Morazán’sD(IL)",fst:{era:1,y:2022},last:{era:1,y:2024}},
-        {ty:"D",st:{mon:10,d:1,thruD:2,wkd:[5]},inh:"Francisco Morazán’sD(IL)",fst:{era:1,y:2025},last:{era:1,y:2026}},
+        {ty:"D",st:{mon:10,d:5},inh:"Francisco MorazánsD(IL)",fst:{era:1,y:2022},last:{era:1,y:2024}},
+        {ty:"D",st:{mon:10,d:1,thruD:2,wkd:[5]},inh:"Francisco MorazánsD(IL)",fst:{era:1,y:2025},last:{era:1,y:2026}},
         {ty:"nD",st:{mon:10,d:1,thruD:7,wkd:[4],durD:3},ttls:{"en":"Morazánica Week","es":"Semana Morazánica"}, urls:{"en":"https://nationaltoday.com/semana-morazanica-in-honduras/"},fst:{era:1,y:2014}},
         {ty:"D",st:{mon:10,d:12},ttls:{"en":"Discovery of America Day","es":"Día del Descubrimiento de América"}, urls:{"en":"https://nationaltoday.com/honduras-discovery-of-america-day/"},fst:{era:1,y:2015}},
         {ty:"D",st:{era:1,y:2022,mon:10,d:6},inh:"Discovery of AmericaD(IL)"},
@@ -51,7 +51,7 @@
     ],
     tpls:{
         "Discovery of AmericaD(IL)":{ty:"D",st:{era:1,y:2022,mon:10,d:6},ttls:{"en":"Discovery of America Day (in lieu)"}, urls:{"en":"https://www.officeholidays.com/holidays/honduras/discovery-of-america-day"}},
-        "Francisco Morazán’sD(IL)":{ty:"D",st:{mon:10,d:5},ttls:{"en":"Francisco Morazán’s Day (in lieu)"}, urls:{"en":"https://nationaltoday.com/francisco-morazans-day/"},inh:"*BD*"},
+        "Francisco MorazánsD(IL)":{ty:"D",st:{mon:10,d:5},ttls:{"en":"Francisco Morazán’s Day (in lieu)"}, urls:{"en":"https://nationaltoday.com/francisco-morazans-day/"},inh:"*BD*"},
         "ArmyD(IL)":{ty:"D",st:{mon:10,d:21},ttls:{"en":"Army Day (in lieu)"},inh:"ArmyD", urls:{"en":"https://www.officeholidays.com/holidays/honduras/honduran-army-day"},nts:{"en":"National Army Day"}},
         "Pan AmericanD(IL)":{ty:"D",st:{mon:4,d:18},ttls:{"en":"Pan American Day (in lieu)"}, urls:{"en":"https://nationaltoday.com/americas-day/"}},
     }

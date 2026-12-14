@@ -25,6 +25,6 @@
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
         {ty:"D",st:{mon:12,d:26},inh:"StStephen"},
         
-        {ty:"D",st:{mon:9,d:8},inh:"Nativity of Mary"},
+        {ty:"D",st:{mon:9,d:8},inh:"MaryNativity"},
     ]
 }

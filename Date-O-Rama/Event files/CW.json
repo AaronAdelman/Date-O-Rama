@@ -12,7 +12,7 @@
         {ty:"D",st:{misc:"E",oD:-2},inh:"GoodFri"},
         {ty:"D",st:{misc:"E"},inh:"Easter"},
         {ty:"D",st:{misc:"E",oD:1},inh:"EasterMon"},
-        {ty:"D",st:{mon:4,d:27},urls:{"en":"https://www.officeholidays.com/holidays/curacao/netherlands-kings-birthday"},inh:"King’s Birthday"},
+        {ty:"D",st:{mon:4,d:27},urls:{"en":"https://www.officeholidays.com/holidays/curacao/netherlands-kings-birthday"},inh:"KingsBD"},
         {ty:"D",st:{mon:5,d:1},inh:"LaborD"},
         {ty:"D",st:{misc:"E",oD:39},inh:"Ascension"},
         {ty:"D",st:{mon:7,d:2},urls:{"en":"https://nationaltoday.com/national-anthem-and-flag-day-in-curacao/"},inh:"NAnthem&FlagD",fst:{era:1,y:1984}},

@@ -169,7 +169,7 @@
 
         {ttls:{"en":"Feast of Saint Gregory the Great"}, ty:"D",st:{mon:9,d:3}},
 
-        {ty:"D",st:{mon:9,d:8},inh:"Nativity of Mary"},
+        {ty:"D",st:{mon:9,d:8},inh:"MaryNativity"},
 
         {ttls:{"en":"Feast of Saint Peter Claver"}, ty:"D",st:{mon:9,d:9}},
         {ttls:{"en":"Holy Name of the Blessed Virgin Mary"}, ty:"D",st:{mon:9,d:12}},
@@ -225,7 +225,7 @@
         {ttls:{"en":"Feast of Saint Elizabeth of Hungary"}, ty:"D",st:{mon:11,d:17}},
         {ttls:{"en":"Dedication of the Basilicas of Saints Peter and Paul"}, ty:"D",st:{mon:11,d:18}},
         
-        {inh:"Presentation of the Blessed Virgin Mary", ty:"D",st:{mon:11,d:21}},
+        {ty:"D",st:{mon:11,d:21},inh:"PresentationOfMary"},
 
         {inh:"StCecilia", ty:"D",st:{mon:11,d:22}},
         {ttls:{"en":"Feast of Saint Clement I or Saint Columban"}, ty:"D",st:{mon:11,d:23}},
@@ -296,7 +296,7 @@
         {ttls:{"en":"Lent (day 11)"}, ty:"D",st:{misc:"E",oD:-34}},
         {ttls:{"en":"Lent (day 12)"}, ty:"D",st:{misc:"E",oD:-33}},
         {ttls:{"en":"Lent (day 13)"}, ty:"D",st:{misc:"E",oD:-32}},
-        {ty:"D",st:{misc:"E",oD:-31},inh:"Mid-Lent"},
+        {ty:"D",st:{misc:"E",oD:-31},inh:"MidLent"},
         {ttls:{"en":"Lent (day 15)"}, ty:"D",st:{misc:"E",oD:-30}},
         {ttls:{"en":"Lent (day 16)"}, ty:"D",st:{misc:"E",oD:-29}},
         {ttls:{"en":"Oculi"}, ty:"D",st:{misc:"E",oD:-28}},
@@ -324,7 +324,7 @@
         {ty:"D",st:{misc:"E",oD:-6},inh:"HolyMon"},
         {ty:"D",st:{misc:"E",oD:-5},inh:"HolyTue"},
         {ty:"D",st:{misc:"E",oD:-4},inh:"HolyWed"},
-        {ty:"D",st:{misc:"E",oD:-3},inh:"Maundy Thu"},
+        {ty:"D",st:{misc:"E",oD:-3},inh:"MaundyThu"},
         {ty:"D",st:{misc:"E",oD:-2},inh:"GoodFri"},
         {ty:"D",st:{misc:"E",oD:-1},inh:"HolySat"},
         {ty:"D",st:{misc:"E"},inh:"Easter"},

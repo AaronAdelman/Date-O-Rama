@@ -55,7 +55,7 @@
         {ty:"D",st:{mon:5,d:24},ttls:{"es":"Día del Completo"},mog:"🌭",urls:{"en":"https://www.daysoftheyear.com/days/dia-del-completo/"},fst:{era:1,y:2009},nts:{"en":"Created by Dominó"}},
         {ty:"nD",st:{mon:7,d:10},end:{mon:7,d:16},ttls:{"en":"Fiesta de La Tirana","es":"Fiesta de La Tirana"},urls:{"en":"https://www.daysoftheyear.com/days/fiesta-de-la-tirana/"},fst:{era:1,y:1500}},
         {ty:"D",st:{mon:8,d:18},inh:"SolidarityD",urls:{"en":"https://www.daysoftheyear.com/days/solidarity-day-in-chile/"},fst:{era:1,y:1978},nts:{"en":"Created by Cardinal Raúl Silva Henríquez"}},
-        {ty:"D",st:{mon:7,d:9},inh:"Lesbian VisibilityD",fst:{era:1,y:2015}},
+        {ty:"D",st:{mon:7,d:9},inh:"LesbianVisibilityD",fst:{era:1,y:2015}},
         {ty:"D",st:{era:1,y:2021,mon:11,d:21},inh:"ElectionD",urls:{"en":"https://www.officeholidays.com/holidays/chile/chilean-presidential-elections"}},
         {ty:"D",st:{era:1,y:2025,mon:6,d:29},inh:"ElectionD",urls:{"en":"https://www.officeholidays.com/holidays/chile/chilean-presidential-elections"}},
         {ty:"D",st:{era:1,y:2025,mon:11,d:16},inh:"ElectionD",urls:{"en":"https://www.officeholidays.com/holidays/chile/chilean-presidential-elections"}},

@@ -12,7 +12,7 @@
         {ty:"D",st:{misc:"E",oD:-2},inh:"GoodFri"},
         {ty:"D",st:{misc:"E"},inh:"Easter"},
         {ty:"D",st:{misc:"E",oD:1},inh:"EasterMon"},
-        {inh:"King’s Birthday", ty:"D",st:{mon:6,wkd:[7],nth:2},fst:{era:1,y:2022}},
+        {inh:"KingsBD", ty:"D",st:{mon:6,wkd:[7],nth:2},fst:{era:1,y:2022}},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
         {ty:"D",st:{mon:12,d:26},inh:"BoxingD"},
     ]

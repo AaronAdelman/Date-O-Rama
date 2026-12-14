@@ -23,7 +23,7 @@
         {ty:"D",st:{misc:"E",oD:-48},inh:"ShroveMon"},
         {ty:"D",st:{misc:"E",oD:-47},inh:"ShroveTue"},
         {ty:"D",st:{misc:"E",oD:-46},inh:"AshWed"},
-        {ty:"D",st:{misc:"E",oD:-31},inh:"Mid-Lent"},
+        {ty:"D",st:{misc:"E",oD:-31},inh:"MidLent"},
         {ty:"D",st:{misc:"E",oD:-2},inh:"GoodFri"},
 
         {ty:"D",st:{misc:"E",oD:49},inh:"Pentecost"},

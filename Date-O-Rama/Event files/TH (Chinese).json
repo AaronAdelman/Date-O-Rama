@@ -8,7 +8,7 @@
     urls:{"en":"https://en.wikipedia.org/wiki/Public_holidays_in_Thailand","he":"https://he.wikipedia.org/wiki/חגים_ומועדים_בתאילנד"},
     evts:[
         {ty:"nD",st:{mon:1,d:1},end:{mon:1,d:3},inh:"ChineseNY"},
-        {ty:"D",st:{mon:1,d:15},inh:"Lantern Festival"},
+        {ty:"D",st:{mon:1,d:15},inh:"LanternFestival"},
         {ty:"D",st:{mon:5,d:5},ttls:{"en":"Duanwu Festival","th":"วันไหว้ขนมจ้าง"}},
         {ty:"D",st:{mon:7,d:15},inh:"GhostFestival"},
         {ty:"D",st:{mon:8,d:15},inh:"MidAutumnFestival"},

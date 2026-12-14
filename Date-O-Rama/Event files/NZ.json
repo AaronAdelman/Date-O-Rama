@@ -26,7 +26,7 @@
         {ty:"D",st:{mon:4,d:25},inh:"AnzacD",fst:{era:1,y:1916}},
         {ty:"D",st:{mon:4,d:27,wkd:[2]},inh:"AnzacD(IL)",fst:{era:1,y:1916}, urls:{"en":"https://www.officeholidays.com/holidays/new-zealand/new-zealand-anzac-day"}},
         {ty:"D",st:{mon:5,wkd:[1],nth:2},inh:"MothersD"},
-        {ty:"D",st:{mon:6,wkd:[2],nth:1},inh:"King’s Birthday",fst:{era:1,y:2023}, urls:{"en":"https://www.officeholidays.com/holidays/new-zealand/new-zealand-kings-birthday"}},
+        {ty:"D",st:{mon:6,wkd:[2],nth:1},inh:"KingsBD",fst:{era:1,y:2023}, urls:{"en":"https://www.officeholidays.com/holidays/new-zealand/new-zealand-kings-birthday"}},
         {ty:"D",st:{era:1,y:2022,mon:6,d:24},inh:"Matariki"},
         {ty:"D",st:{era:1,y:2023,mon:7,d:14},inh:"Matariki"},
         {ty:"D",st:{era:1,y:2024,mon:6,d:28},inh:"Matariki"},

@@ -89,7 +89,7 @@
         {ty:"D",st:{mon:8,d:22},inh:"NFlagD",urls:{"en":"https://nationaltoday.com/russia-national-flag-day/"}},
         {ty:"D",st:{mon:8,d:22},ttls:{"en":"Russian State Flag Day","ru":"День Государственного флага Российской Федерации"},inh:"FlagD",fst:{era:1,y:1994}},
         {ty:"D",st:{mon:8,d:27},ttls:{"en":"Films and Movies Day","ru":"День российского кино"}},
-        {ty:"D",st:{mon:8,d:29},inh:"Nut Feast of the Savior",mog:"🌰"},
+        {ty:"D",st:{mon:8,d:29},inh:"SaviorNutFeast",mog:"🌰"},
         {ty:"D",st:{mon:8,d:6},ttls:{"en":"Railway Troops Day","ru":"День железнодорожных войск"}},
         {ty:"D",st:{mon:9,d:1},inh:"KnowledgeD",fst:{era:1,y:1984}},
         {ty:"D",st:{mon:9,d:29},ttls:{"en":"Day of Machine-Building Industry Workers","ru":"День машиностроителей"}},
