@@ -4,7 +4,7 @@
     cal:"gre",
     color:{name:"teal"},
     mog:"🌐",
-// TODO:  World Jump Day activity at 11:39:13 GMT, Galactic Tick Day; DC Entertainment event calendar (see Batman, Superman, Harley Quinn); Rotary Club event calendar?  Amnesty International event calendar?, Dr. Jerome Teelucksingh event calendar?, Digital Freedom Foundation event calendar?, In Defense of Animals event calendar?, Winnie the Pooh event calendar?, Hallmark event calendar?, International Fund for Animal Welfare event calendar (3), Lions Club event calendar (2)?, Alley Cat Allies event calendar (2)?, Apple event calendar?, Petfinder event calendar (2)?, Human Society event calendar (3)?
+// TODO:  World Jump Day activity at 11:39:13 GMT, Galactic Tick Day; DC Entertainment event calendar (see Batman, Superman, Harley Quinn); Rotary Club event calendar?  Amnesty International event calendar?, Dr. Jerome Teelucksingh event calendar?, Digital Freedom Foundation event calendar?, In Defense of Animals event calendar?, Hallmark event calendar?, International Fund for Animal Welfare event calendar (3), Lions Club event calendar (2)?, Alley Cat Allies event calendar (2)?, Apple event calendar?, Petfinder event calendar (2)?, Human Society event calendar (3)?
     evts:[
         {ty:"D",st:{dOfY:182},ttls:{"en":"Blink-182 Day"},urls:{"en":"https://www.daysoftheyear.com/days/blink-182-day/"},nts:{"en":"Blink 182 Day\nCreated by Mark Hoppus of Blink-182"},fst:{era:1,y:1990}},
         {ty:"D",st:{dOfY:256},inh:"ProgrammersD",fst:{era:1,y:2002}},
@@ -53,7 +53,6 @@
         {ty:"D",st:{mon:1,d:17},ttls:{"en":"International Mentoring Day"},urls:{"en":"https://www.daysoftheyear.com/days/international-mentoring-day/"},fst:{era:1,y:2016},nts:{"en":"Created by MENTOR"}},
         {ty:"D",st:{mon:1,d:17},ttls:{"en":"International We Are Not Broken Day"},urls:{"en":"https://www.daysoftheyear.com/days/international-we-are-not-broken-day/"},fst:{era:1,y:2019},nts:{"en":"Created by Nichola Cotto of We Are Not Broken (WANB)"}},
         {ty:"D",st:{mon:1,d:18},ttls:{"en":"Maintenance Day"},urls:{"en":"https://www.checkiday.com/7f1efc150d85618404ac16216beab83d/maintenance-day"},fst:{era:1,y:2021}},
-        {ty:"D",st:{mon:1,d:18},ttls:{"en":"National Winnie the Pooh Day","he":"יום פו הדוב הלאומי"},nts:{"en":"Winnie the Pooh Day","he":"יום פו הדוב"},urls:{"en":"https://www.daysoftheyear.com/days/winnie-the-pooh-day/"},fst:{era:1,y:1986},mog:"🧸"},
         {ty:"D",st:{mon:1,d:19},ttls:{"en":"Artist as Outlaw Day"},urls:{"en":"https://www.daysoftheyear.com/days/artist-as-outlaw-day/"},mog:"🖼️"},
         {ty:"D",st:{mon:1,d:19},ttls:{"en":"Good Memory Day"},urls:{"en":"https://www.daysoftheyear.com/days/good-memory-day/"}},
         {ty:"D",st:{mon:1,d:19},ttls:{"en":"Tenderness Toward Existence Day"},urls:{"en":"https://www.daysoftheyear.com/days/tenderness-toward-existence-day/"},fst:{era:1,y:2000},mog:"🦒"},

@@ -128,6 +128,8 @@
 		A51EF5B82DCA2E5F00372212 /* UN Years and Decades.json in Resources */ = {isa = PBXBuildFile; fileRef = A51EF5B62DCA2E5F00372212 /* UN Years and Decades.json */; };
 		A5201CBB2DB57B5B00D5D490 /* Fiction.json in Resources */ = {isa = PBXBuildFile; fileRef = A5201CB82DB5790600D5D490 /* Fiction.json */; };
 		A5201CBC2DB57B5B00D5D490 /* Fiction.json in Resources */ = {isa = PBXBuildFile; fileRef = A5201CB82DB5790600D5D490 /* Fiction.json */; };
+		A521254830D1CA31008191A1 /* Winnie-the-Pooh.json in Resources */ = {isa = PBXBuildFile; fileRef = A521254730D1CA31008191A1 /* Winnie-the-Pooh.json */; };
+		A521254930D1CA31008191A1 /* Winnie-the-Pooh.json in Resources */ = {isa = PBXBuildFile; fileRef = A521254730D1CA31008191A1 /* Winnie-the-Pooh.json */; };
 		A522A2D32E42792B00F8AAEB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A522A2D22E42792B00F8AAEB /* ContentView.swift */; };
 		A522A2D52E439D5B00F8AAEB /* Moon.json in Resources */ = {isa = PBXBuildFile; fileRef = A522A2D42E439D5B00F8AAEB /* Moon.json */; };
 		A522A2D62E439D5B00F8AAEB /* Moon.json in Resources */ = {isa = PBXBuildFile; fileRef = A522A2D42E439D5B00F8AAEB /* Moon.json */; };
@@ -1424,6 +1426,7 @@
 		A51CFB232D46B4FB00B37226 /* Objectivism.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Objectivism.json; sourceTree = "<group>"; };
 		A51EF5B62DCA2E5F00372212 /* UN Years and Decades.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "UN Years and Decades.json"; sourceTree = "<group>"; };
 		A5201CB82DB5790600D5D490 /* Fiction.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Fiction.json; sourceTree = "<group>"; };
+		A521254730D1CA31008191A1 /* Winnie-the-Pooh.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Winnie-the-Pooh.json"; sourceTree = "<group>"; };
 		A522A2D22E42792B00F8AAEB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A522A2D42E439D5B00F8AAEB /* Moon.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = Moon.json; sourceTree = "<group>"; };
 		A522A2D72E439E1500F8AAEB /* Sun.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = Sun.json; sourceTree = "<group>"; };
@@ -2534,6 +2537,7 @@
 				A5BC61452709B11800888611 /* Western Christianity (supplemental).json */,
 				A5FB22D2286390E500B5042B /* WF.json */,
 				A59E1F6830A0DAEA00D30DE4 /* Whirlpool.json */,
+				A521254730D1CA31008191A1 /* Winnie-the-Pooh.json */,
 				A59E1F62309CDF5500D30DE4 /* World Calendar.json */,
 				A5F3B01A28563CB000865CEB /* WS.json */,
 				A540617130A9AEB500FBBFBE /* WSC.json */,
@@ -3339,6 +3343,7 @@
 				A5E4966028625540001BF40C /* PF.json in Resources */,
 				A5B91141268E7C9E0058EA69 /* Time changes.json in Resources */,
 				A5EFFFF7285B89B300F2205F /* PG.json in Resources */,
+				A521254930D1CA31008191A1 /* Winnie-the-Pooh.json in Resources */,
 				A581B88F284E5CB800407D68 /* AD.json in Resources */,
 				A5EFFFD0285B845700F2205F /* SV.json in Resources */,
 				A5F0EAC22C7FA0FD003E1FED /* National Day Calendar®.json in Resources */,
@@ -3954,6 +3959,7 @@
 				A5C77C032433361900CFEE47 /* Assets.xcassets in Resources */,
 				A50DA52428686272008D54AE /* PH (Chinese).json in Resources */,
 				A5E495FF28624EFE001BF40C /* GQ.json in Resources */,
+				A521254830D1CA31008191A1 /* Winnie-the-Pooh.json in Resources */,
 				A5C72A112969EE6600B8442A /* Sikhism.json in Resources */,
 				A5E495F928624EFE001BF40C /* GI.json in Resources */,
 			);

@@ -1,0 +1,24 @@
+{
+    ttls:{"af":"Winnie-die-Pooh","ang":"Winnie se Pu","ar":"ويني-ذا-بوه","ast":"Winnie the Pooh","az":"Vinni-Pux","ban":"Winnie the Pooh","be":"Віня-Пых","be-tarask":"Віня-Пых","bg":"Мечо Пух","br":"Winnie the Pooh","bxr":"Винни-Пух","ca":"Winnie-the-Pooh","ckb":"وینی پوو","cs":"Medvídek Pú","csb":"Miedzwiôdk Pùfôtk","cv":"Винни-Пух","cy":"Winnie-the-Pooh","da":"Peter Plys","de":"Pu der Bär","el":"Γουίνι το Αρκουδάκι","eml":"Winnie the Pooh","en":"Winnie-the-Pooh","eo":"Winnie-la-Pu","es":"Winnie the Pooh","et":"Karupoeg Puhh","eu":"Winnie the Pooh","fa":"وینی پو","fi":"Nalle Puh","fo":"Palli Pumm","fr":"Winnie l’ourson","ga":"Winnie-the-Pooh","gl":"Winnie-the-Pooh","he":"פו הדב","hi":"विनी-द-पूह","hr":"Winnie Pooh","hu":"Micimackó","hy":"Վինի Թուխ","id":"Winnie-the-Pooh","is":"Bangsímon","it":"Winnie the Pooh","ja":"クマのプーさん","ka":"ვინი პუჰი","kk":"Винни-Пух","km":"វីននី-ឌើ-ផូ","ko":"곰돌이 푸","ky":"Винни-Пух","la":"Winnie ille Pu","lb":"Winnie-the-Pooh","lij":"Winnie the Pooh","lt":"Mikė Pūkuotukas","lv":"Vinnijs Pūks","lzh":"小熊維尼","mai":"विनी द पूह","mk":"Вини Пу","mr":"विनी द पूह","ms":"Winnie-the-Pooh","nan":"Winnie-the-Pooh","nb":"Ole Brumm","nl":"Winnie de Poeh","nn":"Ole Brumm","pl":"Kubuś Puchatek","pt":"Ursinho Pooh","ro":"Winnie de Pluș","ru":"Винни-Пух","scn":"Winnie the Pooh","sh":"Winnie Pooh","sl":"Medved Pu","sr":"Вини Пу","su":"Winnie the Pooh","sv":"Nalle Puh","th":"วินนี่-เดอะ-พูห์","tl":"Winnie-the-Pooh","tok":"soweli Wini Pu","tr":"Winnie-the-Pooh","tt":"Винни-Пух","uk":"Вінні-Пух","uz":"Winnie-the-Pooh","vi":"Winnie-the-Pooh","war":"Winnie-the-Pooh","wuu":"小熊维尼","yi":"וויני-דער-פו","yue":"小熊維尼","zh":"小熊維尼"},
+    defLocale:"en",
+    cal:"gre",
+    color:{name:"red"},
+    mog:"🧸",
+    fst:{era:1,y:1986},
+    evts:[
+        {ty:"D",st:{mon:1,d:18},ttls:{"en":"National Winnie the Pooh Day","he":"יום פו הדוב הלאומי"},nts:{"en":"Winnie the Pooh Day","he":"יום פו הדוב"},urls:{"en":"https://www.daysoftheyear.com/days/winnie-the-pooh-day/"},fst:{era:1,y:1986},mog:"🧸"},
+
+        {ty:"D",st:{mon:1,d:2},inh:"EeyoreBD",urls:{"en":"https://characters.fandom.com/wiki/Eeyore_(Winnie_the_Pooh)"},nts:{"en":"There is a dispute on just when is Eeyore’s birthday.  This is the view of a Disney fandom site."}},
+        {ty:"D",st:{mon:3,d:25},ttls:{"en":"Tigger’s Birthday"},urls:{"en":"https://characters.fandom.com/wiki/Tigger_(Winnie_the_Pooh)"},inh:"*BD*",mog:"🐅"},
+        {ty:"D",st:{mon:4,wkd:[7],nth:-1},inh:"EeyoreBD",urls:{"en":"https://www.daysoftheyear.com/days/eeyores-birthday/"},fst:{era:1,y:1963},nts:{"en":"There is a dispute on just when is Eeyore’s birthday.  This is the view of people in Austin, Texas, USA."}},
+        {ty:"D",st:{mon:6,d:25},ttls:{"en":"Kanga’s Birthday"},urls:{"en":"https://characters.fandom.com/wiki/Kanga_(Winnie_the_Pooh)"},inh:"*BD*",mog:"🦘"},
+        {ty:"D",st:{mon:7,d:10},ttls:{"en":"Piglet’s Birthday"},urls:{"en":"https://characters.fandom.com/wiki/Piglet_(Winnie_the_Pooh)"},inh:"*BD*",mog:"🐖"},
+        {ty:"D",st:{mon:7,d:14},ttls:{"en":"Owl’s Birthday"},urls:{"en":"https://characters.fandom.com/wiki/Owl_(Winnie_the_Pooh)"},inh:"*BD*",mog:"🦉"},
+        {ty:"D",st:{mon:9,d:14},ttls:{"en":"Rabbit’s Birthday"},urls:{"en":"https://characters.fandom.com/wiki/Rabbit_(Winnie_the_Pooh)"},inh:"*BD*",mog:"🐇"},
+        {ty:"D",st:{mon:10,d:14},ttls:{"en":"Winnie-the-Pooh’s Birthday"},urls:{"en":"https://characters.fandom.com/wiki/Winnie_the_Pooh"},inh:"*BD*",mog:"🧸"},
+        {ty:"D",st:{mon:12,d:15},ttls:{"en":"Roo’s Birthday"},urls:{"en":"https://characters.fandom.com/wiki/Roo_(Winnie_the_Pooh)"},inh:"*BD*",mog:"🦘"},
+    ],
+    tpls:{
+        "EeyoreBD":{ty:"D",st:{mon:4,wkd:[7],nth:-1},ttls:{"en":"Eeyore’s Birthday"},inh:"*BD*",mog:"🫏"},
+    }
+}
