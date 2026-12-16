@@ -94,8 +94,9 @@
         {ty:"D",st:{mon:4,d:12},ttls:{"en":"Wear a Star Day"},urls:{"en":"https://www.daysoftheyear.com/days/wear-a-star-day/"},fst:{era:1,y:2010},mog:"⭐",nts:{"en":"Created by the [R] Project"}},
         {ty:"nD",st:{mon:6,d:16},end:{mon:6,d:22},inh:"NForgivenessW",fst:{era:1,y:2004},last:{era:1,y:2024}},
         {ty:"nD",st:{mon:6,d:22,thruD:28,wkd:[6],durD:3},inh:"NForgivenessW",fst:{era:1,y:2025}},
-        
-        {ty:"M",st:{mon:7},ttls:{"en":"“Talk to Us”"},urls:{"en":"https://www.daysoftheyear.com/days/talk-to-us/"},nts:{"en":"Created by the Samaritans"},fst:{era:1,y:2016},subEvts:[
+        {ty:"D",st:{mon:12,d:15},ttls:{"en":"The Gift of Nothing Day"},urls:{"en":"https://mutts.com/blogs/news/were-celebrating-the-gift-of-nothing-day?srsltid=AY6E962y6rx9hNSPpxZq-elVBputMo8HK-5waAqbQIXhLpPfXPXHQokM"},fst:{era:1,y:2018},nts:{"en":"Some people think this event is on the first Saturday after Christmas."}},
+
+        {ty:"M",st:{mon:7},ttls:{"en":"“Talk to Us”"},urls:{"en":"https://www.daysoftheyear.com/days/talk-to-us/"},nts:{"en":"Created by the Samaritans (not actual Samaritans)"},fst:{era:1,y:2016},subEvts:[
             {ty:"D",st:{d:24},ttls:{"en":"“Talk to Us” Day"},urls:{"en":"https://www.daysoftheyear.com/days/talk-to-us-day/"},nts:{"en":"Talk to Us"},fst:{era:1,y:2016}},
         ]},
     ],
