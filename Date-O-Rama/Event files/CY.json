@@ -19,7 +19,7 @@
         {ty:"D",st:{mon:5,d:1},inh:"LaborD"},
         {ty:"D",st:{misc:"E",oD:49},inh:"Pentecost"},
         {ty:"D",st:{misc:"E",oD:50},inh:"WhitMon"},
-        {ty:"D",st:{mon:8,d:15},inh:"DormitionOfTheMotherOfGod"},
+        {ty:"D",st:{mon:8,d:15},inh:"GodsMotherDormition"},
         {ty:"D",st:{mon:10,d:1},inh:"ID", urls:{"en":"https://nationaltoday.com/cyprus-independence-day/"},fst:{era:1,y:1979}},
         {ty:"D",st:{mon:10,d:28},inh:"OchiD",fst:{era:1,y:1942}},
         {ty:"D",st:{mon:12,d:24},inh:"XmasE"},

@@ -57,7 +57,7 @@
         {ty:"D",st:{mon:9,d:4},ttls:{"en":"National Customer Day","id":"Hari Pelanggan Nasional"},fst:{era:1,y:2003}},
         {ty:"D",st:{mon:9,d:9},inh:"NSportsD",fst:{era:1,y:1983}},
         {ty:"D",st:{mon:9,d:11},inh:"NRadioD",nts:{"en":"Anniversary of RRI","id":"Hari Ulang Tahun Radio Republik Indonesia"},fst:{era:1,y:1945}},
-        {ty:"D",st:{mon:9,d:17},inh:"Red CrossD",fst:{era:1,y:1945}},
+        {ty:"D",st:{mon:9,d:17},inh:"RedCrossD",fst:{era:1,y:1945}},
         {ty:"D",st:{mon:9,d:17},ttls:{"en":"National Transport Day","id":"Hari Perhubungan Nasional"},fst:{era:1,y:1971},mog:"🚚"},
         {ty:"D",st:{mon:9,d:24},ttls:{"en":"National Agrarian Day","id":"Hari Agraria Nasional"},nts:{"en":"National Peasants' Day","id":"Hari Tani Nasional"},fst:{era:1,y:1960},mog:"👨‍🌾👩‍🌾"},
         {ty:"D",st:{mon:9,d:26},ttls:{"en":"National Statistics Day","he":"יום הסטטיסטיקה הלאומי","id":"Hari Statistik Nasional"},fst:{era:1,y:1971},mog:"🏙"},

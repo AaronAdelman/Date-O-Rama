@@ -43,7 +43,7 @@
         {ty:"D",st:{mon:10,d:25},ttls:{"en":"Day of Customs Workers","ru":"День таможенника"},fst:{era:1,y:1995}},
         {ty:"D",st:{mon:10,d:28},inh:"GrandparentsD"},
         {ty:"D",st:{mon:10,d:29},ttls:{"en":"Day of MVD Security Services","ru":"День вневедомственной охраны"},fst:{era:1,y:1952}},
-        {ty:"D",st:{mon:10,d:30},inh:"RemembranceOfTheVictimsOfPoliticalRepressionsD",fst:{era:1,y:1991}},
+        {ty:"D",st:{mon:10,d:30},inh:"PoliticalRepressionsVictimsRemembranceD",fst:{era:1,y:1991}},
         {ty:"D",st:{mon:10,d:31},ttls:{"en":"Day of the Detention Centers and Prisons Workers","ru":"День работников СИЗО и тюрем"},fst:{era:1,y:2006}},
         {ty:"D",st:{mon:10,wkd:[1],nth:3},inh:"FathersD"},
         {ty:"D",st:{mon:11,d:10},ttls:{"en":"Police and Internal Affairs Servicemen’s Day","ru":"День сотрудника органов внутренних дел Российской Федерации"},inh:"PoliceD"},

@@ -844,7 +844,7 @@
         {ty:"D",st:{mon:2,wkd:[6],nth:1},ttls:{"en":"National Give Kids a Smile Day"},urls:{"en":"https://www.daysoftheyear.com/days/national-give-kids-a-smile-day/"},mog:"😁",inh:"*MedAw*",fst:{era:1,y:2002}},
         {ty:"D",st:{mon:2,wkd:[6],nth:1},ttls:{"en":"National Working Naked Day"},nts:{"en":"National Work Naked Day\nThe name of this observance is not meant literally."},fst:{era:1,y:2010},urls:{"en":"https://www.daysoftheyear.com/days/working-naked-day/"}},
         {ty:"D",st:{mon:2,wkd:[7],nth:-1},ttls:{"en":"Open That Bottle Night"},urls:{"en":"https://www.daysoftheyear.com/days/open-that-bottle-night/"},fst:{era:1,y:2000},mog:"🍾",nts:{"en":"OTBN\nCreated by Dorothy J. Gaiter and John Brecher"}},
-        {ty:"D",st:{mon:2,wkd:[7],nth:1},inh:"Take Your Child to the LibraryD",fst:{era:1,y:2011}},
+        {ty:"D",st:{mon:2,wkd:[7],nth:1},inh:"TakeYourChildToTheLibraryD",fst:{era:1,y:2011}},
         {ty:"D",st:{mon:3,d:1},ttls:{"en":"National Barista Day"},fst:{era:1,y:2019},mog:"🍷🥃🍺",urls:{"en":"https://www.daysoftheyear.com/days/barista-day/"},nts:{"en":"Created by Almond Breeze"}},
         {ty:"D",st:{mon:3,d:1},ttls:{"en":"National Black Women in Jazz and the Arts Day"},urls:{"en":"https://www.daysoftheyear.com/days/national-black-women-in-jazz-and-the-arts-day/"},fst:{era:1,y:2016},nts:{"en":"Created by Black Women in Jazz"}},
         {ty:"D",st:{mon:3,d:1},ttls:{"en":"National Fruit Compote Day"},urls:{"en":"https://www.daysoftheyear.com/days/fruit-compote-day/"},fst:{era:1,y:2022},mog:"🍓"},

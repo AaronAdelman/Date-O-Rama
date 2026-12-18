@@ -719,7 +719,7 @@
         {ty:"M",st:{mon:2},ttls:{"en":"Potato Lovers Month"},urls:{"en":"https://www.daysoftheyear.com/days/potato-lovers-month/"},mog:"🥔",nts:{"en":"Created by Booth Gardner"},fst:{era:1,y:1987}},
         {ty:"M",st:{mon:2},ttls:{"en":"Spay/Neuter Awareness Month"},nts:{"en":"Beat the Heat Month\nThis observance promotes doing to pets things that would generally be considered immoral if done to humans, sometimes under the pretense that this is for the benefit of pets."},fst:{era:1,y:2012}},
         {ty:"M",st:{mon:2},ttls:{"en":"Financial Aid Awareness Month"},urls:{"en":"https://www.nasfaa.org/finaidfeb"},nts:{"en":"Created by Kathy Hochul"},fst:{era:1,y:2025}},
-        {ty:"D",st:{mon:2,d:14},inh:"Race RelationsD",urls:{"en":"https://www.checkiday.com/db2635c9d77390b1240a229f1a2f93b9/race-relations-day"},fst:{era:1,y:2011}},
+        {ty:"D",st:{mon:2,d:14},inh:"RaceRelationsD",urls:{"en":"https://www.checkiday.com/db2635c9d77390b1240a229f1a2f93b9/race-relations-day"},fst:{era:1,y:2011}},
         {ty:"nD",st:{mon:3,d:1},end:{mon:3,d:6},ttls:{"en":"National Aplastic Anemia & MDS Awareness Week"},urls:{"en":"https://www.daysoftheyear.com/days/national-aplastic-anemia-mds-awareness-week/"},inh:"*MedAw*",nts:{"en":"Created by Ronald Reagan"},fst:{era:1,y:1986}},
         {ty:"nD",st:{mon:4,d:2,thruD:8,wkd:[7],durD:9},inh:"NRoboticsW",fst:{era:1,y:2010},last:{era:1,y:2026}},
         {ty:"nD",st:{mon:2,d:2,thruD:8,wkd:[7],durD:9},inh:"NRoboticsW",fst:{era:1,y:2027}},
