@@ -86,7 +86,7 @@
         {ty:"D",st:{mon:2,d:15},ttls:{"ar":"يوم علم كندا الوطني","en":"National Flag of Canada Day","es":"Día de la Bandera Nacional de Canadá","fr":"Jour du drapeau national du Canada","he":"יום הדגל הלאומי של קנדה","hy":"Կանադայի ազգային դրոշի օր","id":"Hari Bendera Nasional Kanada","ms":"Hari Bendera Kebangsaan Kanada","pl":"Narodowy dzień flagi Kanady","ro":"Ziua Drapelului Național al Canadei","uk":"День національного прапора Канади"},urls:{"en":"https://www.daysoftheyear.com/days/national-flag-of-canada-day/"},fst:{era:1,y:1996},inh:"NFlagD",nts:{"en":"Created by Jean Chrétien"}},
         {ty:"D",st:{mon:2,d:23},ttls:{"en":"Jamaican Patty Day"}},
         {ty:"D",st:{mon:2,d:20,thruD:26,wkd:[6]},ttls:{"en":"Yukon Heritage Day","fr":"Journée du Patrimoine du Yukon"},urls:{"en":"https://www.daysoftheyear.com/days/yukon-heritage-day/"},fst:{era:1,y:1976},nts:{"en":"Created by the Yukon Historical and Museums Association"}},
-        {ty:"D",st:{mon:2,wkd:[1],nth:2},inh:"Super Bowl Sun",fst:{era:1,y:1967}},
+        {ty:"D",st:{mon:2,wkd:[1],nth:2},inh:"SuperBowlSun",fst:{era:1,y:1967}},
         {ty:"D",st:{mon:2,wkd:[2],nth:3},inh:"NFamilyD",fst:{era:1,y:1990},urls:{"en":"https://www.daysoftheyear.com/days/national-family-day/"}},
         {ty:"D",st:{mon:2,wkd:[2],nth:3},ttls:{"en":"Islander Day","fr":"Fête des Insulaires"},urls:{"en":"https://www.daysoftheyear.com/days/islander-day/"},fst:{era:1,y:2009},mog:"❄️",nts:{"en":"Created by the Legislature of Prince Edward Island"}},
         {ty:"D",st:{mon:2,wkd:[2],nth:3},ttls:{"en":"Louis Riel Day","fi":"Louis Riel-päivä","fr":"Journée Louis Riel"},urls:{"en":"https://louisrielday.com/"},fst:{era:1,y:2008}},

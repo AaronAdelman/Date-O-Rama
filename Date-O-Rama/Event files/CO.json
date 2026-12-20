@@ -24,7 +24,7 @@
         {ty:"D",st:{misc:"E",oD:60},inh:"CorpusXi"},
         {ty:"D",st:{mon:6,wkd:[1],nth:3},inh:"FathersD"},
         {ty:"D",st:{misc:"E",oD:71},ttls:{"en":"Feast of the Sacred Heart (in lieu)"}},
-        {ty:"D",st:{misc:"E",oD:68},inh:"Sacred Heart"},
+        {ty:"D",st:{misc:"E",oD:68},inh:"SacredHeart"},
         {ty:"D",st:{mon:6,d:29},inh:"StsPeter&Paul",urls:{"en":"https://nationaltoday.com/saint-peter-and-saint-paul-day-chile/"}},
         {ty:"D",st:{mon:6,d:30,thruMon:7,thruD:5,wkd:[2]},inh:"StsPeter&Paul(IL)",urls:{"en":"https://nationaltoday.com/saint-peter-and-saint-paul-day-chile/"}},
         {ty:"D",st:{mon:7,d:20},inh:"ID",fst:{era:1,y:1810},urls:{"en":"https://www.daysoftheyear.com/days/colombias-independence-day/"}},

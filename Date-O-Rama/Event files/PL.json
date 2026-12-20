@@ -70,7 +70,7 @@
         {ty:"D",st:{mon:6,d:14},ttls:{"en":"National Day of Remembrance of Nazi Concentration Camps Victims","pl":"Narodowy Dzień Pamięci Ofiar Nazistowskich Obozów Koncentracyjnych"},fst:{era:1,y:2006}},
         {ty:"D",st:{mon:6,d:28},ttls:{"en":"National Day of Remembrance of Poznań 1956 protests","pl":"Narodowy Dzień Pamięci Poznańskiego Czerwca 1956"},fst:{era:1,y:2006}},
         {ty:"D",st:{mon:7,d:11},ttls:{"en":"National Day of Remembrance of the victims of the Genocide of the Citizens of the Polish Republic committed by Ukrainian Nationalists","pl":"Narodowy Dzień Pamięci Ofiar Ludobójstwa dokonanego przez ukraińskich nacjonalistów na obywatelach II Rzeczypospolitej Polskiej"},fst:{era:1,y:2016}},
-        {ty:"D",st:{mon:8,d:2},inh:"Roma Holocaust MemorialD",fst:{era:1,y:2011}},
+        {ty:"D",st:{mon:8,d:2},inh:"RomaHolocaustMemorialD",fst:{era:1,y:2011}},
         {ty:"D",st:{mon:9,d:17},ttls:{"en":"Sybirak’s Day","pl":"Dzień Sybiraka"},fst:{era:1,y:1998}},
         {ty:"D",st:{mon:9,d:27},ttls:{"en":"Polish Underground State’s Day","pl":"Dzień Podziemnego Państwa Polskiego"},fst:{era:1,y:2013}},
         {ty:"D",st:{mon:10,d:4},ttls:{"en":"Animals’ Day","pl":"Dzień Zwierząt"},fst:{era:1,y:2006}},

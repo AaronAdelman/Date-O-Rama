@@ -64,7 +64,7 @@
         {ttls:{"en":"Feast of Christ the Redeemer","mt":"Kristu Redentur"}, ty:"D",st:{mon:6,d:21}},
         {ttls:{"en":"Feast of Saint Philip"}, ty:"D",st:{mon:6,d:14}},
         {inh:"CorpusXi", ty:"D",st:{mon:6,d:14},locs:{"en":"Għasri"}},
-        {inh:"Sacred Heart", ty:"D",st:{mon:6,d:14},locs:{"en":"Fontana, Gozo"}},
+        {inh:"SacredHeart", ty:"D",st:{mon:6,d:14},locs:{"en":"Fontana, Gozo"}},
         {ttls:{"en":"Feast of Our Lady of Lily","mt":"Il-Madonna tal-Ġilju"}, ty:"D",st:{mon:6,d:21}},
         {ttls:{"en":"Feast of Saint Catherine","mt":"Santa Katarina"}, ty:"D",st:{mon:6,d:21}},
         {inh:"StJohn", ty:"D",st:{mon:6,d:21},locs:{"en":"Xewkija"}},
