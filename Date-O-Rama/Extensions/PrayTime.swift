@@ -61,13 +61,13 @@ enum ASAAdjustingMethodForHigherLatitudes {
 } // enum ASAAdjustingMethodForHigherLatitudes
 
 enum ASAIslamicPrayerTimeEvent {
-    case Fajr
-    case Sunrise
-    case Dhuhr
-    case Asr
-    case Sunset
-    case Maghrib
-    case Isha
+    case fajr
+    case sunrise
+    case dhuhr
+    case asr
+    case sunset
+    case maghrib
+    case isha
 } // enum ASAIslamicPrayerTimeEvent
 
 
@@ -113,10 +113,10 @@ extension Date {
         
         for event in events {
             switch event {
-            case .Sunset, .Maghrib, .Isha:
+            case .sunset, .maghrib, .isha:
                 previousDayEvents.append(event)
                 
-            case .Fajr, .Sunrise, .Dhuhr, .Asr:
+            case .fajr, .sunrise, .dhuhr, .asr:
                 thisDayEvents.append(event)
             } //switch event
         } // for event in events
@@ -129,14 +129,14 @@ extension Date {
         if previousDayEvents.count > 0 {
             let previousDate = self.previousGMTNoon
             previousDayOutput = previousDate.prayerTimesMidnightTransition(latitude: latitude, longitude: longitude, calcMethod: calcMethod, asrJuristic: asrJuristic, dhuhrMinutes: dhuhrMinutes, adjustHighLats: adjustHighLats, events: previousDayEvents)
-            previousDayOutput[.Sunrise] = nil
+            previousDayOutput[.sunrise] = nil
         }
         
         //        debugPrint(#file, #function, previousDayOutput)
         
         if thisDayEvents.count > 0 {
             thisDayOutput = self.prayerTimesMidnightTransition(latitude: latitude, longitude: longitude, calcMethod: calcMethod, asrJuristic: asrJuristic, dhuhrMinutes: dhuhrMinutes, adjustHighLats: adjustHighLats, events: thisDayEvents)
-            thisDayOutput[.Sunset] = nil
+            thisDayOutput[.sunset] = nil
         }
         
         //        debugPrint(#file, #function, thisDayOutput)
@@ -147,24 +147,24 @@ extension Date {
         }  // for (key, value) in previousDayOutput
         
         // Assertions to make sure we have not made any mistakes.
-        if result[.Sunset] != nil && result[.Maghrib] != nil {
-            assert(result[.Sunset]! <= result[.Maghrib]!)
+        if result[.sunset] != nil && result[.maghrib] != nil {
+            assert(result[.sunset]! <= result[.maghrib]!)
         }
-        if result[.Isha] != nil && result[.Maghrib] != nil {
-            assert(result[.Maghrib]! <= result[.Isha]!)
+        if result[.isha] != nil && result[.maghrib] != nil {
+            assert(result[.maghrib]! <= result[.isha]!)
         }
-        if result[.Isha] != nil && result[.Fajr] != nil {
-            assert(result[.Isha]! <= result[.Fajr]!)
+        if result[.isha] != nil && result[.fajr] != nil {
+            assert(result[.isha]! <= result[.fajr]!)
         }
         
-        if result[.Sunrise] != nil && result[.Fajr] != nil {
-            assert(result[.Fajr]! <= result[.Sunrise]!)
+        if result[.sunrise] != nil && result[.fajr] != nil {
+            assert(result[.fajr]! <= result[.sunrise]!)
         }
-        if result[.Sunrise] != nil && result[.Dhuhr] != nil {
-            assert(result[.Sunrise]! <= result[.Dhuhr]!)
+        if result[.sunrise] != nil && result[.dhuhr] != nil {
+            assert(result[.sunrise]! <= result[.dhuhr]!)
         }
-        if result[.Asr] != nil && result[.Dhuhr] != nil {
-            assert(result[.Dhuhr]! <= result[.Asr]!)
+        if result[.asr] != nil && result[.dhuhr] != nil {
+            assert(result[.dhuhr]! <= result[.asr]!)
         }
         
         return result
@@ -387,44 +387,44 @@ func timeDiff(time1:Double, andTime2 time2:Double) -> Double {
 func computeTime(calcMethod: ASACalculationMethod, asrJuristic: ASAJuristicMethodForAsr, JDate: Double, lat: CLLocationDegrees, lng: CLLocationDegrees, event: ASAIslamicPrayerTimeEvent) -> Double! {
     let t: Dictionary<ASAIslamicPrayerTimeEvent, Double> =  //default times
         [
-            .Fajr: 5.0 / 24.0,
-            .Sunrise : 6.0 / 24.0,
-            .Dhuhr : 12.0 / 24.0,
-            .Asr : 13.0 / 24.0,
-            .Sunset : 18.0 / 24.0,
-            .Maghrib : 18.0 / 24.0,
-            .Isha : 18.0 / 24.0
+            .fajr: 5.0 / 24.0,
+            .sunrise : 6.0 / 24.0,
+            .dhuhr : 12.0 / 24.0,
+            .asr : 13.0 / 24.0,
+            .sunset : 18.0 / 24.0,
+            .maghrib : 18.0 / 24.0,
+            .isha : 18.0 / 24.0
         ]
     
     let idk: Double = calcMethod.methodParams.fajrDegrees
     
     switch event {
-    case .Fajr:
-        let Fajr: Double    = computeTime(G: (180 - idk), andTime: t[.Fajr]!, JDate: JDate, lat: lat, lng: lng)
+    case .fajr:
+        let Fajr: Double    = computeTime(G: (180 - idk), andTime: t[.fajr]!, JDate: JDate, lat: lat, lng: lng)
         return Fajr
         
-    case .Sunrise:
-        let Sunrise: Double = computeTime(G: (180 - 0.833), andTime: t[.Sunrise]!, JDate: JDate, lat: lat, lng: lng)
+    case .sunrise:
+        let Sunrise: Double = computeTime(G: (180 - 0.833), andTime: t[.sunrise]!, JDate: JDate, lat: lat, lng: lng)
         return Sunrise
         
-    case .Dhuhr:
-        let Dhuhr: Double   = computeMidDay(t: t[.Dhuhr]!, JDate: JDate)
+    case .dhuhr:
+        let Dhuhr: Double   = computeMidDay(t: t[.dhuhr]!, JDate: JDate)
         return Dhuhr
         
-    case .Asr:
-        let Asr: Double     = computeAsr(step: asrJuristic.value, andTime: t[.Asr]!, JDate: JDate, lat: lat, lng: lng)
+    case .asr:
+        let Asr: Double     = computeAsr(step: asrJuristic.value, andTime: t[.asr]!, JDate: JDate, lat: lat, lng: lng)
         return Asr
         
-    case .Sunset:
-        let Sunset: Double  = computeTime(G: 0.833, andTime: t[.Sunset]!, JDate: JDate, lat: lat, lng: lng)
+    case .sunset:
+        let Sunset: Double  = computeTime(G: 0.833, andTime: t[.sunset]!, JDate: JDate, lat: lat, lng: lng)
         return Sunset
         
-    case .Maghrib:
-        let Maghrib: Double = computeTime(G: calcMethod.methodParams.maghribDegrees, andTime: t[.Maghrib]!, JDate: JDate, lat: lat, lng: lng)
+    case .maghrib:
+        let Maghrib: Double = computeTime(G: calcMethod.methodParams.maghribDegrees, andTime: t[.maghrib]!, JDate: JDate, lat: lat, lng: lng)
         return Maghrib
         
-    case .Isha:
-        let Isha: Double    = computeTime(G: calcMethod.methodParams.ishaDegrees, andTime: t[.Isha]!, JDate: JDate, lat: lat, lng: lng)
+    case .isha:
+        let Isha: Double    = computeTime(G: calcMethod.methodParams.ishaDegrees, andTime: t[.isha]!, JDate: JDate, lat: lat, lng: lng)
         return Isha
         
     } // switch event
@@ -433,20 +433,20 @@ func computeTime(calcMethod: ASACalculationMethod, asrJuristic: ASAJuristicMetho
 func computeDates(calcMethod: ASACalculationMethod, asrJuristic: ASAJuristicMethodForAsr, dhuhrMinutes: Double, adjustHighLats: ASAAdjustingMethodForHigherLatitudes, JDate: Double, lat: CLLocationDegrees, lng: CLLocationDegrees, baseDate: Date, events: Array<ASAIslamicPrayerTimeEvent>) -> Dictionary<ASAIslamicPrayerTimeEvent, Date>! {
     // We need to make sure events that are not requested but needed to compute other events are automagically included.
     var emendedEvents = events
-    if emendedEvents.contains(.Isha) && !emendedEvents.contains(.Maghrib) {
-        emendedEvents.append(.Maghrib)
+    if emendedEvents.contains(.isha) && !emendedEvents.contains(.maghrib) {
+        emendedEvents.append(.maghrib)
     }
-    if emendedEvents.contains(.Maghrib) && !emendedEvents.contains(.Sunset) {
-        emendedEvents.append(.Sunset)
+    if emendedEvents.contains(.maghrib) && !emendedEvents.contains(.sunset) {
+        emendedEvents.append(.sunset)
     }
     
     if adjustHighLats != .none {
-        if !emendedEvents.contains(.Sunrise) {
-            emendedEvents.append(.Sunrise)
+        if !emendedEvents.contains(.sunrise) {
+            emendedEvents.append(.sunrise)
         }
         
-        if !emendedEvents.contains(.Sunset) {
-            emendedEvents.append(.Sunset)
+        if !emendedEvents.contains(.sunset) {
+            emendedEvents.append(.sunset)
         }
     }
     
@@ -477,25 +477,25 @@ func adjustTimes(times: Dictionary<ASAIslamicPrayerTimeEvent, Double>!, calcMeth
         result[i] = time
     }
     
-    if result[.Dhuhr] != nil {
-        Dtime = result[.Dhuhr]! + (dhuhrMinutes / 60.0) //Dhuhr
+    if result[.dhuhr] != nil {
+        Dtime = result[.dhuhr]! + (dhuhrMinutes / 60.0) //Dhuhr
         
-        result[.Dhuhr] = Dtime
+        result[.dhuhr] = Dtime
     }
     
-    if result[.Maghrib] != nil {
+    if result[.maghrib] != nil {
         let maghribFlag: Bool = calcMethod.methodParams.maghribFlag
         
         if maghribFlag == true { // Maghrib
-            Dtime1 = result[.Sunset]! + (calcMethod.methodParams.maghribDegrees / 60.0)
-            result[.Maghrib] = Dtime1
+            Dtime1 = result[.sunset]! + (calcMethod.methodParams.maghribDegrees / 60.0)
+            result[.maghrib] = Dtime1
         }
     }
     
-    if result[.Isha] != nil {
+    if result[.isha] != nil {
         if calcMethod.methodParams.ishaFlag == true { // Isha
-            Dtime2 = result[.Maghrib]! + (calcMethod.methodParams.ishaDegrees / 60.0)
-            result[.Isha] = Dtime2
+            Dtime2 = result[.maghrib]! + (calcMethod.methodParams.ishaDegrees / 60.0)
+            result[.isha] = Dtime2
         }
     }
     
@@ -514,46 +514,46 @@ func adjustTimeDate(time: Double!, baseDate: Date) -> Date! {
 // adjust Fajr, Isha and Maghrib for locations in higher latitudes
 func adjustHighLatTimes(times: Dictionary<ASAIslamicPrayerTimeEvent, Double>, calcMethod: ASACalculationMethod, adjustHighLats: ASAAdjustingMethodForHigherLatitudes) -> Dictionary<ASAIslamicPrayerTimeEvent, Double>! {
     
-    let sunriseTime: Double = times[.Sunrise]!
-    let sunsetTime: Double = times[.Sunset]!
+    let sunriseTime: Double = times[.sunrise]!
+    let sunsetTime: Double = times[.sunset]!
     
     let nightTime:Double = timeDiff(time1: sunsetTime, andTime2:sunriseTime) // sunset to sunrise
     
     var result = times
     
-    if result[.Fajr] != nil {
+    if result[.fajr] != nil {
         // Adjust Fajr
-        let fajrTime: Double = times[.Fajr]!
+        let fajrTime: Double = times[.fajr]!
         let fajrDegrees:Double = calcMethod.methodParams.fajrDegrees
         
         let FajrDiff:Double = nightPortion(angle: fajrDegrees, adjustHighLats: adjustHighLats) * nightTime
         
         if fajrTime.isNaN || (timeDiff(time1: fajrTime, andTime2:sunriseTime) > FajrDiff) {
-            result[.Sunrise] = sunriseTime - FajrDiff
+            result[.sunrise] = sunriseTime - FajrDiff
         }
     }
     
-    if result[.Isha] != nil {
+    if result[.isha] != nil {
         // Adjust Isha
-        let ishaTime: Double = times[.Isha]!
+        let ishaTime: Double = times[.isha]!
         let ishaFlag: Bool = calcMethod.methodParams.ishaFlag
         let ishaDegrees: Double = calcMethod.methodParams.ishaDegrees
         let IshaAngle: Double = (ishaFlag == false) ? ishaDegrees: 18
         let IshaDiff: Double = nightPortion(angle: IshaAngle, adjustHighLats: adjustHighLats) * nightTime
         if ishaTime.isNaN || timeDiff(time1: sunsetTime, andTime2: ishaTime) > IshaDiff {
-            result[.Isha] = sunsetTime + IshaDiff
+            result[.isha] = sunsetTime + IshaDiff
         }
     }
     
-    if result[.Maghrib] != nil {
+    if result[.maghrib] != nil {
         // Adjust Maghrib
-        let maghribTime: Double = times[.Maghrib]!
+        let maghribTime: Double = times[.maghrib]!
         let maghribFlag: Bool = calcMethod.methodParams.maghribFlag
         let maghribDegrees: Double = calcMethod.methodParams.maghribDegrees
         let MaghribAngle: Double = (maghribFlag == false) ? maghribDegrees : 4
         let MaghribDiff: Double = nightPortion(angle: MaghribAngle, adjustHighLats: adjustHighLats) * nightTime
         if maghribTime.isNaN || timeDiff(time1: sunsetTime, andTime2: maghribTime) > MaghribDiff {
-            result[.Maghrib] = sunsetTime + MaghribDiff
+            result[.maghrib] = sunsetTime + MaghribDiff
         }
     }
     

@@ -570,19 +570,19 @@ class ASAEventCalendar {
         var event: ASAIslamicPrayerTimeEvent
         switch tweakedStartDateSpecification.pointEventType {
         case .fajrMWL, .fajrISNA, .fajrEgypt, .fajrJafari, .fajrMakkah, .fajrTehran, .fajrKarachi, .fajrMWLMidnight, .fajrISNAMidnight, .fajrEgyptMidnight, .fajrJafariMidnight, .fajrMakkahMidnight, .fajrTehranMidnight, .fajrKarachiMidnight, .fajrMWLOneSeventh, .fajrISNAOneSeventh, .fajrEgyptOneSeventh, .fajrJafariOneSeventh, .fajrMakkahOneSeventh, .fajrTehranOneSeventh, .fajrKarachiOneSeventh, .fajrMWLAngleBased, .fajrISNAAngleBased, .fajrEgyptAngleBased, .fajrJafariAngleBased, .fajrMakkahAngleBased, .fajrTehranAngleBased, .fajrKarachiAngleBased:
-            event = .Fajr
+            event = .fajr
             
         case .dhuhrMWL, .dhuhrISNA, .dhuhrEgypt, .dhuhrJafari, .dhuhrMakkah, .dhuhrTehran, .dhuhrKarachi, .dhuhrMWLMidnight, .dhuhrISNAMidnight, .dhuhrEgyptMidnight, .dhuhrJafariMidnight, .dhuhrMakkahMidnight, .dhuhrTehranMidnight, .dhuhrKarachiMidnight, .dhuhrMWLOneSeventh, .dhuhrISNAOneSeventh, .dhuhrEgyptOneSeventh, .dhuhrJafariOneSeventh, .dhuhrMakkahOneSeventh, .dhuhrTehranOneSeventh, .dhuhrKarachiOneSeventh, .dhuhrMWLAngleBased, .dhuhrISNAAngleBased, .dhuhrEgyptAngleBased, .dhuhrJafariAngleBased, .dhuhrMakkahAngleBased, .dhuhrTehranAngleBased, .dhuhrKarachiAngleBased:
-            event = .Dhuhr
+            event = .dhuhr
             
         case .asrHanafiMWL, .asrShafiiMWL, .asrHanafiISNA, .asrShafiiISNA, .asrHanafiEgypt, .asrShafiiEgypt, .asrHanafiJafari, .asrHanafiMakkah, .asrHanafiTehran, .asrShafiiJafari, .asrShafiiMakkah, .asrShafiiTehran, .asrHanafiKarachi, .asrShafiiKarachi, .asrHanafiMWLMidnight, .asrShafiiMWLMidnight, .asrHanafiISNAMidnight, .asrShafiiISNAMidnight, .asrHanafiEgyptMidnight, .asrShafiiEgyptMidnight, .asrHanafiJafariMidnight, .asrHanafiMakkahMidnight, .asrHanafiTehranMidnight, .asrShafiiJafariMidnight, .asrShafiiMakkahMidnight, .asrShafiiTehranMidnight, .asrHanafiKarachiMidnight, .asrShafiiKarachiMidnight, .asrHanafiMWLOneSeventh, .asrShafiiMWLOneSeventh, .asrHanafiISNAOneSeventh, .asrShafiiISNAOneSeventh, .asrHanafiEgyptOneSeventh, .asrShafiiEgyptOneSeventh, .asrHanafiJafariOneSeventh, .asrHanafiMakkahOneSeventh, .asrHanafiTehranOneSeventh, .asrShafiiJafariOneSeventh, .asrShafiiMakkahOneSeventh, .asrShafiiTehranOneSeventh, .asrHanafiKarachiOneSeventh, .asrShafiiKarachiOneSeventh, .asrHanafiMWLAngleBased, .asrShafiiMWLAngleBased, .asrHanafiISNAAngleBased, .asrShafiiISNAAngleBased, .asrHanafiEgyptAngleBased, .asrShafiiEgyptAngleBased, .asrHanafiJafariAngleBased, .asrHanafiMakkahAngleBased, .asrHanafiTehranAngleBased, .asrShafiiJafariAngleBased, .asrShafiiMakkahAngleBased, .asrShafiiTehranAngleBased, .asrHanafiKarachiAngleBased, .asrShafiiKarachiAngleBased:
-            event = .Asr
+            event = .asr
             
         case .maghribMWL, .maghribISNA, .maghribEgypt, .maghribJafari, .maghribMakkah, .maghribTehran, .maghribKarachi, .maghribMWLMidnight, .maghribISNAMidnight, .maghribEgyptMidnight, .maghribJafariMidnight, .maghribMakkahMidnight, .maghribTehranMidnight, .maghribKarachiMidnight, .maghribMWLOneSeventh, .maghribISNAOneSeventh, .maghribEgyptOneSeventh, .maghribJafariOneSeventh, .maghribMakkahOneSeventh, .maghribTehranOneSeventh, .maghribKarachiOneSeventh, .maghribMWLAngleBased, .maghribISNAAngleBased, .maghribEgyptAngleBased, .maghribJafariAngleBased, .maghribMakkahAngleBased, .maghribTehranAngleBased, .maghribKarachiAngleBased:
-            event = .Maghrib
+            event = .maghrib
             
         case .ishaMWL, .ishaISNA, .ishaEgypt, .ishaJafari, .ishaMakkah, .ishaTehran, .ishaKarachi, .ishaMWLMidnight, .ishaISNAMidnight, .ishaEgyptMidnight, .ishaJafariMidnight, .ishaMakkahMidnight, .ishaTehranMidnight, .ishaKarachiMidnight, .ishaMWLOneSeventh, .ishaISNAOneSeventh, .ishaEgyptOneSeventh, .ishaJafariOneSeventh, .ishaMakkahOneSeventh, .ishaTehranOneSeventh, .ishaKarachiOneSeventh, .ishaMWLAngleBased, .ishaISNAAngleBased, .ishaEgyptAngleBased, .ishaJafariAngleBased, .ishaMakkahAngleBased, .ishaTehranAngleBased, .ishaKarachiAngleBased:
-            event = .Isha
+            event = .isha
             
         default:
             return MATCH_FAILURE
