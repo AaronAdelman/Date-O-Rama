@@ -3,7 +3,7 @@
 // Costa Rica
     defLocale:"en",
     cal:"gre",
-    color:{r:0.00,g:0.13,b:0.36},
+    color:{name:"indigo"},
     fst:{era:1,y:1821},
     urls:{"en":"https://en.wikipedia.org/wiki/Public_holidays_in_Costa_Rica"},
     evts:[
@@ -23,10 +23,12 @@
         {ty:"D",st:{mon:9,wkd:[1],nth:1},ttls:{"en":"Day of the Black Person and Afro-Costa Rican Culture (in lieu)"},urls:{"en":"https://www.officeholidays.com/holidays/costa-rica/day-of-the-black-person-and-afro-costa-rican-culture"},fst:{era:1,y:2022}},
         {ty:"D",st:{mon:9,d:15},inh:"ID",fst:{era:1,y:1821},urls:{"en":"https://nationaltoday.com/costa-rica-independence-day/"}},
         {ty:"D",st:{mon:12,d:1},ttls:{"en":"Army Abolition Day","es":"Día de la Abolición del Ejército"},fst:{era:1,y:1948},urls:{"en":"https://www.officeholidays.com/holidays/costa-rica/army-abolition-day"}},
+        {ty:"nD",st:{era:1,y:2026,mon:12,d:22,durD:3},inh:"XmasHol"},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
+        {ty:"nD",st:{era:1,y:2026,mon:12,d:28,durD:4},inh:"XmasHol"},
 
         {ty:"D",st:{mon:8,d:24},ttls:{"en":"National Parks Day","he":"יום הפארקים הלאומיים","es":"Día de los Parques Nacionales"},fst:{era:1,y:1986}},
-        {inh:"ChildrensD", ty:"D",st:{mon:9,d:9}},
+        {ty:"D",st:{mon:9,d:9},inh:"ChildrensD"},
         {ty:"D",st:{mon:6,wkd:[1],nth:3},inh:"FathersD"},
         {ty:"D",st:{mon:7,d:20},inh:"EngineersD"},
         {ty:"D",st:{mon:9,wkd:[6],nth:2},inh:"NCoffeeD"},
