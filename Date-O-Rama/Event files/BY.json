@@ -34,7 +34,7 @@
         {ty:"D",st:{mon:10,d:14},inh:"MothersD",fst:{era:1,y:1996}},
         {ty:"D",st:{mon:6,d:1},inh:"ChildrensD"},
         {ty:"D",st:{mon:8,wkd:[1],nth:3},inh:"AirForceD"},
-        {ty:"D",st:{mon:7,d:28},inh:"BaptismDOfKyivanRus"},
+        {ty:"D",st:{mon:7,d:28},inh:"KyivanRusBaptismD"},
         {ty:"D",st:{mon:5,d:28},inh:"BorderGuardsD",fst:{era:1,y:1919}},
         {ty:"D",st:{mon:6,d:22},inh:"Remembrance&SorrowD",fst:{era:1,y:1996}},
         {ty:"D",st:{mon:8,d:2},inh:"ParatroopersD"},

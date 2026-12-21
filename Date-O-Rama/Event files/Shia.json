@@ -110,8 +110,8 @@
         {ttls:{"en":"Remembrance:  Martyrdom of Maytham al-Tammar, 60 AH"}, ty:"D",st:{mon:12,d:27},inh:"*Remembrance*"},
 
         {ty:"pt",st:{ptTy:"IshaJafari"},inh:"Isha"},
-        {ty:"pt",st:{ptTy:"AsrShafiiJafari"},inh:"Asr (Shafii)"},
-        {ty:"pt",st:{ptTy:"AsrHanafiJafari"},inh:"Asr (Hanafi)"},
+        {ty:"pt",st:{ptTy:"AsrShafiiJafari"},inh:"AsrShafii"},
+        {ty:"pt",st:{ptTy:"AsrHanafiJafari"},inh:"AsrHanafi"},
 
         {ty:"pt",st:{ptTy:"MaghribJafari"},ttls:{"en":"Maghrib (Ithna Ashari)"}},
         {ty:"pt",st:{ptTy:"FajrJafari"},ttls:{"en":"Fajr (Ithna Ashari)"}},

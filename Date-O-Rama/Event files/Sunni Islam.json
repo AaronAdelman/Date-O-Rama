@@ -7,8 +7,8 @@
         {ty:"D",st:{mon:3,d:12},inh:"Mawlid"},
         {ty:"D",st:{mon:9,d:29},inh:"LaylatAlQadr"},
 
-        {ty:"pt",st:{ptTy:"AsrShafiiKarachi",inh:"Asr (Shafii)"}},
-        {ty:"pt",st:{ptTy:"AsrHanafiKarachi",inh:"Asr (Hanafi)"}},
+        {ty:"pt",st:{ptTy:"AsrShafiiKarachi",inh:"AsrShafii"}},
+        {ty:"pt",st:{ptTy:"AsrHanafiKarachi",inh:"AsrHanafi"}},
 
         {ty:"pt",st:{ptTy:"IshaEgypt"},ttls:{"en":"Isha (Egyptian General Authority of Survey)"}},
         {ty:"pt",st:{ptTy:"FajrEgypt"},ttls:{"en":"Fajr (Egyptian General Authority of Survey)"}},
