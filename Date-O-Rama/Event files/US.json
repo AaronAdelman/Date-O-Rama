@@ -259,7 +259,7 @@
         {ty:"W",st:{mon:5,fullWk:3},ttls:{"en":"EMS Week"},nts:{"en":"National EMS Week\nEMS Appreciation Week\nCreated by Gerald Ford"},urls:{"en":"https://emsweek.org/"},fst:{era:1,y:1974},mog:"🛡"},
         {ty:"D",st:{mon:3,d:17,thruD:23,wkd:[7]},ttls:{"en":"National Corndog Day","vi":"Ngày Corndog Quốc gia"},urls:{"en":"https://www.daysoftheyear.com/days/corn-dog-day/"},fst:{era:1,y:1992},nts:{"en":"National Corn Dog Day\nCreated by Corvallis, Oregon"}},
         {ty:"D",st:{mon:3,d:21},ttls:{"en":"National Single Parent Day","he":"יום ההורים היחידנים הלאומי"},nts:{"en":"National Single Parents Day\nCreated by Ronald Reagan"},urls:{"en":"https://www.daysoftheyear.com/days/single-parents-day/"},fst:{era:1,y:1984}},
-        {ty:"D",st:{mon:3,d:2},ttls:{"en":"National Read Across America Day"},nts:{"en":"Read Across America Day\nCreated by the National Education Association (NEA)"},urls:{"en":"https://www.daysoftheyear.com/days/read-across-america-day/"},fst:{era:1,y:1998},mog:"📖"},
+        {ty:"D",st:{mon:3,d:2},inh:"NReadAcrossAmericaD",fst:{era:1,y:1998}},
         {ty:"D",st:{mon:3,d:21},ttls:{"en":"Rosie the Riveter Day"},nts:{"en":"National Rosie the Riveter Day\nCreated by the US Congress"},urls:{"en":"https://www.daysoftheyear.com/days/rosie-the-riveter-day/"},fst:{era:1,y:2017}},
         {ty:"D",st:{mon:3,d:21},ttls:{"en":"National Renewable Energy Day"},urls:{"en":"https://www.daysoftheyear.com/days/national-renewable-energy-day/"},fst:{era:1,y:2004},nts:{"en":"Created by the US Congress"}},
         {ty:"D",st:{mon:3,d:22},ttls:{"en":"International Day of the Seal"},nts:{"en":"International Seal Day\nCreated by the US Congress"},urls:{"en":"https://www.daysoftheyear.com/days/international-day-of-the-seal/"},fst:{era:1,y:1982},mog:"🦭"},
@@ -740,7 +740,7 @@
         {ty:"D",st:{mon:11,d:19},ttls:{"en":"Rocky and Bullwinkle Day"},mog:"🫎🐿️",urls:{"en":"https://wehotimes.com/west-hollywood-acknowledges-national-rocky-and-bullwinkle-day/"},fst:{era:1,y:2022}},
 
         {ty:"nD",st:{mon:11,d:12,thruD:18,wkd:[1],durD:7},ttls:{"en":"American Education Week"},urls:{"en":"https://www.daysoftheyear.com/days/american-education-week/"},fst:{era:1,y:1921},subEvts:[
-            {ty:"D",st:{mon:11,wkd:[4],nth:3},ttls:{"en":"National Educational Support Professionals Day"},urls:{"en":"https://www.daysoftheyear.com/days/education-support-professionals-day/"},nts:{"en":"E.S.P.s Day\nEducation Support Professionals Day\nNational ESP Day\nNational Education Support Professionals Day\nCreated by the National Education Association"},fst:{era:1,y:1987}},
+            {ty:"D",st:{mon:11,wkd:[4],nth:3},inh:"NEdSupportProfessionalsD",fst:{era:1,y:1987}},
         ]},
 
         {ty:"M",st:{mon:11},ttls:{"en":"National Family Literacy Month"},urls:{"en":"https://familieslearning.org/blog/november-is-national-family-literacy-month/"},mog:"📖",fst:{era:1,y:1994},nts:{"en":"Created by the National Center for Families Learning (NCFL)"},subEvts:[

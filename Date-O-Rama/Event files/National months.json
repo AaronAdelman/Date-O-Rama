@@ -190,7 +190,6 @@
         {ty:"M",st:{mon:3},ttls:{"en":"National Flour Month"},urls:{"en":"https://www.daysoftheyear.com/days/national-flour-month/"}},
         {ty:"M",st:{mon:3},ttls:{"en":"National Kidney Month"},urls:{"en":"https://www.kidney.org/national-kidney-month"},inh:"*MedAw*",nts:{"en":"Created by the National Kidney Foundation"}},
        {ty:"M",st:{mon:3},ttls:{"en":"National Ladder Safety Month"},urls:{"en":"https://www.daysoftheyear.com/days/veggie-month/"},nts:{"en":"Created by the American Ladder Institute (ALI)"},fst:{era:1,y:2017}},
-        {ty:"M",st:{mon:3},ttls:{"en":"National March Into Literacy Month"},urls:{"en":"https://www.daysoftheyear.com/days/national-march-into-literacy-month/"},nts:{"en":"Created by the National Education Association"},fst:{era:1,y:1994}},
         {ty:"M",st:{mon:3},ttls:{"en":"National Music In Our Schools Month®"},urls:{"en":"https://nafme.org/advocacy/music-in-our-schools-month/"},fst:{era:1,y:1973},mog:"🎸🪈🎷",nts:{"en":"MIOSM®\nCreated by the National Association for Music Education (NAfME)"}},
         {ty:"M",st:{mon:3},ttls:{"en":"National Noodle Month"},urls:{"en":"https://www.daysoftheyear.com/days/national-noodle-month/"},mog:"🍝",nts:{"en":"Created by the National Pasta Association (NPA)"},fst:{era:1,y:2000}},
         {ty:"M",st:{mon:3},ttls:{"en":"National Optimism Month"},urls:{"en":"https://www.daysoftheyear.com/days/national-optimism-month/"},fst:{era:1,y:2016}},

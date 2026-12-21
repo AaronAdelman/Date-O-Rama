@@ -140,6 +140,8 @@
 		A523A3EF25A72000007CB54B /* ASACheckmarkCircleSymbol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A523A3EE25A72000007CB54B /* ASACheckmarkCircleSymbol.swift */; };
 		A523A3F025A72000007CB54B /* ASACheckmarkCircleSymbol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A523A3EE25A72000007CB54B /* ASACheckmarkCircleSymbol.swift */; };
 		A523A40425A72889007CB54B /* ASAWatchEventsList.swift in Sources */ = {isa = PBXBuildFile; fileRef = A523A40325A72889007CB54B /* ASAWatchEventsList.swift */; };
+		A5276B8730D8F37200F19DBD /* NEA.json in Resources */ = {isa = PBXBuildFile; fileRef = A5276B8630D8F37200F19DBD /* NEA.json */; };
+		A5276B8830D8F37200F19DBD /* NEA.json in Resources */ = {isa = PBXBuildFile; fileRef = A5276B8630D8F37200F19DBD /* NEA.json */; };
 		A5278B1E290FE06700834674 /* BY (Julian).json in Resources */ = {isa = PBXBuildFile; fileRef = A5278B1D290FE06700834674 /* BY (Julian).json */; };
 		A5278B1F290FE06700834674 /* BY (Julian).json in Resources */ = {isa = PBXBuildFile; fileRef = A5278B1D290FE06700834674 /* BY (Julian).json */; };
 		A529D3522A151404004D8799 /* Wellcat.json in Resources */ = {isa = PBXBuildFile; fileRef = A529D3512A151404004D8799 /* Wellcat.json */; };
@@ -1434,6 +1436,7 @@
 		A523A3CB25A7090A007CB54B /* ASACheckmarkSymbol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ASACheckmarkSymbol.swift; sourceTree = "<group>"; };
 		A523A3EE25A72000007CB54B /* ASACheckmarkCircleSymbol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ASACheckmarkCircleSymbol.swift; sourceTree = "<group>"; };
 		A523A40325A72889007CB54B /* ASAWatchEventsList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ASAWatchEventsList.swift; sourceTree = "<group>"; };
+		A5276B8630D8F37200F19DBD /* NEA.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = NEA.json; sourceTree = "<group>"; };
 		A5278B1D290FE06700834674 /* BY (Julian).json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "BY (Julian).json"; sourceTree = "<group>"; };
 		A529D3512A151404004D8799 /* Wellcat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Wellcat.json; sourceTree = "<group>"; };
 		A52A2386279D8DFC00540D8D /* ASAFrenchRepublicanCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ASAFrenchRepublicanCalendar.swift; sourceTree = "<group>"; };
@@ -2383,6 +2386,7 @@
 				A5E4964F28625479001BF40C /* NC.json */,
 				A5B1A7432EB7BEED00FF26BE /* NCA.json */,
 				A5D850B3280C9823005247BD /* NE.json */,
+				A5276B8630D8F37200F19DBD /* NEA.json */,
 				A5F43E232785D7DE00FCDB88 /* Neopaganism.json */,
 				A5E49652286254AC001BF40C /* NF.json */,
 				A5EFFF8D285B7D4600F2205F /* NG.json */,
@@ -3306,6 +3310,7 @@
 				A5746304299C23A600896FC7 /* XK.json in Resources */,
 				A5EFFFCD285B81BD00F2205F /* VN.json in Resources */,
 				A5EFFFBD285B811A00F2205F /* TR.json in Resources */,
+				A5276B8830D8F37200F19DBD /* NEA.json in Resources */,
 				A5E4960028624EFE001BF40C /* GQ.json in Resources */,
 				A5FB22B628638E9200B5042B /* TC.json in Resources */,
 				A5BF2C473032CB9500C0648B /* Jainism.json in Resources */,
@@ -3615,6 +3620,7 @@
 				A5C141F83080966C000E7B30 /* ALA.json in Resources */,
 				A5E4960828624F9A001BF40C /* GW.json in Resources */,
 				A5EFFFDC285B855E00F2205F /* AE.json in Resources */,
+				A5276B8730D8F37200F19DBD /* NEA.json in Resources */,
 				A5EFFF42285B5CE800F2205F /* CR.json in Resources */,
 				A5AD8B282F390142008160FF /* Adrienne Sioux Koopersmith.json in Resources */,
 				A5A1D1DC2A65A90D00DE345A /* Judaism (yohrtsayts).json in Resources */,

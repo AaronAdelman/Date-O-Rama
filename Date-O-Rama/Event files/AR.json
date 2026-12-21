@@ -23,8 +23,8 @@
         {ty:"D",st:{mon:5,d:1},inh:"LaborD"},
         {ty:"D",st:{mon:5,d:25},ttls:{"en":"May Revolution Day","es":"Día de la Revolución de Mayo"},urls:{"en":"https://nationaltoday.com/may-revolution-day/"},nts:{"en":"May Day Revolution"}},
         {ty:"D",st:{mon:5,d:26,wkd:[6]},ttls:{"en":"May Day Revolution (bridge day)"},urls:{"en":"https://www.officeholidays.com/holidays/argentina/may-day-revolution"}},
-        {ty:"D",st:{mon:6,d:17},inh:"CommemorationOfGenDonMartínMiguelDeGuemes",fst:{era:1,y:1900}},
-        {ty:"D",st:{mon:6,d:15,thruD:16,wkd:[2]},ttls:{"en":"Commemoration of General Don Martín Miguel de Güemes (in lieu)"},inh:"CommemorationOfGenDonMartínMiguelDeGuemes",fst:{era:1,y:1900},nts:{"en":"Martin Miguel de Guemes Day (in lieu)"}},
+        {ty:"D",st:{mon:6,d:17},inh:"GenDonMartínMiguelDeGuemesCommemoration",fst:{era:1,y:1900}},
+        {ty:"D",st:{mon:6,d:15,thruD:16,wkd:[2]},ttls:{"en":"Commemoration of General Don Martín Miguel de Güemes (in lieu)"},inh:"GenDonMartínMiguelDeGuemesCommemoration",fst:{era:1,y:1900},nts:{"en":"Martin Miguel de Guemes Day (in lieu)"}},
         {ty:"D",st:{mon:6,wkd:[1],nth:3},inh:"FathersD"},
         {ty:"D",st:{mon:6,d:19,wkd:[2]},ttls:{"en":"Flag Day (bridge day)"},urls:{"en":"https://www.officeholidays.com/holidays/argentina/national-flag-day"}},
         {ty:"D",st:{mon:6,d:20},inh:"FlagD",urls:{"en":"https://www.daysoftheyear.com/days/flag-day-in-argentina/"},fst:{era:1,y:2011}},
@@ -83,7 +83,7 @@
   ],
     tpls:{
         "RespectForCulturalDiversityD(IL)":{ty:"D",st:{mon:10,d:7,wkd:[6]},ttls:{"en":"Day of Respect for Cultural Diversity (in lieu)"},urls:{"en":"https://nationaltoday.com/day-of-respect-for-cultural-diversity/"}},
-        "CommemorationOfGenDonMartínMiguelDeGuemes":{ty:"D",st:{mon:6,d:17},ttls:{"en":"Commemoration of General Don Martín Miguel de Güemes","es":"Paso a la Inmortalidad del General Martín Miguel de Güemes"},urls:{"en":"https://nationaltoday.com/commemoration-of-general-don-martin-miguel-de-guemes/"},inh:"*DA*",nts:{"en":"Martin Miguel de Guemes Day"}},
+        "GenDonMartínMiguelDeGuemesCommemoration":{ty:"D",st:{mon:6,d:17},ttls:{"en":"Commemoration of General Don Martín Miguel de Güemes","es":"Paso a la Inmortalidad del General Martín Miguel de Güemes"},urls:{"en":"https://nationaltoday.com/commemoration-of-general-don-martin-miguel-de-guemes/"},inh:"*DA*",nts:{"en":"Martin Miguel de Guemes Day"}},
         "NSovereigntyD(IL)":{ty:"D",st:{era:1,y:2023,mon:11,d:18},ttls:{"en":"National Sovereignty Day (in lieu)"},urls:{"en":"https://nationaltoday.com/national-sovereignty-day/"},nts:{"en":"Day of National Sovereignty (in lieu)"}},
 
     }
