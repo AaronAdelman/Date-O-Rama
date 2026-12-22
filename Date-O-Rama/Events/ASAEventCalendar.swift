@@ -654,6 +654,30 @@ class ASAEventCalendar {
                 
         let NO_MATCH: (matches: Bool, startDateSpecification: ASADateSpecification?, endDateSpecification: ASADateSpecification?) = (false, nil, nil)
         
+        // A recurring event whose end month precedes its start month spans a year boundary.
+        var startDateSpecification = startDateSpecification
+        var endDateSpecification = endDateSpecification
+        let boundaryStartMonth = startDateSpecification.month ?? -1
+        let boundaryEndMonth = endDateSpecification?.month ?? boundaryStartMonth
+        let crossesYearBoundary = boundaryEndMonth < boundaryStartMonth
+
+        if crossesYearBoundary {
+            let componentsMonth = components.month ?? 0
+            if boundaryStartMonth <= componentsMonth {
+                startDateSpecification.era = components.era
+                startDateSpecification.year = components.year
+                endDateSpecification?.era = components.era
+                endDateSpecification?.year = components.year.map { $0 + 1 }
+            } else if componentsMonth <= boundaryEndMonth {
+                startDateSpecification.era = components.era
+                startDateSpecification.year = components.year.map { $0 - 1 }
+                endDateSpecification?.era = components.era
+                endDateSpecification?.year = components.year
+            } else {
+                return NO_MATCH
+            }
+        }
+
         // Elimination based on era and year
         let dateEY: Array<Int?>      = components.EY
         let startDateEY: Array<Int?> = startDateSpecification.EY
@@ -671,7 +695,11 @@ class ASAEventCalendar {
         let endThroughMonth   = endDateSpecification?.throughMonth
 
         let componentsMonth = components.month ?? 0
-        if componentsMonth < startMonth || (endThroughMonth ?? endMonth ?? 1000000) < componentsMonth {
+        if crossesYearBoundary {
+            if componentsMonth < startMonth && componentsMonth > (endThroughMonth ?? boundaryEndMonth) {
+                return NO_MATCH
+            }
+        } else if componentsMonth < startMonth || (endThroughMonth ?? endMonth ?? 1000000) < componentsMonth {
             return NO_MATCH
         }
         
