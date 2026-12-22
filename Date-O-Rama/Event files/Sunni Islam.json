@@ -7,22 +7,13 @@
         {ty:"D",st:{mon:3,d:12},inh:"Mawlid"},
         {ty:"D",st:{mon:9,d:29},inh:"LaylatAlQadr"},
 
-        {ty:"pt",st:{ptTy:"AsrShafiiKarachi",inh:"AsrShafii"}},
-        {ty:"pt",st:{ptTy:"AsrHanafiKarachi",inh:"AsrHanafi"}},
-
         {ty:"pt",st:{ptTy:"IshaEgypt"},ttls:{"en":"Isha (Egyptian General Authority of Survey)"}},
         {ty:"pt",st:{ptTy:"FajrEgypt"},ttls:{"en":"Fajr (Egyptian General Authority of Survey)"}},
-
         {ty:"pt",st:{ptTy:"IshaKarachi"},nts:{"en":"Isha (University of Islamic Sciences, Karachi)"}},
         {ty:"pt",st:{ptTy:"FajrKarachi"},nts:{"en":"Fajr (University of Islamic Sciences, Karachi)"}},
-
         {ty:"pt",st:{ptTy:"IshaMWL"},ttls:{"en":"Isha (Muslim World League)"}},
         {ty:"pt",st:{ptTy:"FajrMWL"},ttls:{"en":"Fajr (Muslim World League)","ar":"صلاة الفجر‎ (رابطة العالم الاسلامي‎)","he":"פג׳ר (Muslim World League)"}},
-
         {ty:"pt",st:{ptTy:"IshaMakkah"},ttls:{"en":"Isha (Umm al-Qura, Makkah)"}},
         {ty:"pt",st:{ptTy:"FajrMakkah"},ttls:{"en":"Fajr (Umm al-Qura, Makkah)"}},
-        {ty:"pt",st:{ptTy:"AsrShafiiMakkah"},ttls:{"en":"Asr (Shafii, Umm al-Qura, Makkah)"}},
-        {ty:"pt",st:{ptTy:"AsrHanafiMakkah"},ttls:{"en":"Asr (Hanafi, Umm al-Qura, Makkah)"}},
-
     ]
 }

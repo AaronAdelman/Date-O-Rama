@@ -26,7 +26,7 @@
         {ty:"pt",st:{ptTy:"DhuhrISNA"},inh:"Dhuhr"},
         {ty:"pt",st:{ptTy:"IshaISNA"},inh:"Isha",nts:{"en":"Islamic Society of North America"}},
         {ty:"pt",st:{ptTy:"FajrISNA"},ttls:{"en":"Fajr (Islamic Society of North America)"}},
-        {ty:"pt",st:{ptTy:"AsrShafiiISNA"},ttls:{"en":"Asr (Shafii, Islamic Society of North America)"}},
-        {ty:"pt",st:{ptTy:"AsrHanafiISNA"},ttls:{"en":"Asr (Hanafi, Islamic Society of North America)"}},
+        {ty:"pt",st:{ptTy:"AsrShafiiISNA"},inh:"AsrShafii"},
+        {ty:"pt",st:{ptTy:"AsrHanafiISNA"},inh:"AsrHanafi"},
     ]
 }
