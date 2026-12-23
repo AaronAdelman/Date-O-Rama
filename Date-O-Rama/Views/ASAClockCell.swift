@@ -334,7 +334,10 @@ struct ASAClockCell: View {
             }
 #endif
         } // VStack
-        .frame(minHeight:  MINIMUM_HEIGHT)
+#if os(watchOS)
+        .frame(minHeight: MINIMUM_HEIGHT)
+#else
+        .frame(minHeight: MINIMUM_HEIGHT)
         .popover(
             isPresented: Binding(
                 get: { !isForComplications && showingDetailView },
@@ -356,6 +359,7 @@ struct ASAClockCell: View {
                 .frame(minWidth: 400.0, minHeight: 600.0)
             }
         )
+#endif
     } // var body
 } // struct ASAClockCell
 
