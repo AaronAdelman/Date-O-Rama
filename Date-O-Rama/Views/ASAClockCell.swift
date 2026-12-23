@@ -323,14 +323,6 @@ struct ASAClockCell: View {
                                 userData.savePreferences(code: isForComplications ? .complications : .clocks)
                             }
                         }
-                        .popover(isPresented: $showingDetailView, content: {
-                            ASAClockCellDetailView(processedClock: processedClock, now: $now, showingDetailView: $showingDetailView, detailType: Binding(get: { () -> ASAClockCell.DetailType in
-                                return self.detailType
-                            }, set: { newValue in
-                                self.detailType = newValue
-                            }), clock: clock, location: location).environmentObject(userData)
-                                .frame(minWidth: 400.0, minHeight: 600.0)
-                        })
                 }
 #endif
             } // HStack
@@ -343,6 +335,27 @@ struct ASAClockCell: View {
 #endif
         } // VStack
         .frame(minHeight:  MINIMUM_HEIGHT)
+        .popover(
+            isPresented: Binding(
+                get: { !isForComplications && showingDetailView },
+                set: { showingDetailView = $0 }
+            ),
+            content: {
+                ASAClockCellDetailView(
+                    processedClock: processedClock,
+                    now: $now,
+                    showingDetailView: $showingDetailView,
+                    detailType: Binding(
+                        get: { detailType },
+                        set: { detailType = $0 }
+                    ),
+                    clock: clock,
+                    location: location
+                )
+                .environmentObject(userData)
+                .frame(minWidth: 400.0, minHeight: 600.0)
+            }
+        )
     } // var body
 } // struct ASAClockCell
 
