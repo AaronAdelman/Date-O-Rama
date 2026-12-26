@@ -94,7 +94,7 @@
         {ty:"D",st:{mon:12,d:25},ttls:{"en":"National Pumpkin Pie Day"}, urls:{"en":"https://www.daysoftheyear.com/days/pumpkin-pie-day/"},mog:"🥧",nts:{"en":"Pumpkin Pie Day"}},
         {ty:"D",st:{mon:12,d:26},ttls:{"en":"National Candy Cane Day"}, urls:{"en":"https://www.daysoftheyear.com/days/candy-cane-day/"}},
         {ty:"D",st:{mon:12,d:26},ttls:{"en":"National Thank You Note Day"}, urls:{"en":"https://www.daysoftheyear.com/days/thank-you-note-day/"},nts:{"en":"Thank You Note Day\nNational Thank-You Note Day"}},
-        {ty:"D",st:{mon:12,d:27},ttls:{"en":"Make Cut-Out Snowflakes Day"}, urls:{"en":"https://www.daysoftheyear.com/days/make-cut-out-snowflakes-day/"},mog:"❄️"},
+        {ty:"D",st:{mon:12,d:27},ttls:{"en":"Make Cut-Out Snowflakes Day"}, urls:{"en":"https://www.daysoftheyear.com/days/make-cut-out-snowflakes-day/"},mog:"❄️",fst:{era:1,y:2000}},
         {ty:"D",st:{mon:12,d:27},ttls:{"en":"National Fruitcake Day"}, urls:{"en":"https://www.daysoftheyear.com/days/fruitcake-day/"},nts:{"en":"Fruitcake Day"},mog:"🍰"},
         {ty:"D",st:{mon:12,d:28},ttls:{"en":"Good Riddance Day"}, urls:{"en":"https://en.wikipedia.org/wiki/Good_Riddance_Day"},fst:{era:1,y:2007}},
         {ty:"D",st:{mon:12,d:28},ttls:{"en":"National Call a Friend Day"}, urls:{"en":"https://www.daysoftheyear.com/days/national-call-a-friend-day/"},mog:"📱"},
