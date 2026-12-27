@@ -65,7 +65,7 @@
 
         {ty:"D",st:{mon:12,d:26},ttls:{"en":"Zorawar Singh, and Fateh Singh, the two younger sons of Guru Gobind Singh, executed in Sirhind"},inh:"*DA*"},
 
-        {ty:"D",st:{mon:12,d:5},ttls:{"en":"Birth of Guru Gobind Singh, the 10th Guru"},inh:"*BD*"},
+        {ty:"D",st:{mon:1,d:5},ttls:{"en":"Birth of Guru Gobind Singh, the 10th Guru"},inh:"*BD*",nts:{"en":"Parkash Gurpurab Sri Guru Gobind Singh Ji"}},
 
         {ty:"D",st:{mon:1,d:31},ttls:{"en":"Birth of Guru Har Rai, the 7th Guru"},inh:"*BD*"},
 

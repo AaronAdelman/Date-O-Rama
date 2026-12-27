@@ -24,8 +24,12 @@
         {ty:"D",st:{mon:10,d:24,wkd:[6]},inh:"RepublicDHol",nts:{"en":"1956 Revolution Memorial Day Holiday"}, urls:{"en":"https://www.officeholidays.com/holidays/hungary/hungary-republic-day"},fst:{era:1,y:1956}},
         {ty:"D",st:{mon:11,d:1},inh:"AllStsD"},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
-        {ty:"D",st:{mon:12,d:26}, urls:{"en":"https://www.officeholidays.com/holidays/hungary/christmas-holiday"},inh:"BoxingD"},
-        
+        {ty:"D",st:{mon:12,d:26},inh:"BoxingD", urls:{"en":"https://www.officeholidays.com/holidays/hungary/christmas-holiday"}},
+        {ty:"D",st:{mon:12,d:27,wkd:[6]},inh:"XmasHol", urls:{"en":"https://www.officeholidays.com/holidays/hungary/christmas-holiday"}},
+        {ty:"D",st:{mon:12,d:28,wkd:[2]},inh:"XmasHol", urls:{"en":"https://www.officeholidays.com/holidays/hungary/christmas-holiday"}},
+        {ty:"D",st:{mon:12,d:29,wkd:[3]},inh:"XmasHol", urls:{"en":"https://www.officeholidays.com/holidays/hungary/christmas-holiday"}},
+        {ty:"D",st:{mon:12,d:30,wkd:[4]},inh:"XmasHol", urls:{"en":"https://www.officeholidays.com/holidays/hungary/christmas-holiday"}},
+
         {ty:"D",st:{mon:1,d:22},ttls:{"en":"Day of the Hungarian Culture","hu":"A magyar kultúra napja"},fst:{era:1,y:1989}},
         {ty:"D",st:{mon:2,d:1},ttls:{"en":"Memorial Day of the Republic","hu":"A köztársaság emléknapja"},fst:{era:1,y:2006}},
         {ty:"D",st:{mon:2,d:25},ttls:{"en":"Memorial Day for the Victims of the Communist Dictatorships","hu":"A kommunista diktatúrák áldozatainak emléknapja"},fst:{era:1,y:2000}},
@@ -39,9 +43,9 @@
         {ty:"D",st:{mon:12,d:6},inh:"StNicholas"},
         {ty:"D",st:{mon:12,d:31},inh:"NYE"},
         
-        {inh:"ChildrensD", ty:"D",st:{mon:5,wkd:[1],nth:-1},fst:{era:1,y:1950}},
-        {inh:"HeroesD", ty:"D",st:{mon:5,d:31},fst:{era:1,y:2001}},
-        {inh:"ID", ty:"D",ttls:{"en":"Day of Hungarian Freedom","hu" :"A magyar szabadság napja"},st:{wkd:[7],nth:-1,mon:6},fst:{era:1,y:1991}},
+        {ty:"D",st:{mon:5,wkd:[1],nth:-1},inh:"ChildrensD",fst:{era:1,y:1950}},
+        {ty:"D",st:{mon:5,d:31},inh:"HeroesD",fst:{era:1,y:2001}},
+        {ty:"D",st:{wkd:[7],nth:-1,mon:6},ttls:{"en":"Day of Hungarian Freedom","hu":"A magyar szabadság napja"},inh:"ID",fst:{era:1,y:1991}},
         {ty:"D",st:{mon:9,d:29},inh:"NCoffeeD"},
         {ty:"M",st:{mon:3},inh:"LGBTQHistoryM",fst:{era:1,y:2013}},
     ]

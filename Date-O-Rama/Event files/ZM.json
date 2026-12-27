@@ -3,7 +3,7 @@
 // Zambia
     defLocale:"en",
     cal:"gre",
-    color:{r:0.10,g:0.54,b:0.0},
+    color:{name:"green"},
     fst:{era:1,y:1964},
     urls:{"en":"https://en.wikipedia.org/wiki/Public_holidays_in_Zambia"},
     evts:[
@@ -26,6 +26,7 @@
         {ty:"D",st:{mon:10,d:18},ttls:{"en":"National Prayer Day"},nts:{"en":"National Day of Prayer, Fasting, Repentance and Reconciliation"},urls:{"en":"https://www.daysoftheyear.com/days/national-prayer-day-zambia/"},fst:{era:1,y:2015},nts:{"en":"Created by Edgar Lungu"}},
         {ty:"D",st:{mon:10,d:24},inh:"ID",fst:{era:1,y:1964},urls:{"en":"https://nationaltoday.com/zambia-independence-day/"}},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
+        {ty:"D",st:{mon:12,d:29},ttls:{"en":"National Day of Prayer and Christian Heritage"},fst:{era:1,y:2026},urls:{"en":"https://www.officeholidays.com/holidays/zambia/national-day-of-prayer-and-christian-heritage"}},
 
         {ty:"D",st:{mon:6,wkd:[1],nth:3},inh:"FathersD"},
         {ty:"D",st:{mon:5,wkd:[1],nth:2},inh:"MothersD"},
