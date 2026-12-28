@@ -654,9 +654,74 @@ class ASAEventCalendar {
                 
         let NO_MATCH: (matches: Bool, startDateSpecification: ASADateSpecification?, endDateSpecification: ASADateSpecification?) = (false, nil, nil)
         
-        // A recurring event whose end month precedes its start month spans a year boundary.
+        // Resolve each Easter-relative boundary independently before applying the
+        // ordinary multi-day date-range matching rules.
         var startDateSpecification = startDateSpecification
         var endDateSpecification = endDateSpecification
+
+        func resolvingEasterOffset(in specification: ASADateSpecification?) -> ASADateSpecification? {
+            guard var specification,
+                  specification.miscellaneous.isEaster else {
+                return specification
+            }
+            guard let easterCalendar = calendar as? ASACalendarWithEaster,
+                  let era = components.era,
+                  let year = components.year,
+                  let (month, day) = easterCalendar.calculateEaster(era: era, year: year) else {
+                return nil
+            }
+
+            let locationData = components.locationData
+            guard let easterDate = ASADateComponents(
+                calendar: calendar,
+                locationData: locationData,
+                era: era,
+                year: year,
+                month: month,
+                day: day
+            ).date else {
+                return nil
+            }
+
+            // Use the same local-day arithmetic as single-day Easter events so offsets
+            // remain consistent across daylight-saving transitions.
+            let easterMJD = easterDate.localModifiedJulianDay(timeZone: locationData.timeZone)
+            let offsetMJD = easterMJD + (specification.offsetDays ?? 0)
+            let resolvedDate = Date.date(
+                localModifiedJulianDay: offsetMJD,
+                timeZone: locationData.timeZone
+            )
+            let resolvedComponents = calendar.dateComponents(
+                [.era, .year, .month, .day],
+                from: resolvedDate,
+                locationData: locationData
+            )
+            guard let resolvedMonth = resolvedComponents.month,
+                  let resolvedDay = resolvedComponents.day else {
+                return nil
+            }
+
+            specification.era = resolvedComponents.era
+            specification.year = resolvedComponents.year
+            specification.month = resolvedMonth
+            specification.day = resolvedDay
+            specification.miscellaneous = nil
+            specification.offsetDays = nil
+            return specification
+        }
+
+        guard let resolvedStartDateSpecification = resolvingEasterOffset(in: startDateSpecification) else {
+            return (false, nil, nil)
+        }
+        startDateSpecification = resolvedStartDateSpecification
+        if let currentEndDateSpecification = endDateSpecification {
+            guard let resolvedEndDateSpecification = resolvingEasterOffset(in: currentEndDateSpecification) else {
+                return (false, nil, nil)
+            }
+            endDateSpecification = resolvedEndDateSpecification
+        }
+
+        // A recurring event whose end month precedes its start month spans a year boundary.
         let boundaryStartMonth = startDateSpecification.month ?? -1
         let boundaryEndMonth = endDateSpecification?.month ?? boundaryStartMonth
         let crossesYearBoundary = boundaryEndMonth < boundaryStartMonth
