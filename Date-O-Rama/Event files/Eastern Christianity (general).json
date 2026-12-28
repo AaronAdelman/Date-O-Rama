@@ -9,7 +9,7 @@
         {ttls:{"en":"The Prodigal Son"}, ty:"D",st:{misc:"E",oD:-63}},
         {ttls:{"en":"The Last Judgment"},nts:{"en":"Meat-Fare Sunday"}, ty:"D",st:{misc:"E",oD:-56},urls:{"en":"https://nationaltoday.com/orthodox-meatfare-sunday/"}},
         {ttls:{"en":"Sunday of Forgiveness"},nts:{"en":"Cheese-Fare Sunday"}, ty:"D",st:{misc:"E",oD:-49},urls:{"en":"https://nationaltoday.com/orthodox-forgiveness-sunday/"},mog:"🧀"},
-        {inh:"CleanMon", ty:"D",st:{misc:"E",oD:-48}},
+        {ty:"D",st:{misc:"E",oD:-48},inh:"CleanMon"},
         {ttls:{"en":"Theodore Saturday"},nts:{"en":"Lent (day 4)"}, ty:"D",st:{misc:"E",oD:-43}},
         {ty:"D",st:{misc:"E",oD:-42},ttls:{"en":"Triumph of Orthodoxy"}},
         {ttls:{"en":"Feast of Saint Gregory Palamas"}, ty:"D",st:{misc:"E",oD:-35}},
@@ -75,5 +75,7 @@
         {ty:"D",st:{mon:1,d:1},inh:"StBasil",nts:{"en":"Christmastide (day 8)\nFeast of Saint Basil the Great"}},
         {ty:"D",st:{misc:"E",oD:-42},ttls:{"en":"Forgiveness Sunday"},nts:{"en":"Cheesefare Sunday"},mog:"🧀",urls:{"en":"https://www.daysoftheyear.com/days/forgiveness-sunday/"}},
         {ty:"nD",st:{mon:12,d:25},end:{mon:1,d:5},inh:"Xmastide",fst:{era:1,y:567}},
+        {ty:"nD",st:{misc:"E",oD:-48},end:{misc:"E",oD:-9},ttls:{"be":"Вялікі пост","be-tarask":"Вялікі пост","bg":"Велик пост","ca":"Gran quaresma","cs":"Svatá čtyřicátnice","cu":"По́стъ Вели́кій","el":"Μεγάλη Τεσσαρακοστή","en":"Great Lent","es":"Gran Cuaresma","fa":"روزه بزرگ","fr":"Carême du rite byzantin","he":"התענית הגדולה","hi":"महा उपवास","hy":"Մեծ պաս","hyw":"Մեծ Պահք","id":"Puasa Agung","ja":"四旬斎","ka":"დიდმარხვა","kcg":"A̱gba̱ndang Jen Fwui A̱nu","kv":"Ыджыд видз","mg":"Karemy Lehibe","ml":"വലിയനോമ്പ്","os":"Мархо","ru":"Великий пост","sk":"Veľký pôst","sr":"Велики пост","sw":"Kwaresima kuu","tr":"Büyük Perhiz","uk":"Великий піст"}},
+        {ty:"D",st:{misc:"E",oD:-7},end:{misc:"E",oD:-1},inh:"HolyW"},
     ]
 }
