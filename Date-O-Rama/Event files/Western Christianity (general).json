@@ -353,5 +353,7 @@
         {ty:"D",st:{misc:"E",oD:68},inh:"SacredHeart"},
         {ty:"D",st:{misc:"E",oD:69},ttls:{"en":"Feast of the Immaculate Heart of Mary"},mog:"❤️"},
         {ty:"D",st:{mon:10,d:25},ttls:{"en":"Saint Crispin’s Day","id":"Hari Santo Krispin","ja":"サンクリスピンデー","ms":"Hari Santo Krispin","zh":"圣克里斯宾节"},urls:{"en":"https://en.wikipedia.org/wiki/Saint_Crispin%27s_Day"},fst:{era:1,y:286}},
+        {ty:"nD",st:{mon:12,d:25},end:{mon:1,d:5},inh:"Xmastide",fst:{era:1,y:567}},
+        {ty:"nD",st:{mon:10,d:31},end:{mon:11,wkd:[1],nth:2},ttls:{"be-tarask":"Трыдыюм усіх сьвятых","en":"Allhallowtide","es":"Allhallowtide","id":"Masa Para Kudus","mr":"ऑलहॅलोटाईड","pt":"Estação de Todos os Santos","sv":"Allhelgonahelgen","zh":"諸聖節期"},urls:{"en":"https://en.wikipedia.org/wiki/Allhallowtide"},fst:{era:1,y:837}},
     ]
 }

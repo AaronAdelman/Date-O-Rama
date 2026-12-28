@@ -756,6 +756,33 @@ class ASAEventCalendar {
             guard day != nil else { return NO_MATCH  }
             endDateEYMD[2] = month
             endDateEYMD[3] = day
+        } else if let endDateSpecification,
+                  let recurrence = endDateSpecification.recurrence,
+                  let weekdays = endDateSpecification.weekdays,
+                  let era = endDateEYMD[0],
+                  let year = endDateEYMD[1],
+                  let month = endMonth {
+            let monthStart = ASADateComponents(calendar: calendar, locationData: components.locationData, era: era, year: year, month: month, day: 1)
+            guard let monthStartDate = monthStart.date,
+                  let daysInMonth = calendar.daysInMonth(for: monthStartDate, locationData: components.locationData) else {
+                return NO_MATCH
+            }
+
+            var matchingDay: Int?
+            for day in 1...daysInMonth {
+                let candidate = ASADateComponents(calendar: calendar, locationData: components.locationData, era: era, year: year, month: month, day: day)
+                guard let candidateDate = candidate.date else { continue }
+                let candidateWeekday = calendar.dateComponents([.weekday], from: candidateDate, locationData: components.locationData).weekday
+                guard candidateWeekday?.matches(weekdays: weekdays) == true,
+                      day.matches(recurrence: recurrence, lengthOfWeek: daysPerWeek, lengthOfMonth: daysInMonth) else {
+                    continue
+                }
+                matchingDay = day
+                break
+            }
+
+            guard let matchingDay else { return NO_MATCH }
+            endDateEYMD[3] = matchingDay
         }
 
 //        let startDateEYMD: Array<Int?> = startDateSpecification.EYMD(componentsDay: components.day ?? 0, componentsWeekday: components.weekday ?? 0, calendar: calendar, locationData: locationData)

@@ -74,5 +74,6 @@
         {ty:"D",st:{mon:12,d:26},inh:"GodsMotherSynaxis"},
         {ty:"D",st:{mon:1,d:1},inh:"StBasil",nts:{"en":"Christmastide (day 8)\nFeast of Saint Basil the Great"}},
         {ty:"D",st:{misc:"E",oD:-42},ttls:{"en":"Forgiveness Sunday"},nts:{"en":"Cheesefare Sunday"},mog:"🧀",urls:{"en":"https://www.daysoftheyear.com/days/forgiveness-sunday/"}},
+        {ty:"nD",st:{mon:12,d:25},end:{mon:1,d:5},inh:"Xmastide",fst:{era:1,y:567}},
     ]
 }

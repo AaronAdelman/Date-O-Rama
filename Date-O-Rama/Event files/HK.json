@@ -14,18 +14,17 @@
         {ty:"D",st:{misc:"E"},inh:"Easter"},
         {ty:"D",st:{misc:"E",oD:1},inh:"EasterMon"},
         {ty:"D",st:{mon:5,d:1},inh:"LaborD"},
-        {ty:"D",st:{mon:7,d:1},inh:"HKSpecialAdminRegionEstablishmentD",fst:{era:1,y:1997},nts:{"en":"Special Administration Region (SAR) Day"}},
+        {ty:"D",st:{mon:7,d:1},inh:"HKSAREstablishmentD",fst:{era:1,y:1997},nts:{"en":"Special Administration Region (SAR) Day"}},
         {ty:"D",st:{mon:10,d:1},urls:{"en":"https://www.officeholidays.com/holidays/hong-kong/chinese-national-day"},inh:"ND"},
         {ty:"D",st:{mon:10,d:2,wkd:[2]},urls:{"en":"https://www.officeholidays.com/holidays/hong-kong/chinese-national-day"},inh:"NDIL"},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
-        {ty:"D",st:{mon:12,d:26,wkd:[2,3,4,5,6]},urls:{"en":"https://www.officeholidays.com/holidays/hong-kong/christmas-holiday"},inh:"BoxingD"},
-        {ty:"D",st:{mon:12,d:27,thruD:28,wkd:[2]},urls:{"en":"https://www.officeholidays.com/holidays/hong-kong/christmas-holiday"},inh:"BoxingD"},
+        {ty:"D",st:{mon:12,d:26},urls:{"en":"https://www.officeholidays.com/holidays/hong-kong/christmas-holiday"},inh:"BoxingD"},
+        {ty:"D",st:{mon:12,d:27,thruD:28,wkd:[2]},urls:{"en":"https://www.officeholidays.com/holidays/hong-kong/christmas-holiday"},inh:"XmasHol"},
 
         {ty:"D",st:{mon:6,wkd:[1],nth:3},inh:"FathersD"},
         {ty:"D",st:{mon:5,wkd:[1],nth:2},inh:"MothersD"},
-        {inh:"ChildrensD", ty:"D",st:{mon:4,d:4}},
-        {inh:"LiberationD", ty:"D",st:{mon:8,wkd:[2],nth:-1},fst:{era:1,y:1945}},
-        {inh:"GrandparentsD", ty:"D",st:{mon:10,wkd:[1],nth:2},fst:{era:1,y:1990}},
-
+        {ty:"D",st:{mon:4,d:4},inh:"ChildrensD"},
+        {ty:"D",st:{mon:8,wkd:[2],nth:-1},inh:"LiberationD",fst:{era:1,y:1945}},
+        {ty:"D",st:{mon:10,wkd:[1],nth:2},inh:"GrandparentsD",fst:{era:1,y:1990}},
     ]
 }
