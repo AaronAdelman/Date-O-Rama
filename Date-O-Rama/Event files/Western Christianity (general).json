@@ -3,7 +3,6 @@
     defLocale:"en",
     cal:"gre",
     color:{name:"red"},
-// TODO:  Semana Santa
     evts:[
         {ty:"D",st:{mon:1,d:1},inh:"NYD"},
         {ty:"D",st:{mon:1,d:2},ttls:{"en":"Feast of Saint Gregory Nazianzen"},nts:{"en":"Christmastide (day 9)"}},
@@ -356,6 +355,8 @@
         {ty:"nD",st:{mon:12,d:25},end:{mon:1,d:5},inh:"Xmastide",fst:{era:1,y:567}},
         {ty:"nD",st:{mon:10,d:31},end:{mon:11,wkd:[1],nth:2},ttls:{"be-tarask":"Трыдыюм усіх сьвятых","en":"Allhallowtide","es":"Allhallowtide","id":"Masa Para Kudus","mr":"ऑलहॅलोटाईड","pt":"Estação de Todos os Santos","sv":"Allhelgonahelgen","zh":"諸聖節期"},urls:{"en":"https://en.wikipedia.org/wiki/Allhallowtide"},fst:{era:1,y:837}},
         {ty:"D",st:{misc:"E",oD:-46},end:{misc:"E",oD:-1},ttls:{"af":"Vastyd","an":"Cuaresma","ang":"Lencten","ar":"الصوم الكبير","arc":"ܨܘܡܐ ܕܐܪܒܥܝܢ","arz":"الصوم الكبير","ast":"Cuaresma","bcl":"Kwaresma","br":"Koraiz","bs":"Korizma","ca":"Quaresma","cs":"Postní doba","csb":"Wiôldżi Pòst","cy":"Y Grawys","da":"Fasten","de":"Fastenzeit","en":"Lent","eo":"Karesmo","es":"Cuaresma","eu":"Garizuma","fa":"چله روزه","fi":"Suuri paasto","fon":"Nùbláblá katolika tɔn","fr":"Carême","ga":"Carghas","gd":"An Carghas","gl":"Coresma","gsw":"Fastenzeit","he":"התענית","hi":"लेंट","hr":"Korizma","hu":"Nagyböjt","ia":"Quaresima","iba":"Lent","id":"Prapaskah","ie":"Carema","io":"Karesmo","is":"Langafasta","it":"Quaresima","ja":"四旬節","jv":"Pra-Paskah","km":"រដូវសែសិបថ្ងៃ","ko":"사순절","la":"Quadragesima","lb":"Faaschtenzäit","lmo":"Quarésma","lt":"Gavėnia","lv":"Lielais gavēnis","mg":"Karemy","ml":"തപസ്സ് കാലം","mr":"लेन्ट","ms":"Pra-Paskah","nb":"Fastetiden","nl":"Vastentijd","nn":"Fastetida","nrm":"Qùéraême","oc":"Quaresma","pap":"Cuaresma","pcd":"Carème","pdc":"Faschtzeit","pl":"Wielki post","pt":"Quaresma","ro":"Postul Mare","ru":"Великий пост в римско-католической традиции","sc":"Caresima","sgs":"Gavienė","sh":"Korizma","sk":"Pôstne obdobie","sl":"Postni čas","sq":"Kreshma","sr":"Коризма","sv":"Påskfastan","sw":"Kwaresima","ta":"தவக் காலம்","th":"เทศกาลมหาพรต","ti":"ዓቢይ ጾም","tl":"Panahon ng Kuwaresma","tr":"Lent","uk":"Великий піст у римо-католицькій традиції","ur":"لینٹ","vi":"Mùa Chay","wa":"Cwareme","war":"Kuwarismá","wuu":"大斋期","yue":"四旬期","zh":"大齋期"}},
-        {ty:"D",st:{misc:"E",oD:-7},end:{misc:"E",oD:-1},inh:"HolyW"},
+        {ty:"nD",st:{misc:"E",oD:-7},end:{misc:"E",oD:-1},inh:"HolyW"},
+        {ty:"nD",st:{misc:"E"},end:{misc:"E",oD:49},inh:"Eastertide"},
+
     ]
 }

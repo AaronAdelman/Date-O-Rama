@@ -76,6 +76,8 @@
         {ty:"D",st:{misc:"E",oD:-42},ttls:{"en":"Forgiveness Sunday"},nts:{"en":"Cheesefare Sunday"},mog:"🧀",urls:{"en":"https://www.daysoftheyear.com/days/forgiveness-sunday/"}},
         {ty:"nD",st:{mon:12,d:25},end:{mon:1,d:5},inh:"Xmastide",fst:{era:1,y:567}},
         {ty:"nD",st:{misc:"E",oD:-48},end:{misc:"E",oD:-9},ttls:{"be":"Вялікі пост","be-tarask":"Вялікі пост","bg":"Велик пост","ca":"Gran quaresma","cs":"Svatá čtyřicátnice","cu":"По́стъ Вели́кій","el":"Μεγάλη Τεσσαρακοστή","en":"Great Lent","es":"Gran Cuaresma","fa":"روزه بزرگ","fr":"Carême du rite byzantin","he":"התענית הגדולה","hi":"महा उपवास","hy":"Մեծ պաս","hyw":"Մեծ Պահք","id":"Puasa Agung","ja":"四旬斎","ka":"დიდმარხვა","kcg":"A̱gba̱ndang Jen Fwui A̱nu","kv":"Ыджыд видз","mg":"Karemy Lehibe","ml":"വലിയനോമ്പ്","os":"Мархо","ru":"Великий пост","sk":"Veľký pôst","sr":"Велики пост","sw":"Kwaresima kuu","tr":"Büyük Perhiz","uk":"Великий піст"}},
-        {ty:"D",st:{misc:"E",oD:-7},end:{misc:"E",oD:-1},inh:"HolyW"},
+        {ty:"nD",st:{misc:"E",oD:-7},end:{misc:"E",oD:-1},inh:"HolyW"},
+        {ty:"nD",st:{misc:"E"},end:{misc:"E",oD:38},inh:"Eastertide"},
+        {ty:"nD",st:{misc:"E"},end:{misc:"E",oD:6},ttls:{"ar":"أسبوع التجديدات","cs":"Světlý týden","el":"Διακαινήσιμος εβδομάδα","en":"Bright Week","et":"Helge nädal","fr":"Semaine radieuse","he":"שבוע האור","id":"Pekan Paskah","ja":"光明週間","mk":"Светла недела","ru":"Светлая седмица","sk":"Svetlý týždeň","sr":"Светла недеља","uk":"Великодній тиждень"},urls:{"en":"https://en.wikipedia.org/wiki/Bright_Week"},nts:{"en":"Pascha Week\nRenewal Week"}},
     ]
 }
