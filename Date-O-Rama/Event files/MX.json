@@ -40,12 +40,7 @@
         
         {ty:"D",st:{mon:1,d:6},inh:"Epiphany"},
         {ty:"D",st:{mon:2,d:2},inh:"Candlemas",fst:{era:1,y:472}},
-        {inh:"Carnival(D1)", ty:"D",st:{misc:"E",oD:-52}},
-        {inh:"Carnival(D2)", ty:"D",st:{misc:"E",oD:-51}},
-        {inh:"Carnival(D3)", ty:"D",st:{misc:"E",oD:-50}},
-        {inh:"Carnival(D4)", ty:"D",st:{misc:"E",oD:-49}},
-        {inh:"Carnival(D5)", ty:"D",st:{misc:"E",oD:-48}},
-        {inh:"Carnival(D6)", ty:"D",st:{misc:"E",oD:-47}},
+        {ty:"nD",st:{misc:"E",oD:-52},end:{misc:"E",oD:-47},inh:"Carnival"},
         {ty:"D",st:{mon:2,d:14},inh:"ValentinesD",fst:{era:1,y:496}},
         {ty:"D",st:{mon:3,d:8},inh:"IWD"},
         {ty:"D",st:{mon:4,d:30},inh:"ChildrensD",fst:{era:1,y:1954},urls:{"en":"https://www.daysoftheyear.com/days/day-of-the-child/"}},
