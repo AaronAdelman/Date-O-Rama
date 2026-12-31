@@ -10,8 +10,8 @@
     evts:[
         {ty:"D",st:{mon:1,d:1},inh:"NYD"},
         {ty:"D",st:{mon:1,d:25},ttls:{"en":"Founding of São Paulo","pt":"Aniversário de São Paulo"},urls:{"en":"https://www.officeholidays.com/holidays/brazil/sao-paulo/sao-paulo-anniversary"},nts:{"en":"São Paulo Anniversary"}},
-        {ty:"D",st:{misc:"E",oD:-48},urls:{"en":"https://nationaltoday.com/brazilian-carnival/"},inh:"CarnivalMon"},
-        {ty:"D",st:{misc:"E",oD:-47},urls:{"en":"https://nationaltoday.com/brazilian-carnival/"},inh:"CarnivalTue"},
+
+        {ty:"nD",st:{misc:"E",oD:-51},end:{misc:"E",oD:-46},ttls:{"az":"Braziliya karnavalı","be":"Бразільскі карнавал","bn":"ব্রাজিলের কার্নিভাল","en":"Brazilian Carnival","es":"Carnaval de Brasil","fa":"کارناوال برزیل","fr":"Carnaval au Brésil","he":"הקרנבל הברזילאי","hr":"Brazilski karneval","hy":"Բրազիլական կառնավալ","id":"Karnaval Brasil","ky":"Бразилия карнавалы","mk":"Карневал во Бразил","ms":"Karnival Brazil","pl":"Karnawał w Brazylii","pt":"Carnaval do Brasil","ro":"Carnavalul Brazilian","ru":"Бразильский карнавал","sh":"Brazilski karneval","sl":"Brazilski karneval","sq":"Karnavalet braziliane","sr":"Карневал у Бразилу","sv":"Karnevalen i Brasilien","uk":"Бразильський карнавал","zh":"巴西狂欢节"},inh:"Carnival",urls:{"en":"https://nationaltoday.com/brazilian-carnival/"}},
         {ty:"D",st:{misc:"E",oD:-46},inh:"AshWed"},
         {ty:"D",st:{misc:"E",oD:-2},inh:"GoodFri"},
         {ty:"D",st:{misc:"E"},inh:"Easter"},
@@ -66,7 +66,7 @@
         {ty:"D",st:{mon:10,d:23},ttls:{"en":"Aviator’s Day","he":"יום הטייס","pt":"Dia do Aviador"}},
         {ty:"D",st:{mon:7,d:20},inh:"FriendshipD"},
         {ty:"D",st:{mon:8,d:22},ttls:{"en":"Folklore Day","he":"יום הפולקלור","pt":"Dia do Folclore"},urls:{"en":"https://www.daysoftheyear.com/days/folklore-day/"},fst:{era:1,y:1965},nts:{"en":"Created by Humberto de Alencar Castello Branco"}},
-        {ty:"D",st:{mon:11,d:11},inh:"FaschingStart",fst:{era:1,y:1234}},
+        {ty:"D",st:{mon:11,d:11},inh:"FaschingSt",fst:{era:1,y:1234}},
         {ty:"D",st:{mon:5,d:24},inh:"NCoffeeD"},
         {ty:"D",st:{mon:7,d:10},inh:"NPizzaD",urls:{"en":"https://nationaltoday.com/national-pizza-day-in-brazil/"},nts:{"en":"Pizza Day"}},
         {ty:"D",st:{mon:7,d:13},ttls:{"en":"World Rock Day","es":"Día Mundial del Rock","fr":"Journée mondiale du rock","he":"יום הרוק העולמי","pt":"Dia Mundial do Rock"},urls:{"en":"https://en.wikipedia.org/wiki/World_Rock_Day","es":"https://es.wikipedia.org/wiki/D%C3%ADa_Mundial_del_Rock","pt":"https://pt.wikipedia.org/wiki/Dia_Mundial_do_Rock"},mog:"🎸",fst:{era:1,y:1990}},

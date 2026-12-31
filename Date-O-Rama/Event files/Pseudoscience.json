@@ -74,6 +74,7 @@
         {ty:"M",st:{mon:10},ttls:{"en":"National Non-GMO Month"},urls:{"en":"https://skepdic.com/gmo.html"},fst:{era:1,y:2010},nts:{"en":"This observance looks like it is geared to promote paranoia about GMOs."}},
         {ty:"M",st:{mon:3},ttls:{"en":"Color Therapy Month"},nts:{"en":"This observance promotes pseudoscience.\nCreated by Eleyne-Mari Sharp"},fst:{era:1,y:2011}},
         {ty:"W",st:{mon:9,fullWk:-1,d1OfWk:2},ttls:{"en":"World Reflexology Week"},urls:{"en":"https://skepdic.com/reflex.html"},fst:{era:1,y:1999},nts:{"en":"This observance promotes pseudoscientific nonsense.\nCreated by International Council of Reflexologists."}},
+        {ty:"span",st:{mon:12,d:31,h:23,min:30,s:0},end:{mon:1,d:1,h:0,min:30,s:0},ttls:{"en":"Universal Hour of Peace"}, urls:{"en":"https://som.org/home/universal-hour-of-peace/"},mog:"☮️",fst:{era:1,y:1997},nts:{"en":"Created by Dr. Barbara Condron at the School of Metaphysics (SOM)"}},
     ],
     tpls:{
         "HerbD":{ty:"D",st:{mon:5,wkd:[7],nth:1},ttls:{"en":"Herb Day"},nts:{"en":"Promotes pseudoscience about herbal medicine."},urls:{"en":"https://skepdic.com/vitacon.html"}},
