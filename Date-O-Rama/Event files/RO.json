@@ -73,7 +73,7 @@
         {ty:"D",st:{mon:5,d:3},inh:"WPressFreedomD",fst:{era:1,y:1994}},
         {ty:"D",st:{mon:5,d:5},ttls:{"en":"Day of the Tatar Language"}},
         {ty:"D",st:{mon:5,d:8},ttls:{"en":"Equality of Opportunities Between Women and Men Day"}},
-        {ty:"D",st:{mon:5,d:9},inh:"VictoryD(9May)",fst:{era:1,y:1945}},
+        {ty:"D",st:{mon:5,d:9},inh:"VictoryD9May",fst:{era:1,y:1945}},
         {ty:"D",st:{mon:5,d:9},inh:"EuropeD",fst:{era:1,y:2007}},
         {ty:"D",st:{mon:5,d:10},ttls:{"en":"Monarchy Day"},mog:"👑"},
         {ty:"D",st:{mon:5,d:10},ttls:{"en":"Balkan Romanianness Day"}},

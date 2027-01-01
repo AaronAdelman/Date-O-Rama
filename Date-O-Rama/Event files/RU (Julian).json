@@ -13,5 +13,7 @@
         
         {ty:"D",st:{mon:3,d:25},inh:"Annunciation"},
         {ty:"D",st:{mon:8,d:15},inh:"GodsMotherDormition"},
+
+        {ty:"nD",st:{misc:"E",oD:-55},end:{misc:"E",oD:-49},inh:"Maslenitsa"},
     ]
 }

@@ -23,7 +23,7 @@
         {ty:"D",st:{mon:10,wkd:[2],nth:-1},ttls:{"en":"October Bank Holiday","ga":"Lá Saoire i mí Dheireadh Fómhair"},urls:{"en":"https://nationaltoday.com/october-bank-holiday/"},fst:{era:1,y:1977},inh:"BankHol",nts:{"en":"October Holiday"}},
         {ty:"D",st:{mon:12,d:25},inh:"Xmas"},
         {ty:"D",st:{mon:12,d:26},inh:"StStephen"},
-        {ty:"D",st:{mon:12,d:27,wkd:[4, 6]},urls:{"en":"https://www.officeholidays.com/holidays/ireland/ireland-bank-holiday"},inh:"BankHol"},
+        {ty:"D",st:{mon:12,d:27,wkd:[4,6]},urls:{"en":"https://www.officeholidays.com/holidays/ireland/ireland-bank-holiday"},inh:"BankHol"},
         {ty:"D",st:{mon:12,d:28,wkd:[4]},urls:{"en":"https://www.officeholidays.com/holidays/ireland/ireland-bank-holiday"},inh:"BankHol"},
         {ty:"D",st:{mon:12,d:29,wkd:[3, 4]},urls:{"en":"https://www.officeholidays.com/holidays/ireland/ireland-bank-holiday"},inh:"BankHol"},
         
