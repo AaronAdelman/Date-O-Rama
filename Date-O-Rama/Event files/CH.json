@@ -61,5 +61,6 @@
         {ty:"D",st:{mon:10,d:11},inh:"NCOD",fst:{era:1,y:1988}},
         
         {ty:"D",st:{mon:3,d:15},ttls:{"en":"Quenelle Day"},urls:{"en":"https://www.daysoftheyear.com/days/quenelle-day/"},fst:{era:1,y:2025},nts:{"en":"Created by CucinaLi"}},
+        {ty:"nD",st:{mon:11,d:11},end:{misc:"E",oD:-46},inh:"Carnival",urls:{"en":"https://en.wikipedia.org/wiki/Carnival_in_Germany,_Switzerland_and_Austria"}},
     ]
 }

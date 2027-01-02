@@ -66,6 +66,7 @@
         {ty:"nD",st:{mon:11,d:1,durD:7},ttls:{"en":"Marzipan Week","he":"שבוע המרציפן"},nts:{"en":"National Marzipan Week","he":"שבוע המרציפן הלאומי"},urls:{"en":"https://www.daysoftheyear.com/days/marzipan-week/"}},
         {ty:"D",st:{mon:10,d:11},inh:"NCOD",fst:{era:1,y:1988}},
         {ty:"M",st:{mon:5},inh:"LGBTQHistoryM",fst:{era:1,y:2014}},
+        {ty:"nD",st:{mon:11,d:11},end:{misc:"E",oD:-46},inh:"Carnival",urls:{"en":"https://en.wikipedia.org/wiki/Carnival_in_Germany,_Switzerland_and_Austria"}},
     ],
     tpls:{
         "NRatCatchersD":{ty:"D",st:{mon:7,d:22},ttls:{"en":"National Rat Catcher’s Day"},urls:{"en":"https://www.daysoftheyear.com/days/national-rat-catchers-day/"},nts:{"en":"Ratcatcher’s Day"},mog:"🪈"},

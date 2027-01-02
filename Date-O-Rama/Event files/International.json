@@ -55,7 +55,6 @@
         {ty:"D",st:{mon:1,d:19},ttls:{"en":"Artist as Outlaw Day"},urls:{"en":"https://www.daysoftheyear.com/days/artist-as-outlaw-day/"},mog:"🖼️"},
         {ty:"D",st:{mon:1,d:19},ttls:{"en":"Good Memory Day"},urls:{"en":"https://www.daysoftheyear.com/days/good-memory-day/"}},
         {ty:"D",st:{mon:1,d:19},ttls:{"en":"Tenderness Toward Existence Day"},urls:{"en":"https://www.daysoftheyear.com/days/tenderness-toward-existence-day/"},fst:{era:1,y:2000},mog:"🦒"},
-        {ty:"D",st:{mon:1,d:2},ttls:{"en":"Run Up the Flagpole and See If Anyone Salutes Day"},urls:{"en":"https://www.daysoftheyear.com/days/run-up-the-flagpole-and-see-if-anyone-salutes-day/"},nts:{"en":"Run It Up The Flagpole Day\nRun It Up the Flagpole and See if Anyone Salutes Day"},mog:"💡"},
         {ty:"D",st:{mon:1,d:2},ttls:{"en":"World Introvert Day","he":"יום המופנמים העולמי"},urls:{"en":"https://www.introvert.day/"},mog:"📚",fst:{era:1,y:2011},nts:{"en":"Created by Felicitas Heyne"}},
         {ty:"D",st:{mon:1,d:20},ttls:{"en":"International Day of Acceptance"},nts:{"en":"IDOA\nCreated by Stevie and Annie Hopkins of 3E Love"},urls:{"en":"https://www.daysoftheyear.com/days/day-of-acceptance/"},mog:"🦽",fst:{era:1,y:2010}},
         {ty:"D",st:{mon:1,d:20},ttls:{"en":"Penguin Awareness Day","he":"יום המודעות לפינגווין"},nts:{"en":"National Penguin Day","he":"יום הפינגווין הלאומי"},urls:{"en":"https://www.wwf.org.uk/learn/world-days/penguin-awareness-day"},mog:"🐧",fst:{era:1,y:2020},nts:{"en":"National Penguin Day\nCreated by the Cincinnati Zoo"}},
